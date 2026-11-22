@@ -99,6 +99,27 @@ def load_uce_bounds(
     return out[UCE_BOUND_COLS]
 
 
+# Caps/floors inferred from the report data (get_simulator_data_cap). Still computed internally (categorical
+# detection, --legacy-a1) but no longer written to the outputs: the official UCE bounds replace them.
+LEGACY_CAP_COLS = ["possible_cap", "cap_count", "possible_floor", "floor_count", "cap_present"]
+OFFICIAL_BOUND_COLS = ["uce_floor", "uce_cap"]
+
+
+def official_bounds_columns(cols: list[str]) -> list[str]:
+    """Column list with the legacy cap/floor columns removed and the official UCE floor/cap put where
+    the first legacy column was (or at the end). Other columns keep their order."""
+    pos = next((i for i, c in enumerate(cols) if c in LEGACY_CAP_COLS), len(cols))
+    before = [c for c in cols[:pos] if c not in OFFICIAL_BOUND_COLS]
+    after = [c for c in cols[pos:] if c not in LEGACY_CAP_COLS + OFFICIAL_BOUND_COLS]
+    return before + OFFICIAL_BOUND_COLS + after
+
+
+def kpi_summary_official_bounds(kpi_data: pd.DataFrame, uce_bounds: pd.DataFrame) -> pd.DataFrame:
+    """KPI summary with the official UCE floor/cap in place of the legacy inferred cap/floor columns."""
+    out = kpi_data.merge(uce_bounds[["KPI ID"] + OFFICIAL_BOUND_COLS], how="left", on="KPI ID")
+    return out[official_bounds_columns(list(kpi_data.columns))]
+
+
 def _on_bound(values: pd.Series, bound: pd.Series, tol: float = 1e-9) -> pd.Series:
     v = pd.to_numeric(values, errors="coerce").astype(float)
     b = pd.to_numeric(bound, errors="coerce").astype(float)

@@ -1,0 +1,9 @@
+check,status,detail
+unique_vintage_code,PASS,23 unique vintage codes
+unique_index_edition,PASS,23 unique index/edition keys
+raw_file_present_nonhold,PASS,All non-HOLD vintages have a raw file ID
+historical_file_present_nonhold,PASS,All non-HOLD vintages have a historical file ID
+no_cross_vintage_raw_file_reuse,PASS,No raw file ID assigned to more than one vintage
+no_cross_vintage_historical_file_reuse,PASS,No historical file ID assigned to more than one vintage
+manifest_status_vocabulary,PASS,"Allowed statuses only: ['HOLD', 'RESOLVED', 'RESOLVED_OVERRIDE', 'RESOLVED_PENDING_UCE']"
+hold_is_explicit_and_isolated,PASS,HOLD vintages: ['LNOB_2026']

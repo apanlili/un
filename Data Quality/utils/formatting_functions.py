@@ -939,7 +939,7 @@ def run_exact_match_checks(summary_stats, summary_stats_kpi, summary_country_esc
 ####################################################################################
 # Reference behaviour: Changes/Batch_2/DQP_Batch2_Reference_Snippets_2026-11-11.py
 # These are new functions; the functions above are unchanged, so the archived v1.0 and v1.1
-# pipelines (Archive/) produce the same outputs as before. Used by metadata_batch2.py and
+# pipelines (Archive/) produce the same outputs as before. Used by metadata_v1.2.py and
 # 'Metadata Automation v1.2.ipynb'.
 
 AUDIT_SHEET = 'Country code audit'

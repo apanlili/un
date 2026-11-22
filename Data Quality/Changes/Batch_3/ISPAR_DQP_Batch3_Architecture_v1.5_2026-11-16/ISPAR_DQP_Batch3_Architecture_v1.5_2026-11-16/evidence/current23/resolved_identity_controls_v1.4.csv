@@ -1,0 +1,5 @@
+﻿vintage_code,control,status,evidence,regression_condition
+GCI_2024,LAO cross-country equality,CLOSED_NONBLOCKING,LAO=STP equality retained only as collision diagnostic; not proof of copying/shift.,Only systematic displacement may block.
+WPF_2026,WPF geographic identity,PASS_APPROVED_RULE,Approved governance: Liechtenstein=LIE; Cyprus=CYP; Northern Cyprus=XNC.,Ingestion returns distinct LIE/CYP/XNC with no duplicate-identity REVIEW.
+IDI_2024,ANT historical geography,PASS_APPROVED_RULE,ANT is historical Netherlands Antilles; preserve as historical predecessor and do not map to successors.,ANT does not block and is not silently collapsed to CUW/SXM/BES.
+IDI_2024,standard missing token n.a.,PASS_APPROVED_RULE,n.a. is an approved structural missing token in raw or historical input.,Raw n.a. is preserved as missing and does not create REVIEW.

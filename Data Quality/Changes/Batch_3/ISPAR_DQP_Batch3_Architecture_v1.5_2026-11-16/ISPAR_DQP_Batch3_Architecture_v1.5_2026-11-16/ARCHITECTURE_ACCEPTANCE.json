@@ -1,0 +1,57 @@
+{
+  "architecture_version": "1.4",
+  "date": "2026-11-11",
+  "tests": {
+    "core": "PASS",
+    "acceptance": "PASS",
+    "rule_consumption": "PASS",
+    "dual_source": "PASS",
+    "precheck_bridge": "PASS"
+  },
+  "current23_products": 23,
+  "current23_pass": 17,
+  "uce_v43_vintages": 74,
+  "dqp_product_universe": 76,
+  "compiled_rules": {
+    "rules": 626,
+    "decision_rules": 9,
+    "canonical_rules": 345,
+    "concordance_rules": 272
+  },
+  "architecture_ready_for_batch3_handoff": true,
+  "data_closure_complete": false,
+  "rules_actively_consumed": true,
+  "dual_source_adapter_included": true,
+  "common_engine_boundary_code_included": true,
+  "architecture_ready_for_freeze": true,
+  "current23_review": 3,
+  "current23_hold": 3,
+  "gate_runs_precheck_on_manifest_files": true,
+  "approved_comparison_factors": {
+    "FII_2025": {
+      "1332": 100
+    }
+  },
+  "country_scoped_findings": true,
+  "manifest_audited": "2026-11-11",
+  "collision_diagnostics_nonblocking": true,
+  "systematic_rows_shift_remains_review": true,
+  "manifest_exception_provenance_tightened": true,
+  "batch3_routing_scope_clarified": true,
+  "precheck_tests": "44/44 PASS",
+  "routing_tests": "19/19 PASS",
+  "real_file_numerical_results_source": "KPI buckets: v1.2 executed manifest-file run (files unchanged, Clean copies of the same size). Gate status, findings, blocked countries and collision diagnostics: v1.4 executed on the v1.4 manifest files, 11 Nov 2026.",
+  "collision_diagnostics_current_count": 7,
+  "collision_diagnostics_blocking_count": 0,
+  "closed_rule_propagation": {
+    "WPF_2026_geography": "PASS_REAL_FILES",
+    "IDI_2024_ANT_and_missing_tokens": "PASS_REAL_FILES",
+    "GCI_2024_LAO": "CLOSED_NONBLOCKING"
+  },
+  "current23_summary": {
+    "runs": 18,
+    "review": 2,
+    "hold": 3,
+    "blocked_countries": 0
+  }
+}

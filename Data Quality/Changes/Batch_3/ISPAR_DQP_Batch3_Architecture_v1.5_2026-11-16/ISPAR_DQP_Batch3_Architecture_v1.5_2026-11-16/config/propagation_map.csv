@@ -1,0 +1,15 @@
+upstream_role,downstream_role,action,tool,notes
+publisher_source,raw_input,VERIFY,Data custodian,Verify publisher/source evidence
+publisher_source,historical_data,EDIT,Data custodian,Correct only in a new Clean copy
+raw_input,cleaning_gate,RERUN_TESTS,Shared gate,Re-run input validation
+historical_data,cleaning_gate,RERUN_TESTS,Shared gate,Re-run source reconciliation
+source_metadata,cleaning_gate,RERUN_TESTS,Shared gate,Re-run schema/rule validation
+cleaning_gate,validated_snapshot,REFREEZE,Shared governance,Freeze only PASS inputs
+validated_snapshot,DQP,REGENERATE,Alfonso,Run DQP on validated bundle
+validated_snapshot,UCE,RERUN_TESTS,UCE,Consume same governed inputs where applicable
+validated_snapshot,Generator,RERUN_TESTS,Generator,Consume same governed inputs where applicable
+DQP,country_profile,REGENERATE,DQP,Generate only for AVAILABLE/PASS cases
+DQP,country_package,REGENERATE,DQP,Regenerate package
+UCE,parity_evidence,RERUN_TESTS,UCE,Recompute validation evidence
+Generator,formula_workbook,REGENERATE,Generator,"Regenerate derived workbook, do not hand-patch"
+formula_workbook,simulation_acceptance,RERUN_TESTS,Generator/UCE,Perturbation gate

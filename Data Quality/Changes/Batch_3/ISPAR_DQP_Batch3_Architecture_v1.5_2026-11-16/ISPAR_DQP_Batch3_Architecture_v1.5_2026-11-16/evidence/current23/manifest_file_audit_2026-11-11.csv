@@ -1,0 +1,18 @@
+index,manifest,rows_manifest,rows_MJ,only_manifest,only_MJ,differ,kpis,years,noncodes_manifest,noncodes_MJ,notes_MJ
+1021,index_1021.xlsx,359100,359100,0,0,0,35/35,2025/2025,,,ISO codes were in row 2 a
+1026,index_1026 Open data Policies.xlsx,4632,4632,0,0,0,10/10,2022/2022,,,
+1027,index_1027 Human Development Index,25581,26995,147,1561,19248,4/4,2023/2023,,"ZZA.VHHD,ZZB.HHD,ZZC.MHD,ZZD.L",ISO codes were in row 2 a
+1030,index_1030 Gender Development Inde,50624,50624,0,0,0,8/8,2023/2023,"ZZA.VHHD,ZZB.HHD,ZZC.MHD,ZZD.L","ZZA.VHHD,ZZB.HHD,ZZC.MHD,ZZD.L",
+1031,index_1031 Planetary adjusted HDI.,18026,17714,312,0,0,5/3,2023/2023,,,
+12,index_12 E-participation Index.xls,3474,3474,0,0,0,3/3,2023/2023,,,
+1022,index_1022 Women Peace and securit,71198,71068,130,0,11310,13/13,2025/2025,,,ISO codes were in row 2 a
+1050,index_1050 Global Hunger.xlsx,32385,30607,1778,0,3001,4/4,2024/2024,,,ISO codes were in row 2 a
+5,index_5 ICT Developement Index.xls,20001,20001,0,0,0,10/10,2023/2023,,,
+1024,index_1024_FII.xlsx,81680,81773,229,322,6690,67/67,2024/2024,,,ISO codes were in row 2 a
+1037,index_1037.xlsx,39600,39600,0,0,8,200/200,2021/2021,,,ISO codes were in row 2 a
+1034,index_1034.xlsx,249570,249570,0,0,0,47/47,2025/2025,,,"ISO codes were in row 2 a;header ['KeyId', 'Series "
+1049,historical_data_index_1049_Ibrahim,118757,118757,0,0,3435,322/322,2023/2023,,,SCHEMA DEFECT: 1 KeyID-ye
+1036,20262205_historical data_index_103,4360,4360,920,920,3437,5/5,2025/2026,"Liechtenstein,lao",lao,ISO codes were in row 2 a
+1052,20260717_historical data_index_105,65268,65268,0,0,0,44/44,2025/2025,,,ISO codes were in row 2 a
+10,index_10 DARE.xlsx,5208,5208,21,21,0,21/21,2020/2020,Kosovo,,
+3,index_3.xlsx,7740,7740,20,20,0,20/20,2024/2024,Lao PDR,,ISO codes were in row 2 a

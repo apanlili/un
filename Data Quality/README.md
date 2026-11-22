@@ -1,0 +1,109 @@
+# Metadata Automation (v1.3)
+
+Two ways to run the same thing:
+
+- **Notebook:** `Metadata Automation v1.3.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.3.py` runs every index (or the ones you name) in one go, using command-line flags.
+
+Both produce the same outputs for the same settings.
+
+---
+
+## Quick start (script)
+
+```
+python metadata_v1.3.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.3.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.3.py                               # run every index, metadata file only
+python metadata_v1.3.py --index FII_2025 --all-outputs
+python metadata_v1.3.py --inputs legacy --index index_9
+```
+
+---
+
+## Options
+
+### Where the input files come from
+
+| Script flag | Notebook setting | What it does to the input |
+|---|---|---|
+| `--inputs manifest` (default) | `input_source = 'manifest'` | Reads the two files (historical + simulator) listed for the index in `Reference Data/DQP Manifest/current23_manifest.csv`, straight from Google Drive. Files are checked by the **gate** first (see below). |
+| `--inputs legacy` | `input_source = 'legacy'` | Reads the old way: file names from `utils/index_files.py` (script) or `data_files_dict` (notebook), from the `Historical` and `Simulator Data` folders. No gate. Ad-hoc runs only. |
+| `--drive-root G:/` | `drive_root = 'G:/'` | Drive letter where Google Drive for Desktop is mounted. Manifest only. |
+| `--from-db` / `--db-env prod` | `read_from_db = True` / `db_env` | Pulls the historical and simulator data from the database instead of Excel. **Legacy only.** Needs a `.env` file. |
+| `--db-diagnostic` | `db_diagnostic = True` | Manifest only. Runs a second time on the latest DB data and writes a comparison file. Does not change the main result. Needs a `.env` file. |
+| `--hist FOLDER`, `--sim FOLDER` | (folders in `data_path`) | Legacy only. Use different folders for the historical/simulator files. |
+| `--data-root FOLDER` | `data_path` | Base data folder. Default `C:/Users/alfon/Desktop/UN/Data`. |
+| `--gdrive` | `use_gdrive = True` | Uses the shared `ISPAR Team Shared/Metadata Automation` folder for data **and** outputs. |
+
+### Which indices to run
+
+| Script flag | Notebook setting | What it does |
+|---|---|---|
+| `--index NAME [NAME ...]` | `index_name = '...'` | Only run these. Manifest accepts `index_1024`, `FII_2025`, or `1024`. Legacy needs a key from the file list (e.g. `index_9`). Script default: all indices. |
+| `--list` | — | Prints the indices and whether their files are found, then exits. |
+| `--gate-only` | — | Runs only the input checks and writes `Gate_Summary_<date>.xlsx`. |
+| `--stop-on-error` | — | Stop the whole batch at the first failing index (default: keep going). |
+
+### The gate (manifest only, always on)
+
+Before anything runs, each index's two files are checked.
+
+- **PASS / PASS_APPROVED_RULE:** the index runs.
+- **REVIEW / HOLD:** the index is skipped (shows `BLOCKED` in the batch summary; the notebook stops at Setup).
+
+The gate can also change the input:
+
+- **Blocked countries** are removed before matching. They get no profile and show as `BLOCKED_BY_GATE` in the `Country Profile Coverage` table.
+- **Comparison factors** (e.g. FII 2025, KPI 1332 ×100) multiply the historical value *only when comparing* it to the simulator value. The stored value is not changed.
+
+### Countries
+
+| Script flag | Notebook setting | What it does to the input |
+|---|---|---|
+| `--escwa-only` | `only_escwa_countries = True` | Metadata sheet, summary stats and long data are cut down to the 22 ESCWA members. |
+| `--countries ISO [ISO ...]` | `requested_countries = ['SOM']` | Which countries get coverage checks and country profiles. Default: the 22 ESCWA members. |
+| `--country-reference FILE` | `country_reference_file` | Country list used to check ISO codes. Default is in `Reference Data`. |
+| `--no-country-reference` | `use_country_reference = False` | Skip checking codes against the reference. Also turns off ISO fixing. |
+| `--no-iso-fix` | `fix_iso = False` | Keep country codes exactly as they are in the files. Default: alias codes (e.g. `KSV`, `PES`) are changed to the standard code before matching. |
+
+### Cap/floor bounds (bucket A1)
+
+| Script flag | Notebook setting | What it does |
+|---|---|---|
+| (default) | `USE_UCE_BOUNDS = True` | A1 uses the cap/floor values from the UCE bounds CSV. |
+| `--legacy-a1` | `USE_UCE_BOUNDS = False` | A1 uses the old logic: the cap is guessed from the simulator data. |
+| `--uce-csv FILE` | `UCE_BOUNDS_CSV` | Use a different bounds CSV. |
+
+With manifest inputs, the bounds are looked up by the manifest's vintage code (e.g. `GDI_2025`). With legacy inputs, they're looked up in `uce_vintage_dict` / `UCE_VINTAGES`. If the vintage is `None`, no A1 is assigned for that index.
+
+### Outputs
+
+| Script flag | Notebook | Output |
+|---|---|---|
+| (default on) `--no-metadata` to turn off | always | `Metadata_Automation_<index>_<date>.xlsx` |
+| `--ispar` | ISPAR input cell | `Profile_Input_ISPAR_<index>.xlsx` (no date, replaced each run) |
+| `--profile` | Country profile cell | `Profile_ESCWA_<index>_<date>.xlsx` (needs the template) |
+| `--all-outputs` | — | Same as `--ispar --profile` |
+| `--out FOLDER` | `output_folder` | Put every output in one folder |
+| `--no-date` (or `--flat`) | `use_date_in_filename = False` | Old names with no date. Earlier files are **overwritten**. |
+| `--suffix TEXT` | `output_suffix` | Adds text to the end of the output file names |
+| `--template FILE` | `diagnosis_assessment_template_path` | Template for country profiles |
+
+Also written automatically:
+- `Gate_Summary_<date>.xlsx`: one per manifest run, in the metadata folder.
+- `DB_Diagnostic_<index>_<date>.xlsx`: only with `--db-diagnostic`.
+
+If you run more than once in a day, file names get `_2`, `_3`, and so on. Every workbook ends with a `Run Info` sheet (run time, version, input files, settings). Metadata workbooks from manifest runs also have a `Gate Provenance` sheet.
+
+---
+
+## Options that change the numbers
+
+Most options only control which files are read, which indices run, and where outputs go. These ones can change the results:
+
+- `--escwa-only`: summary stats cover ESCWA countries only.
+- `--legacy-a1` / `--uce-csv`: change which records land in bucket A1.
+- `--no-iso-fix` / `--no-country-reference`: alias codes no longer match, so some countries can move buckets.
+- `--inputs` / `--from-db`: a different data source can mean different values.
+- Gate blocked countries and comparison factors: applied automatically, not toggled by a flag.

@@ -1,0 +1,318 @@
+code,name,source
+AFG,Afghanistan,Geographic Reference CANONICAL_ENTITIES
+ALA,Åland Islands,Geographic Reference CANONICAL_ENTITIES
+ALB,Albania,Geographic Reference CANONICAL_ENTITIES
+DZA,Algeria,Geographic Reference CANONICAL_ENTITIES
+ASM,American Samoa,Geographic Reference CANONICAL_ENTITIES
+AND,Andorra,Geographic Reference CANONICAL_ENTITIES
+AGO,Angola,Geographic Reference CANONICAL_ENTITIES
+AIA,Anguilla,Geographic Reference CANONICAL_ENTITIES
+ATA,Antarctica,Geographic Reference CANONICAL_ENTITIES
+ATG,Antigua and Barbuda,Geographic Reference CANONICAL_ENTITIES
+ARG,Argentina,Geographic Reference CANONICAL_ENTITIES
+ARM,Armenia,Geographic Reference CANONICAL_ENTITIES
+ABW,Aruba,Geographic Reference CANONICAL_ENTITIES
+AUS,Australia,Geographic Reference CANONICAL_ENTITIES
+AUT,Austria,Geographic Reference CANONICAL_ENTITIES
+AZE,Azerbaijan,Geographic Reference CANONICAL_ENTITIES
+BHS,Bahamas,Geographic Reference CANONICAL_ENTITIES
+BHR,Bahrain,Geographic Reference CANONICAL_ENTITIES
+BGD,Bangladesh,Geographic Reference CANONICAL_ENTITIES
+BRB,Barbados,Geographic Reference CANONICAL_ENTITIES
+BLR,Belarus,Geographic Reference CANONICAL_ENTITIES
+BEL,Belgium,Geographic Reference CANONICAL_ENTITIES
+BLZ,Belize,Geographic Reference CANONICAL_ENTITIES
+BEN,Benin,Geographic Reference CANONICAL_ENTITIES
+BMU,Bermuda,Geographic Reference CANONICAL_ENTITIES
+BTN,Bhutan,Geographic Reference CANONICAL_ENTITIES
+BOL,"Bolivia, Plurinational State of",Geographic Reference CANONICAL_ENTITIES
+BES,"Bonaire, Sint Eustatius and Saba",Geographic Reference CANONICAL_ENTITIES
+BIH,Bosnia and Herzegovina,Geographic Reference CANONICAL_ENTITIES
+BWA,Botswana,Geographic Reference CANONICAL_ENTITIES
+BVT,Bouvet Island,Geographic Reference CANONICAL_ENTITIES
+BRA,Brazil,Geographic Reference CANONICAL_ENTITIES
+IOT,British Indian Ocean Territory,Geographic Reference CANONICAL_ENTITIES
+BRN,Brunei Darussalam,Geographic Reference CANONICAL_ENTITIES
+BGR,Bulgaria,Geographic Reference CANONICAL_ENTITIES
+BFA,Burkina Faso,Geographic Reference CANONICAL_ENTITIES
+BDI,Burundi,Geographic Reference CANONICAL_ENTITIES
+CPV,Cabo Verde,Geographic Reference CANONICAL_ENTITIES
+KHM,Cambodia,Geographic Reference CANONICAL_ENTITIES
+CMR,Cameroon,Geographic Reference CANONICAL_ENTITIES
+CAN,Canada,Geographic Reference CANONICAL_ENTITIES
+CYM,Cayman Islands,Geographic Reference CANONICAL_ENTITIES
+CAF,Central African Republic,Geographic Reference CANONICAL_ENTITIES
+TCD,Chad,Geographic Reference CANONICAL_ENTITIES
+CHL,Chile,Geographic Reference CANONICAL_ENTITIES
+CHN,China,Geographic Reference CANONICAL_ENTITIES
+CXR,Christmas Island,Geographic Reference CANONICAL_ENTITIES
+CCK,Cocos (Keeling) Islands,Geographic Reference CANONICAL_ENTITIES
+COL,Colombia,Geographic Reference CANONICAL_ENTITIES
+COM,Comoros,Geographic Reference CANONICAL_ENTITIES
+COG,Congo,Geographic Reference CANONICAL_ENTITIES
+COD,"Congo, Democratic Republic of the",Geographic Reference CANONICAL_ENTITIES
+COK,Cook Islands,Geographic Reference CANONICAL_ENTITIES
+CRI,Costa Rica,Geographic Reference CANONICAL_ENTITIES
+CIV,Côte d'Ivoire,Geographic Reference CANONICAL_ENTITIES
+HRV,Croatia,Geographic Reference CANONICAL_ENTITIES
+CUB,Cuba,Geographic Reference CANONICAL_ENTITIES
+CUW,Curaçao,Geographic Reference CANONICAL_ENTITIES
+CYP,Cyprus,Geographic Reference CANONICAL_ENTITIES
+CZE,Czechia,Geographic Reference CANONICAL_ENTITIES
+DNK,Denmark,Geographic Reference CANONICAL_ENTITIES
+DJI,Djibouti,Geographic Reference CANONICAL_ENTITIES
+DMA,Dominica,Geographic Reference CANONICAL_ENTITIES
+DOM,Dominican Republic,Geographic Reference CANONICAL_ENTITIES
+ECU,Ecuador,Geographic Reference CANONICAL_ENTITIES
+EGY,Egypt,Geographic Reference CANONICAL_ENTITIES
+SLV,El Salvador,Geographic Reference CANONICAL_ENTITIES
+GNQ,Equatorial Guinea,Geographic Reference CANONICAL_ENTITIES
+ERI,Eritrea,Geographic Reference CANONICAL_ENTITIES
+EST,Estonia,Geographic Reference CANONICAL_ENTITIES
+SWZ,Eswatini,Geographic Reference CANONICAL_ENTITIES
+ETH,Ethiopia,Geographic Reference CANONICAL_ENTITIES
+FLK,Falkland Islands (Malvinas),Geographic Reference CANONICAL_ENTITIES
+FRO,Faroe Islands,Geographic Reference CANONICAL_ENTITIES
+FJI,Fiji,Geographic Reference CANONICAL_ENTITIES
+FIN,Finland,Geographic Reference CANONICAL_ENTITIES
+FRA,France,Geographic Reference CANONICAL_ENTITIES
+GUF,French Guiana,Geographic Reference CANONICAL_ENTITIES
+PYF,French Polynesia,Geographic Reference CANONICAL_ENTITIES
+ATF,French Southern Territories,Geographic Reference CANONICAL_ENTITIES
+GAB,Gabon,Geographic Reference CANONICAL_ENTITIES
+GMB,Gambia,Geographic Reference CANONICAL_ENTITIES
+GEO,Georgia,Geographic Reference CANONICAL_ENTITIES
+DEU,Germany,Geographic Reference CANONICAL_ENTITIES
+GHA,Ghana,Geographic Reference CANONICAL_ENTITIES
+GIB,Gibraltar,Geographic Reference CANONICAL_ENTITIES
+GRC,Greece,Geographic Reference CANONICAL_ENTITIES
+GRL,Greenland,Geographic Reference CANONICAL_ENTITIES
+GRD,Grenada,Geographic Reference CANONICAL_ENTITIES
+GLP,Guadeloupe,Geographic Reference CANONICAL_ENTITIES
+GUM,Guam,Geographic Reference CANONICAL_ENTITIES
+GTM,Guatemala,Geographic Reference CANONICAL_ENTITIES
+GGY,Guernsey,Geographic Reference CANONICAL_ENTITIES
+GIN,Guinea,Geographic Reference CANONICAL_ENTITIES
+GNB,Guinea-Bissau,Geographic Reference CANONICAL_ENTITIES
+GUY,Guyana,Geographic Reference CANONICAL_ENTITIES
+HTI,Haiti,Geographic Reference CANONICAL_ENTITIES
+HMD,Heard Island and McDonald Islands,Geographic Reference CANONICAL_ENTITIES
+VAT,Holy See,Geographic Reference CANONICAL_ENTITIES
+HND,Honduras,Geographic Reference CANONICAL_ENTITIES
+HKG,Hong Kong,Geographic Reference CANONICAL_ENTITIES
+HUN,Hungary,Geographic Reference CANONICAL_ENTITIES
+ISL,Iceland,Geographic Reference CANONICAL_ENTITIES
+IND,India,Geographic Reference CANONICAL_ENTITIES
+IDN,Indonesia,Geographic Reference CANONICAL_ENTITIES
+IRN,"Iran, Islamic Republic of",Geographic Reference CANONICAL_ENTITIES
+IRQ,Iraq,Geographic Reference CANONICAL_ENTITIES
+IRL,Ireland,Geographic Reference CANONICAL_ENTITIES
+IMN,Isle of Man,Geographic Reference CANONICAL_ENTITIES
+ISR,Israel,Geographic Reference CANONICAL_ENTITIES
+ITA,Italy,Geographic Reference CANONICAL_ENTITIES
+JAM,Jamaica,Geographic Reference CANONICAL_ENTITIES
+JPN,Japan,Geographic Reference CANONICAL_ENTITIES
+JEY,Jersey,Geographic Reference CANONICAL_ENTITIES
+JOR,Jordan,Geographic Reference CANONICAL_ENTITIES
+KAZ,Kazakhstan,Geographic Reference CANONICAL_ENTITIES
+KEN,Kenya,Geographic Reference CANONICAL_ENTITIES
+KIR,Kiribati,Geographic Reference CANONICAL_ENTITIES
+PRK,"Korea, Democratic People's Republic of",Geographic Reference CANONICAL_ENTITIES
+KOR,"Korea, Republic of",Geographic Reference CANONICAL_ENTITIES
+KWT,Kuwait,Geographic Reference CANONICAL_ENTITIES
+KGZ,Kyrgyzstan,Geographic Reference CANONICAL_ENTITIES
+LAO,Lao People's Democratic Republic,Geographic Reference CANONICAL_ENTITIES
+LVA,Latvia,Geographic Reference CANONICAL_ENTITIES
+LBN,Lebanon,Geographic Reference CANONICAL_ENTITIES
+LSO,Lesotho,Geographic Reference CANONICAL_ENTITIES
+LBR,Liberia,Geographic Reference CANONICAL_ENTITIES
+LBY,Libya,Geographic Reference CANONICAL_ENTITIES
+LIE,Liechtenstein,Geographic Reference CANONICAL_ENTITIES
+LTU,Lithuania,Geographic Reference CANONICAL_ENTITIES
+LUX,Luxembourg,Geographic Reference CANONICAL_ENTITIES
+MAC,Macao,Geographic Reference CANONICAL_ENTITIES
+MDG,Madagascar,Geographic Reference CANONICAL_ENTITIES
+MWI,Malawi,Geographic Reference CANONICAL_ENTITIES
+MYS,Malaysia,Geographic Reference CANONICAL_ENTITIES
+MDV,Maldives,Geographic Reference CANONICAL_ENTITIES
+MLI,Mali,Geographic Reference CANONICAL_ENTITIES
+MLT,Malta,Geographic Reference CANONICAL_ENTITIES
+MHL,Marshall Islands,Geographic Reference CANONICAL_ENTITIES
+MTQ,Martinique,Geographic Reference CANONICAL_ENTITIES
+MRT,Mauritania,Geographic Reference CANONICAL_ENTITIES
+MUS,Mauritius,Geographic Reference CANONICAL_ENTITIES
+MYT,Mayotte,Geographic Reference CANONICAL_ENTITIES
+MEX,Mexico,Geographic Reference CANONICAL_ENTITIES
+FSM,"Micronesia, Federated States of",Geographic Reference CANONICAL_ENTITIES
+MDA,"Moldova, Republic of",Geographic Reference CANONICAL_ENTITIES
+MCO,Monaco,Geographic Reference CANONICAL_ENTITIES
+MNG,Mongolia,Geographic Reference CANONICAL_ENTITIES
+MNE,Montenegro,Geographic Reference CANONICAL_ENTITIES
+MSR,Montserrat,Geographic Reference CANONICAL_ENTITIES
+MAR,Morocco,Geographic Reference CANONICAL_ENTITIES
+MOZ,Mozambique,Geographic Reference CANONICAL_ENTITIES
+MMR,Myanmar,Geographic Reference CANONICAL_ENTITIES
+NAM,Namibia,Geographic Reference CANONICAL_ENTITIES
+NRU,Nauru,Geographic Reference CANONICAL_ENTITIES
+NPL,Nepal,Geographic Reference CANONICAL_ENTITIES
+NLD,"Netherlands, Kingdom of the",Geographic Reference CANONICAL_ENTITIES
+NCL,New Caledonia,Geographic Reference CANONICAL_ENTITIES
+NZL,New Zealand,Geographic Reference CANONICAL_ENTITIES
+NIC,Nicaragua,Geographic Reference CANONICAL_ENTITIES
+NER,Niger,Geographic Reference CANONICAL_ENTITIES
+NGA,Nigeria,Geographic Reference CANONICAL_ENTITIES
+NIU,Niue,Geographic Reference CANONICAL_ENTITIES
+NFK,Norfolk Island,Geographic Reference CANONICAL_ENTITIES
+MKD,North Macedonia,Geographic Reference CANONICAL_ENTITIES
+MNP,Northern Mariana Islands,Geographic Reference CANONICAL_ENTITIES
+NOR,Norway,Geographic Reference CANONICAL_ENTITIES
+OMN,Oman,Geographic Reference CANONICAL_ENTITIES
+PAK,Pakistan,Geographic Reference CANONICAL_ENTITIES
+PLW,Palau,Geographic Reference CANONICAL_ENTITIES
+PSE,"Palestine, State of",Geographic Reference CANONICAL_ENTITIES
+PAN,Panama,Geographic Reference CANONICAL_ENTITIES
+PNG,Papua New Guinea,Geographic Reference CANONICAL_ENTITIES
+PRY,Paraguay,Geographic Reference CANONICAL_ENTITIES
+PER,Peru,Geographic Reference CANONICAL_ENTITIES
+PHL,Philippines,Geographic Reference CANONICAL_ENTITIES
+PCN,Pitcairn,Geographic Reference CANONICAL_ENTITIES
+POL,Poland,Geographic Reference CANONICAL_ENTITIES
+PRT,Portugal,Geographic Reference CANONICAL_ENTITIES
+PRI,Puerto Rico,Geographic Reference CANONICAL_ENTITIES
+QAT,Qatar,Geographic Reference CANONICAL_ENTITIES
+REU,Réunion,Geographic Reference CANONICAL_ENTITIES
+ROU,Romania,Geographic Reference CANONICAL_ENTITIES
+RUS,Russian Federation,Geographic Reference CANONICAL_ENTITIES
+RWA,Rwanda,Geographic Reference CANONICAL_ENTITIES
+BLM,Saint Barthélemy,Geographic Reference CANONICAL_ENTITIES
+SHN,"Saint Helena, Ascension and Tristan da Cunha",Geographic Reference CANONICAL_ENTITIES
+KNA,Saint Kitts and Nevis,Geographic Reference CANONICAL_ENTITIES
+LCA,Saint Lucia,Geographic Reference CANONICAL_ENTITIES
+MAF,Saint Martin (French part),Geographic Reference CANONICAL_ENTITIES
+SPM,Saint Pierre and Miquelon,Geographic Reference CANONICAL_ENTITIES
+VCT,Saint Vincent and the Grenadines,Geographic Reference CANONICAL_ENTITIES
+WSM,Samoa,Geographic Reference CANONICAL_ENTITIES
+SMR,San Marino,Geographic Reference CANONICAL_ENTITIES
+STP,Sao Tome and Principe,Geographic Reference CANONICAL_ENTITIES
+SAU,Saudi Arabia,Geographic Reference CANONICAL_ENTITIES
+SEN,Senegal,Geographic Reference CANONICAL_ENTITIES
+SRB,Serbia,Geographic Reference CANONICAL_ENTITIES
+SYC,Seychelles,Geographic Reference CANONICAL_ENTITIES
+SLE,Sierra Leone,Geographic Reference CANONICAL_ENTITIES
+SGP,Singapore,Geographic Reference CANONICAL_ENTITIES
+SXM,Sint Maarten (Dutch part),Geographic Reference CANONICAL_ENTITIES
+SVK,Slovakia,Geographic Reference CANONICAL_ENTITIES
+SVN,Slovenia,Geographic Reference CANONICAL_ENTITIES
+SLB,Solomon Islands,Geographic Reference CANONICAL_ENTITIES
+SOM,Somalia,Geographic Reference CANONICAL_ENTITIES
+ZAF,South Africa,Geographic Reference CANONICAL_ENTITIES
+SGS,South Georgia and the South Sandwich Islands,Geographic Reference CANONICAL_ENTITIES
+SSD,South Sudan,Geographic Reference CANONICAL_ENTITIES
+ESP,Spain,Geographic Reference CANONICAL_ENTITIES
+LKA,Sri Lanka,Geographic Reference CANONICAL_ENTITIES
+SDN,Sudan,Geographic Reference CANONICAL_ENTITIES
+SUR,Suriname,Geographic Reference CANONICAL_ENTITIES
+SJM,Svalbard and Jan Mayen,Geographic Reference CANONICAL_ENTITIES
+SWE,Sweden,Geographic Reference CANONICAL_ENTITIES
+CHE,Switzerland,Geographic Reference CANONICAL_ENTITIES
+SYR,Syrian Arab Republic,Geographic Reference CANONICAL_ENTITIES
+TWN,"Taiwan, Province of China",Geographic Reference CANONICAL_ENTITIES
+TJK,Tajikistan,Geographic Reference CANONICAL_ENTITIES
+TZA,"Tanzania, United Republic of",Geographic Reference CANONICAL_ENTITIES
+THA,Thailand,Geographic Reference CANONICAL_ENTITIES
+TLS,Timor-Leste,Geographic Reference CANONICAL_ENTITIES
+TGO,Togo,Geographic Reference CANONICAL_ENTITIES
+TKL,Tokelau,Geographic Reference CANONICAL_ENTITIES
+TON,Tonga,Geographic Reference CANONICAL_ENTITIES
+TTO,Trinidad and Tobago,Geographic Reference CANONICAL_ENTITIES
+TUN,Tunisia,Geographic Reference CANONICAL_ENTITIES
+TUR,Türkiye,Geographic Reference CANONICAL_ENTITIES
+TKM,Turkmenistan,Geographic Reference CANONICAL_ENTITIES
+TCA,Turks and Caicos Islands,Geographic Reference CANONICAL_ENTITIES
+TUV,Tuvalu,Geographic Reference CANONICAL_ENTITIES
+UGA,Uganda,Geographic Reference CANONICAL_ENTITIES
+UKR,Ukraine,Geographic Reference CANONICAL_ENTITIES
+ARE,United Arab Emirates,Geographic Reference CANONICAL_ENTITIES
+GBR,United Kingdom of Great Britain and Northern Ireland,Geographic Reference CANONICAL_ENTITIES
+USA,United States of America,Geographic Reference CANONICAL_ENTITIES
+UMI,United States Minor Outlying Islands,Geographic Reference CANONICAL_ENTITIES
+URY,Uruguay,Geographic Reference CANONICAL_ENTITIES
+UZB,Uzbekistan,Geographic Reference CANONICAL_ENTITIES
+VUT,Vanuatu,Geographic Reference CANONICAL_ENTITIES
+VEN,"Venezuela, Bolivarian Republic of",Geographic Reference CANONICAL_ENTITIES
+VNM,Viet Nam,Geographic Reference CANONICAL_ENTITIES
+VGB,Virgin Islands (British),Geographic Reference CANONICAL_ENTITIES
+VIR,Virgin Islands (U.S.),Geographic Reference CANONICAL_ENTITIES
+WLF,Wallis and Futuna,Geographic Reference CANONICAL_ENTITIES
+ESH,Western Sahara,Geographic Reference CANONICAL_ENTITIES
+YEM,Yemen,Geographic Reference CANONICAL_ENTITIES
+ZMB,Zambia,Geographic Reference CANONICAL_ENTITIES
+ZWE,Zimbabwe,Geographic Reference CANONICAL_ENTITIES
+XKX,Kosovo,Geographic Reference CANONICAL_ENTITIES
+CHI,Channel Islands,Geographic Reference CANONICAL_ENTITIES
+XOE,OECS,Geographic Reference CANONICAL_ENTITIES
+XNC,Northern Cyprus,Geographic Reference CANONICAL_ENTITIES
+GBR,United Kingdom,country_classification_2026 (raw files 2026)
+NLD,Netherlands,country_classification_2026 (raw files 2026)
+SVK,Slovak Republic,country_classification_2026 (raw files 2026)
+MDA,Moldova,country_classification_2026 (raw files 2026)
+KOR,"Korea, Rep.",country_classification_2026 (raw files 2026)
+USA,United States,country_classification_2026 (raw files 2026)
+KGZ,Kyrgyz Republic,country_classification_2026 (raw files 2026)
+VNM,Vietnam,country_classification_2026 (raw files 2026)
+EGY,"Egypt, Arab Rep.",country_classification_2026 (raw files 2026)
+IRN,"Iran, Islamic Rep.",country_classification_2026 (raw files 2026)
+BOL,Bolivia,country_classification_2026 (raw files 2026)
+BHS,"Bahamas, The",country_classification_2026 (raw files 2026)
+VEN,"Venezuela, RB",country_classification_2026 (raw files 2026)
+CIV,Cote d'Ivoire,country_classification_2026 (raw files 2026)
+LAO,Lao PDR,country_classification_2026 (raw files 2026)
+GMB,"Gambia, The",country_classification_2026 (raw files 2026)
+TZA,Tanzania,country_classification_2026 (raw files 2026)
+COG,"Congo, Rep.",country_classification_2026 (raw files 2026)
+COD,"Congo, Dem. Rep.",country_classification_2026 (raw files 2026)
+YEM,"Yemen, Rep.",country_classification_2026 (raw files 2026)
+HKG,"Hong Kong SAR, China*",country_classification_2026 (raw files 2026)
+KSV,Kosovo*,country_classification_2026 (raw files 2026)
+FSM,Micronesia (Federated States of),country_classification_2026 (raw files 2026)
+PRI,Puerto Rico*,country_classification_2026 (raw files 2026)
+TWN,"Taiwan, China*",country_classification_2026 (raw files 2026)
+PSE,State of Palestine*,country_classification_2026 (raw files 2026)
+PRK,North Korea,country_classification_2026 (raw files 2026)
+VAT,Vatican City,country_classification_2026 (raw files 2026)
+MAC,"Macao SAR, China",country_classification_2026 (raw files 2026)
+WBG,West Bank and Gaza,country_classification_2026 (raw files 2026)
+MMR,Burma,"Geographic Reference CODE_HISTORY (old name, same entity)"
+COD,Zaire,"Geographic Reference CODE_HISTORY (old name, same entity)"
+TLS,East Timor,"Geographic Reference CODE_HISTORY (old name, same entity)"
+PSE,West Bank and Gaza,"Geographic Reference CODE_HISTORY (old name, same entity)"
+CPV,Cape Verde,"Geographic Reference CODE_HISTORY (old name, same entity)"
+CZE,Czech Republic,"Geographic Reference CODE_HISTORY (old name, same entity)"
+SWZ,Swaziland,"Geographic Reference CODE_HISTORY (old name, same entity)"
+MKD,The former Yugoslav Republic of Macedonia,"Geographic Reference CODE_HISTORY (old name, same entity)"
+TUR,Turkey,"Geographic Reference CODE_HISTORY (old name, same entity)"
+BLR,Byelorussian SSR,"Geographic Reference CODE_HISTORY (old name, same entity)"
+PSE,Palestine,Geographic Reference PUBLISHER_ALIASES
+BUR,Burma,Geographic Reference CODE_HISTORY (old or publisher code)
+YMD,"Yemen, Democratic",Geographic Reference CODE_HISTORY (old or publisher code)
+DDR,German Democratic Republic,Geographic Reference CODE_HISTORY (old or publisher code)
+SUN,USSR,Geographic Reference CODE_HISTORY (old or publisher code)
+CSK,Czechoslovakia,Geographic Reference CODE_HISTORY (old or publisher code)
+NTZ,Neutral Zone,Geographic Reference CODE_HISTORY (old or publisher code)
+ZAR,Zaire,Geographic Reference CODE_HISTORY (old or publisher code)
+FXX,"France, Metropolitan",Geographic Reference CODE_HISTORY (old or publisher code)
+TMP,East Timor,Geographic Reference CODE_HISTORY (old or publisher code)
+ROM,Romania,Geographic Reference CODE_HISTORY (old or publisher code)
+YUG,Yugoslavia,Geographic Reference CODE_HISTORY (old or publisher code)
+SCG,Serbia and Montenegro,Geographic Reference CODE_HISTORY (old or publisher code)
+ANT,Netherlands Antilles,Geographic Reference CODE_HISTORY (old or publisher code)
+KSV,Kosovo,Geographic Reference CODE_HISTORY (old or publisher code)
+CSS,OECS,Geographic Reference CODE_HISTORY (old or publisher code)
+CTU,Northern Cyprus,Geographic Reference CODE_HISTORY (old or publisher code)
+BYS,Byelorussian SSR,Geographic Reference CODE_HISTORY (old or publisher code)
+ARE,UAE,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"
+LAO,Laos,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"
+KOR,South Korea,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"
+GBR,UK,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"
+USA,USA,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"
+RUS,Russia,"common short name, added 28 Oct 2026 (to be confirmed by Nathalie)"

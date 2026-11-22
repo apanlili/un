@@ -1,0 +1,1165 @@
+vintage_code,index_edition,KPI,KPI name,factor_detected,factor_approved,A_without,A1_without,A2_without,B_without,C_without,E_without,A_detected,A1_detected,A2_detected,B_detected,C_detected,E_detected,A_approved,A1_approved,A2_approved,B_approved,C_approved,E_approved,matched_without,matched_detected,matched_approved
+WBL_2026,1021_2026,1079,Can a woman choose where to live in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1080,Can a woman travel outside her home in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1081,Can a woman apply for a passport in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1082,Can a woman travel outside the country in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1083,Can a woman get a job in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1084,Does the law prohibit discrimination in employment based on gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1085,Is there legislation on sexual harassment in employment?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1086,Are there criminal penalties or civil remedies for sexual harassment in employment?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1087,Does the law mandate equal remuneration for work of equal value?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1088,Can a woman work at night in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1089,Can a woman work in a job deemed dangerous in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1090,Can a woman work in an industrial job in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1091,Is there no legal provision that requires a married woman to obey her husband?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1092,"Can a woman be ""head of household"" or ""head of family"" in the same way as a man?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1093,Is there legislation specifically addressing domestic violence?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1094,Can a woman obtain a judgment of divorce in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1095,Does a woman have the same rights to remarry as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1096,Is paid leave of at least 14 weeks available to mothers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1097,Does the government administer 100% of maternity leave benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1098,Is there paid leave available to fathers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1099,Is there paid parental leave?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1100,Is dismissal of pregnant workers prohibited?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1101,Does the law prohibit discrimination in access to credit based on gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1102,Can a woman sign a contract in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1103,Can a woman register a business in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1104,Can a woman open a bank account in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1105,Do men and women have equal ownership rights to immovable property?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1106,Do sons and daughters have equal rights to inherit assets from their parents?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1107,Do female and male surviving spouses have equal rights to inherit assets?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1108,Does the law grant spouses equal administrative authority over assets during marriage?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1109,Does the law provide for the valuation of nonmonetary contributions?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1110,Is the age at which men and women can retire with full pension benefits the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1111,Is the age at which men and women can retire with partial pension benefits the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1112,Is the mandatory retirement age for men and women the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL_2026,1021_2026,1113,Are periods of absence from work due to childcare accounted for in pension benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WPS_2025,1022_2025,1114,Education (years) ,1.0,1.0,87,0,3,30,48,13,87,0,3,30,48,13,87,0,3,30,48,13,120,120,120
+WPS_2025,1022_2025,1115,Financial inclusion (%),1.0,1.0,17,0,103,2,38,21,17,0,103,2,38,21,17,0,103,2,38,21,122,122,122
+WPS_2025,1022_2025,1116,Employment (%),1.0,1.0,174,0,0,0,0,7,174,0,0,0,0,7,174,0,0,0,0,7,174,174,174
+WPS_2025,1022_2025,1117,Cell phone use (%),1.0,1.0,174,0,0,0,1,6,174,0,0,0,1,6,174,0,0,0,1,6,174,174,174
+WPS_2025,1022_2025,1118,Parliamentary representation (%),1.0,1.0,7,0,104,2,58,10,7,0,104,2,58,10,7,0,104,2,58,10,113,113,113
+WPS_2025,1022_2025,1119,Absensce of legal discrimination (aggregate score),1.0,1.0,154,0,0,0,18,9,154,0,0,0,18,9,154,0,0,0,18,9,154,154,154
+WPS_2025,1022_2025,1120,Sex ratio at birth (male to female ratio),1.0,1.0,127,0,41,0,5,8,127,0,41,0,5,8,127,0,41,0,5,8,168,168,168
+WPS_2025,1022_2025,1123,Intimate partner violence (%),1.0,1.0,10,0,135,0,0,36,10,0,135,0,0,36,10,0,135,0,0,36,145,145,145
+WPS_2025,1022_2025,1579,Access to justice,1.0,1.0,174,0,0,0,0,7,174,0,0,0,0,7,174,0,0,0,0,7,174,174,174
+WPS_2025,1022_2025,1580,"Maternal mortality (maternal deaths per 00,000 live births)",1.0,1.0,140,27,5,0,0,9,140,27,5,0,0,9,140,27,5,0,0,9,172,172,172
+WPS_2025,1022_2025,1581,Community safety (%),1.0,1.0,174,0,0,1,0,6,174,0,0,1,0,6,174,0,0,1,0,6,175,175,175
+WPS_2025,1022_2025,1582,Political violence targeting women,1.0,1.0,173,1,0,0,1,6,173,1,0,0,1,6,173,1,0,0,1,6,174,174,174
+WPS_2025,1022_2025,1583,Proximity to conflict,1.0,1.0,174,0,0,1,0,6,174,0,0,1,0,6,174,0,0,1,0,6,175,175,175
+FII_2025,1024_2025,1135,Number of ATMs per 1000 Km²,1.0,1.0,108,0,0,25,1,1,108,0,0,25,1,1,108,0,0,25,1,1,133,133,133
+FII_2025,1024_2025,1136,Number of ATMs per 100000 adults,1.0,1.0,108,0,1,25,0,1,108,0,1,25,0,1,108,0,1,25,0,1,134,134,134
+FII_2025,1024_2025,1137,Number of commercial bank branches 100000 adults,1.0,1.0,97,0,0,26,14,1,97,0,0,26,14,1,97,0,0,26,14,1,123,123,123
+FII_2025,1024_2025,1138,Number of commercial bank branches per 1000 km²,1.0,1.0,109,0,0,27,1,1,109,0,0,27,1,1,109,0,0,27,1,1,136,136,136
+FII_2025,1024_2025,1139,"Used the internet in the past three months (%, age 15+)",1.0,1.0,131,0,0,0,0,1,131,0,0,0,0,1,131,0,0,0,0,1,131,131,131
+FII_2025,1024_2025,1141,Account (% age 15+),1.0,1.0,137,0,0,0,0,1,137,0,0,0,0,1,137,0,0,0,0,1,137,137,137
+FII_2025,1024_2025,1142,Owns a credit card (% age 15+),1.0,1.0,92,0,0,1,45,1,92,0,0,1,45,1,92,0,0,1,45,1,93,93,93
+FII_2025,1024_2025,1143,Owns a debit card (% age 15+),1.0,1.0,138,0,0,0,0,1,138,0,0,0,0,1,138,0,0,0,0,1,138,138,138
+FII_2025,1024_2025,1145,"Number of loan accounts with commercial banks per 1,000 adults",1.0,1.0,73,0,0,16,1,2,73,0,0,16,1,2,73,0,0,16,1,2,89,89,89
+FII_2025,1024_2025,1146,"Main source of emergency funds in 30 days: loan from a bank, employer, or private lender (% age 15+)",1.0,1.0,133,0,0,0,0,1,133,0,0,0,0,1,133,0,0,0,0,1,133,133,133
+FII_2025,1024_2025,1148,Saved at a financial institution (% age 15+),1.0,1.0,138,0,0,0,0,1,138,0,0,0,0,1,138,0,0,0,0,1,138,138,138
+FII_2025,1024_2025,1149,Used a mobile phone or the internet to access an account (% age 15+),1.0,1.0,0,0,133,0,3,1,0,0,133,0,3,1,0,0,133,0,3,1,133,133,133
+FII_2025,1024_2025,1150,Used a mobile phone or the internet to pay bills (% age 15+),1.0,1.0,137,0,0,0,0,1,137,0,0,0,0,1,137,0,0,0,0,1,137,137,137
+FII_2025,1024_2025,1151,Used a mobile phone or the internet to buy something online (% age 15+),1.0,1.0,131,0,0,0,0,1,131,0,0,0,0,1,131,0,0,0,0,1,131,131,131
+FII_2025,1024_2025,1152,Made or received a digital payment (% age 15+),1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1153,"Made a deposit (% with a financial institution account, age 15+)",1.0,1.0,116,0,0,17,0,1,116,0,0,17,0,1,116,0,0,17,0,1,133,133,133
+FII_2025,1024_2025,1154,"Made a withdrawal (% with a financial institution account, age 15+)",1.0,1.0,116,0,0,17,0,1,116,0,0,17,0,1,116,0,0,17,0,1,133,133,133
+FII_2025,1024_2025,1155,Sent or received domestic remittances using an account  (% age 15+),1.0,1.0,96,0,0,0,0,1,96,0,0,0,0,1,96,0,0,0,0,1,96,96,96
+FII_2025,1024_2025,1156,Received government payments (% age 15+),1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1157,"No account because financial institutions are too far away (% without an account, age 15+)",1.0,1.0,52,0,0,0,0,1,52,0,0,0,0,1,52,0,0,0,0,1,52,52,52
+FII_2025,1024_2025,1158,"No account because financial services are too expensive (% without an account, age 15+)",1.0,1.0,53,0,0,0,0,1,53,0,0,0,0,1,53,0,0,0,0,1,53,53,53
+FII_2025,1024_2025,1159,"No account because of insufficient funds (% without an account, age 15+)",1.0,1.0,55,0,0,0,0,1,55,0,0,0,0,1,55,0,0,0,0,1,55,55,55
+FII_2025,1024_2025,1162,"No account because of a lack of trust in financial institutions (% without an account, age 15+)",1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+FII_2025,1024_2025,1163,"No account because of a lack of necessary documentation (% without an account, age 15+)",1.0,1.0,56,0,0,0,0,1,56,0,0,0,0,1,56,0,0,0,0,1,56,56,56
+FII_2025,1024_2025,1223,"Account, female (% age 15+)",1.0,1.0,129,0,1,4,3,1,129,0,1,4,3,1,129,0,1,4,3,1,134,134,134
+FII_2025,1024_2025,1224,"Account, male (% age 15+)",1.0,1.0,127,0,3,3,4,1,127,0,3,3,4,1,127,0,3,3,4,1,133,133,133
+FII_2025,1024_2025,1225,"Owns a credit card,female (% age 15+)",1.0,1.0,69,0,23,2,44,1,69,0,23,2,44,1,69,0,23,2,44,1,94,94,94
+FII_2025,1024_2025,1226,"Owns a credit card, male(% age 15+)",1.0,1.0,69,0,0,3,66,1,69,0,0,3,66,1,69,0,0,3,66,1,72,72,72
+FII_2025,1024_2025,1227,"Owns a debit card, female(% age 15+)",1.0,1.0,119,0,0,0,0,1,119,0,0,0,0,1,119,0,0,0,0,1,119,119,119
+FII_2025,1024_2025,1228,"Owns a debit card, male (% age 15+)",1.0,1.0,119,0,0,0,0,1,119,0,0,0,0,1,119,0,0,0,0,1,119,119,119
+FII_2025,1024_2025,1229,"Saved at a financial institution, female (% age 15+)",1.0,1.0,106,0,0,0,0,1,106,0,0,0,0,1,106,0,0,0,0,1,106,106,106
+FII_2025,1024_2025,1230,"Saved at a financial institution, male (% age 15+)",1.0,1.0,106,0,0,0,0,1,106,0,0,0,0,1,106,0,0,0,0,1,106,106,106
+FII_2025,1024_2025,1231,"Used a mobile phone or the internet to access an account, female (% age 15+)",1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1232,"Used a mobile phone or the internet to access an account, male (% age 15+)",1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1233,"Used a mobile phone or the internet to pay bills, female (% age 15+)",1.0,1.0,110,0,0,0,0,1,110,0,0,0,0,1,110,0,0,0,0,1,110,110,110
+FII_2025,1024_2025,1234,"Used a mobile phone or the internet to pay bills, male (% age 15+)",1.0,1.0,110,0,0,0,0,1,110,0,0,0,0,1,110,0,0,0,0,1,110,110,110
+FII_2025,1024_2025,1235,"Made or received a digital payment, female (% age 15+)",1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1236,"Made or received a digital payment, male (% age 15+)",1.0,1.0,136,0,0,0,0,1,136,0,0,0,0,1,136,0,0,0,0,1,136,136,136
+FII_2025,1024_2025,1330,Own a mobile phone (% age 15+),1.0,1.0,2,0,64,0,65,1,2,0,64,0,65,1,2,0,64,0,65,1,66,66,66
+FII_2025,1024_2025,1331,E-Finance content,1.0,1.0,93,0,0,0,0,1,93,0,0,0,0,1,93,0,0,0,0,1,93,93,93
+FII_2025,1024_2025,1332,Household with a computer (%),100.0,100.0,0,0,0,0,138,0,131,0,0,6,1,0,131,0,0,6,1,0,0,137,137
+FII_2025,1024_2025,1333,Governemnt initiative to make wifi available,1.0,1.0,93,0,0,0,0,2,93,0,0,0,0,2,93,0,0,0,0,2,93,93,93
+FII_2025,1024_2025,1334,International Internet bandwidth (bits per second per Internet user),1.0,1.0,64,10,0,61,3,0,64,10,0,61,3,0,64,10,0,61,3,0,135,135,135
+FII_2025,1024_2025,1335,Propotion of individual using the internet for internet banking,1.0,1.0,56,0,0,23,2,0,56,0,0,23,2,0,56,0,0,23,2,0,79,79,79
+FII_2025,1024_2025,1336,Active mobile broadband subscription per 100 inhabitants,1.0,1.0,111,2,2,3,20,0,111,2,2,3,20,0,111,2,2,3,20,0,118,118,118
+FII_2025,1024_2025,1337,Fixed-broadband subscriptions per 100 inhabitants,1.0,1.0,108,0,8,16,5,1,108,0,8,16,5,1,108,0,8,16,5,1,132,132,132
+FII_2025,1024_2025,1338,"Population coverage, by mobile network technology 3G",1.0,1.0,113,0,1,12,12,1,113,0,1,12,12,1,113,0,1,12,12,1,126,126,126
+FII_2025,1024_2025,1339,Deposit account with commercial banks,1.0,1.0,82,0,0,16,1,1,82,0,0,16,1,1,82,0,0,16,1,1,98,98,98
+FII_2025,1024_2025,1340,Borrowed from a formal financial institution (% age 15+),1.0,1.0,135,0,0,0,0,1,135,0,0,0,0,1,135,0,0,0,0,1,135,135,135
+FII_2025,1024_2025,1341,"Borrowed from a formal financial institution, female (% age 15+)",1.0,1.0,106,0,0,0,0,1,106,0,0,0,0,1,106,0,0,0,0,1,106,106,106
+FII_2025,1024_2025,1342,"Borrowed from a formal financial institution, male (% age 15+)",1.0,1.0,106,0,0,0,0,1,106,0,0,0,0,1,106,0,0,0,0,1,106,106,106
+FII_2025,1024_2025,1343,"Used a mobile phone or the internet to buy something online, female (% age 15+)",1.0,1.0,93,0,0,0,0,1,93,0,0,0,0,1,93,0,0,0,0,1,93,93,93
+FII_2025,1024_2025,1344,"Used a mobile phone or the internet to buy something online, male (% age 15+)",1.0,1.0,93,0,0,0,0,1,93,0,0,0,0,1,93,0,0,0,0,1,93,93,93
+FII_2025,1024_2025,1345,Saved money using mobile money account (% age 15),1.0,1.0,78,0,0,0,0,0,78,0,0,0,0,0,78,0,0,0,0,0,78,78,78
+FII_2025,1024_2025,1346,Borrowed any money using mobile money (% age 15),1.0,1.0,92,0,0,0,0,1,92,0,0,0,0,1,92,0,0,0,0,1,92,92,92
+FII_2025,1024_2025,1347,Ict regulatory environment,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+FII_2025,1024_2025,1348,Regulatory quality,1.0,1.0,138,0,0,0,0,1,138,0,0,0,0,1,138,0,0,0,0,1,138,138,138
+FII_2025,1024_2025,1349,Cybersecurity,1.0,1.0,136,0,0,0,2,0,136,0,0,0,2,0,136,0,0,0,2,0,136,136,136
+FII_2025,1024_2025,1350,Secure internet servers,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+FII_2025,1024_2025,1351,Smart phone cost,1.0,1.0,92,0,0,0,0,1,92,0,0,0,0,1,92,0,0,0,0,1,92,92,92
+FII_2025,1024_2025,1352,Data-only mobile broadband basket,1.0,1.0,135,2,0,1,0,1,135,2,0,1,0,1,135,2,0,1,0,1,138,138,138
+FII_2025,1024_2025,1353,Access to electricity (%),1.0,1.0,134,0,2,1,1,1,134,0,2,1,1,1,134,0,2,1,1,1,137,137,137
+FII_2025,1024_2025,1354,Support for digital literacy,1.0,1.0,94,0,0,0,0,0,94,0,0,0,0,0,94,0,0,0,0,0,94,94,94
+FII_2025,1024_2025,1355,Digital skills among active population,1.0,1.0,125,0,0,0,0,0,125,0,0,0,0,0,125,0,0,0,0,0,125,125,125
+FII_2025,1024_2025,1356,Mean years of schooling,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+FII_2025,1024_2025,1357,Government expenditure on education (% of gdp ),1.0,1.0,93,0,0,37,1,0,93,0,0,37,1,0,93,0,0,37,1,0,130,130,130
+FII_2025,1024_2025,1358,Sent or received domestic remittances: through a money transfer service (% age 15+),1.0,1.0,105,0,0,0,0,1,105,0,0,0,0,1,105,0,0,0,0,1,105,105,105
+ODPI_2022,1026_2022,1249,Comprehensive female e-inclusion plan,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1250,Female digital skills training plan,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1251,Female STEM education plan,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1252,Government e-inclusion strategy,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1253,National broadband strategy,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1254,Funding for broadband buildout,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1255,Technology-neutrality policy for spectrum use,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1256,National digital identification system,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1257,Government efforts to promote 5G,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+ODPI_2022,1026_2022,1258,Online harassment/bullying prevention,1.0,1.0,100,0,0,0,0,0,100,0,0,0,0,0,100,0,0,0,0,0,100,100,100
+HDI_2025,1027_2025,1267,Life expectancy at birth ,1.0,1.0,191,2,0,0,0,0,191,2,0,0,0,0,191,2,0,0,0,0,193,193,193
+HDI_2025,1027_2025,1268,Mean years of schooling ,1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+HDI_2025,1027_2025,1269,Expected years of schooling ,1.0,1.0,178,15,0,0,0,0,178,15,0,0,0,0,178,15,0,0,0,0,193,193,193
+HDI_2025,1027_2025,1270,Gross national income (GNI) per capita,1.0,1.0,184,9,0,0,0,0,184,9,0,0,0,0,184,9,0,0,0,0,193,193,193
+GDI_2025,1030_2025,1306,Life expectancy at birth-female,1.0,1.0,182,2,0,0,0,0,182,2,0,0,0,0,182,2,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1307,Life expectancy at birth-male,1.0,1.0,182,2,0,0,0,0,182,2,0,0,0,0,182,2,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1308,Expected years of schooling-female,1.0,1.0,163,21,0,0,0,0,163,21,0,0,0,0,163,21,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1309,Expected years of schooling-male,1.0,1.0,176,8,0,0,0,0,176,8,0,0,0,0,176,8,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1310,Mean years of schooling-female,1.0,1.0,184,0,0,0,0,0,184,0,0,0,0,0,184,0,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1311,Mean years of schooling-male,1.0,1.0,184,0,0,0,0,0,184,0,0,0,0,0,184,0,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1312,Gross national income (GNI) per capita-female,1.0,1.0,181,3,0,0,0,0,181,3,0,0,0,0,181,3,0,0,0,0,184,184,184
+GDI_2025,1030_2025,1313,Gross national income (GNI) per capita-male,1.0,1.0,166,18,0,0,0,0,166,18,0,0,0,0,166,18,0,0,0,0,184,184,184
+PHDI_2025,1031_2025,1359,Carbon dioxide emissions per capita ,1.0,1.0,156,0,0,0,0,0,156,0,0,0,0,0,156,0,0,0,0,0,156,156,156
+PHDI_2025,1031_2025,1360,Material footprint per capita,1.0,1.0,156,0,0,0,0,0,156,0,0,0,0,0,156,0,0,0,0,0,156,156,156
+PHDI_2025,1031_2025,1361,Adjustment factor for planetary pressures,1.0,1.0,156,0,0,0,0,0,156,0,0,0,0,0,156,0,0,0,0,0,156,156,156
+PHDI_2025,1031_2025,1362,Human development index ,1.0,1.0,156,0,0,0,0,0,156,0,0,0,0,0,156,0,0,0,0,0,156,156,156
+PHDI_2025,1031_2025,1363,Difference from HDI value (%),1.0,1.0,156,0,0,0,0,0,156,0,0,0,0,0,156,0,0,0,0,0,156,156,156
+SDI_2026,1032_2026,1366,Prevalence of undernourishment (%),1.0,1.0,151,2,0,9,0,0,151,2,0,9,0,0,151,2,0,9,0,0,162,162,162
+SDI_2026,1032_2026,1367,Prevalence of stunting in children under 5 years of age (%),1.0,1.0,42,5,0,99,0,22,42,5,0,99,0,22,42,5,0,99,0,22,146,146,146
+SDI_2026,1032_2026,1368,Prevalence of wasting in children under 5 years of age (%),1.0,1.0,82,1,0,85,0,0,82,1,0,85,0,0,82,1,0,85,0,0,168,168,168
+SDI_2026,1032_2026,1369,"Prevalence of obesity, BMI ≥ 30 (% of adult population)",1.0,1.0,152,17,0,0,0,0,152,17,0,0,0,0,152,17,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1370,Human Trophic Level (best 2-3 worst),1.0,1.0,138,17,0,12,0,0,138,17,0,12,0,0,138,17,0,12,0,0,167,167,167
+SDI_2026,1032_2026,1371,Cereal yield (tonnes per hectare of harvested land),1.0,1.0,150,16,0,1,0,0,150,16,0,1,0,0,150,16,0,1,0,0,167,167,167
+SDI_2026,1032_2026,1373,Exports of hazardous pesticides (tonnes per million population),1.0,1.0,78,1,0,66,0,0,78,1,0,66,0,0,78,1,0,66,0,0,145,145,145
+SDI_2026,1032_2026,1374,"Maternal mortality rate (per 100,000 live births) ",1.0,1.0,155,14,0,0,0,0,155,14,0,0,0,0,155,14,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1375,"Neonatal mortality rate (per 1,000 live births)",1.0,1.0,163,6,0,0,0,0,163,6,0,0,0,0,163,6,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1376,"Mortality rate, under-5 (per 1,000 live births)",1.0,1.0,158,11,0,0,0,0,158,11,0,0,0,0,158,11,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1377,"Incidence of tuberculosis (per 100,000 population)",1.0,1.0,167,2,0,0,0,0,167,2,0,0,0,0,167,2,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1378,"New HIV infections (per 1,000 uninfected population)",1.0,1.0,131,0,0,8,0,0,131,0,0,8,0,0,131,0,0,8,0,0,139,139,139
+SDI_2026,1032_2026,1379,"Age-standardized death rate due to cardiovascular disease, cancer, diabetes, or chronique respiratory disease in adults aged 30-70 years (%)",1.0,1.0,149,20,0,0,0,0,149,20,0,0,0,0,149,20,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1380,Age-standardized death rate attributable to household air pollution and ambient air pollution (per 100000 population ),1.0,1.0,169,0,0,0,0,0,169,0,0,0,0,0,169,0,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1381,"Traffic deaths (per 100,000 population)",1.0,1.0,157,12,0,0,0,0,157,12,0,0,0,0,157,12,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1382,Life expectancy at birth (years),1.0,1.0,156,13,0,0,0,0,156,13,0,0,0,0,156,13,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1383,"Adolescent fertility rate (births per 1,000 females aged 15 to 19)",1.0,1.0,77,9,0,83,0,0,77,9,0,83,0,0,77,9,0,83,0,0,169,169,169
+SDI_2026,1032_2026,1384,Births attended by skilled health personnel (%),1.0,1.0,81,0,0,83,0,0,81,0,0,83,0,0,81,0,0,83,0,0,164,164,164
+SDI_2026,1032_2026,1385,Surviving infants who received 2 WHO-recommended vaccines (%),1.0,1.0,166,2,0,0,0,0,166,2,0,0,0,0,166,2,0,0,0,0,168,168,168
+SDI_2026,1032_2026,1386,Universal health coverage (UHC) index of service coverage ,1.0,1.0,164,5,0,0,0,0,164,5,0,0,0,0,164,5,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1387,Subjective well-being ,1.0,1.0,138,4,0,17,0,0,138,4,0,17,0,0,138,4,0,17,0,0,159,159,159
+SDI_2026,1032_2026,1388,Participation rate in pre-primary organized learning (% of children aged 4 to 6),1.0,1.0,83,8,0,70,0,0,83,8,0,70,0,0,83,8,0,70,0,0,161,161,161
+SDI_2026,1032_2026,1389,Net primary enrollment rate (%),1.0,1.0,102,1,0,61,0,0,102,1,0,61,0,0,102,1,0,61,0,0,164,164,164
+SDI_2026,1032_2026,1390,Lower secondary completion rate (%),1.0,1.0,58,7,0,97,0,0,58,7,0,97,0,0,58,7,0,97,0,0,162,162,162
+SDI_2026,1032_2026,1391,Literacy rate (% of population aged 15 to 24),1.0,1.0,96,0,0,70,0,0,96,0,0,70,0,0,96,0,0,70,0,0,166,166,166
+SDI_2026,1032_2026,1392,Demand for family planning satisfied by modern methods (% of females aged 15 to 49),1.0,1.0,161,4,0,0,0,0,161,4,0,0,0,0,161,4,0,0,0,0,165,165,165
+SDI_2026,1032_2026,1393,Ratio of female-to-male mean years of education received (%),1.0,1.0,107,62,0,0,0,0,107,62,0,0,0,0,107,62,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1394,Ratio of female-to-male labor force participation rate (%),1.0,1.0,157,8,0,4,0,0,157,8,0,4,0,0,157,8,0,4,0,0,169,169,169
+SDI_2026,1032_2026,1395,Seats held by women in national parliament (%),1.0,1.0,152,7,0,10,0,0,152,7,0,10,0,0,152,7,0,10,0,0,169,169,169
+SDI_2026,1032_2026,1396,Population using at least basic drinking water services (%),1.0,1.0,161,3,0,4,0,0,161,3,0,4,0,0,161,3,0,4,0,0,168,168,168
+SDI_2026,1032_2026,1397,Population using at least basic sanitation services (%),1.0,1.0,159,0,0,9,0,0,159,0,0,9,0,0,159,0,0,9,0,0,168,168,168
+SDI_2026,1032_2026,1398,Freshwater withdrawal (% of available freshwater resources),1.0,1.0,152,15,0,0,0,0,152,15,0,0,0,0,152,15,0,0,0,0,167,167,167
+SDI_2026,1032_2026,1399,Anthropogenic wastewater that receives treatment (%),1.0,1.0,105,64,0,0,0,0,105,64,0,0,0,0,105,64,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1400,Scarce water consumption embodied in imports (m3 H2O eq/capita),1.0,1.0,151,3,0,0,0,0,151,3,0,0,0,0,151,3,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1401,Population with access to electricity (%),1.0,1.0,168,1,0,0,0,0,168,1,0,0,0,0,168,1,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1402,Population with access to clean fuels and technology for cooking (%),1.0,1.0,155,12,0,0,0,0,155,12,0,0,0,0,155,12,0,0,0,0,167,167,167
+SDI_2026,1032_2026,1403,CO₂ emissions from fuel combustion per total electricity output (MtCO₂/TWh),1.0,1.0,162,6,0,0,0,0,162,6,0,0,0,0,162,6,0,0,0,0,168,168,168
+SDI_2026,1032_2026,1404,Renewable energy share in total final energy consumption (%),1.0,1.0,132,37,0,0,0,0,132,37,0,0,0,0,132,37,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1405,Adjusted GDP growth (%),1.0,1.0,160,0,0,5,0,0,160,0,0,5,0,0,160,0,0,5,0,0,165,165,165
+SDI_2026,1032_2026,1406,"Victims of modern slavery (per 1,000 population)",1.0,1.0,152,2,0,0,0,0,152,2,0,0,0,0,152,2,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1407,Adults with an account at a bank or other financial institution or with a mobile,1.0,1.0,135,0,0,21,0,0,135,0,0,21,0,0,135,0,0,21,0,0,156,156,156
+SDI_2026,1032_2026,1408,"Unemployment rate (% of total labor force, ages 15+)",1.0,1.0,159,6,0,4,0,0,159,6,0,4,0,0,159,6,0,4,0,0,169,169,169
+SDI_2026,1032_2026,1409,Fundamental labor rights are effectively guaranteed (worst 0–1 best),1.0,1.0,131,4,0,0,0,0,131,4,0,0,0,0,131,4,0,0,0,0,135,135,135
+SDI_2026,1032_2026,1412,Rural population with access to all-season roads (%),1.0,1.0,122,47,0,0,0,0,122,47,0,0,0,0,122,47,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1413,Population using the internet (%),1.0,1.0,160,0,0,9,0,0,160,0,0,9,0,0,160,0,0,9,0,0,169,169,169
+SDI_2026,1032_2026,1414,Mobile broadband subscriptions (per 100 population),1.0,1.0,94,69,0,6,0,0,94,69,0,6,0,0,94,69,0,6,0,0,169,169,169
+SDI_2026,1032_2026,1415,Logistics Performance Index: Quality of trade and transport-related infrastructure,1.0,1.0,116,17,0,29,0,0,116,17,0,29,0,0,116,17,0,29,0,0,162,162,162
+SDI_2026,1032_2026,1416,The Times Higher Education Universities Ranking: Average score of top 3 universities,1.0,1.0,132,33,0,4,0,0,132,33,0,4,0,0,132,33,0,4,0,0,169,169,169
+SDI_2026,1032_2026,1417,"Articles published in academic journals (per 1,000 population)",1.0,1.0,122,45,0,2,0,0,122,45,0,2,0,0,122,45,0,2,0,0,169,169,169
+SDI_2026,1032_2026,1418,Expenditure on research and development (% of GDP),1.0,1.0,81,2,0,67,0,0,81,2,0,67,0,0,81,2,0,67,0,0,150,150,150
+SDI_2026,1032_2026,1419,Gini coefficient,1.0,1.0,43,9,0,101,0,0,43,9,0,101,0,0,43,9,0,101,0,0,153,153,153
+SDI_2026,1032_2026,1420,Palma ratio,1.0,1.0,43,9,0,101,0,0,43,9,0,101,0,0,43,9,0,101,0,0,153,153,153
+SDI_2026,1032_2026,1421,Proportion of urban population living in slums (%),1.0,1.0,100,2,3,48,13,0,100,2,3,48,13,0,100,2,3,48,13,0,153,153,153
+SDI_2026,1032_2026,1422,Annual mean concentration of particulate matter of less than 2.5 microns in diametre,1.0,1.0,160,8,0,0,0,0,160,8,0,0,0,0,160,8,0,0,0,0,168,168,168
+SDI_2026,1032_2026,1423,"Access to improved water source, piped (% of urban population)",1.0,1.0,145,0,0,10,0,0,145,0,0,10,0,0,145,0,0,10,0,0,155,155,155
+SDI_2026,1032_2026,1424,Population with convenient access to public transport in cities (%),1.0,1.0,151,2,0,0,0,0,151,2,0,0,0,0,151,2,0,0,0,0,153,153,153
+SDI_2026,1032_2026,1425,Municipal solid waste (kg/capita/day),1.0,1.0,165,4,0,0,0,0,165,4,0,0,0,0,165,4,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1426,Electronic waste (kg/capita),1.0,1.0,168,0,0,0,0,0,168,0,0,0,0,0,168,0,0,0,0,0,168,168,168
+SDI_2026,1032_2026,1429,Production-based nitrogen emissions (kg/capita),1.0,1.0,147,7,0,0,0,0,147,7,0,0,0,0,147,7,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1430,Nitrogen emissions embodied in imports (kg/capita),1.0,1.0,152,2,0,0,0,0,152,2,0,0,0,0,152,2,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1431,Exports of plastic waste (kg/capita),1.0,1.0,106,9,0,40,0,0,106,9,0,40,0,0,106,9,0,40,0,0,155,155,155
+SDI_2026,1032_2026,1432,CO₂ emissions from fossil fuel combustion and cement production (tCO2/capita),1.0,1.0,162,7,0,0,0,0,162,7,0,0,0,0,162,7,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1433,GHG  emissions embodied in imports (tCO₂/capita),1.0,1.0,152,2,0,0,0,0,152,2,0,0,0,0,152,2,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1434,CO₂ emissions embodied in fossil fuel exports (kg/capita),1.0,1.0,108,4,0,51,0,0,108,4,0,51,0,0,108,4,0,51,0,0,163,163,163
+SDI_2026,1032_2026,1435,Mean area that is protected in marine sites important to biodiversity (%) ,1.0,1.0,123,0,0,0,0,0,123,0,0,0,0,0,123,0,0,0,0,0,123,123,123
+SDI_2026,1032_2026,1436,Ocean Health Index: Clean Waters score (worst 0-100 best),1.0,1.0,127,2,0,0,0,0,127,2,0,0,0,0,127,2,0,0,0,0,129,129,129
+SDI_2026,1032_2026,1437,Fish caught from overexploited or collapsed stocks (% of total catch),1.0,1.0,101,0,0,0,0,0,101,0,0,0,0,0,101,0,0,0,0,0,101,101,101
+SDI_2026,1032_2026,1438,Fish caught by trawling or dredging (%),1.0,1.0,94,24,0,9,0,0,94,24,0,9,0,0,94,24,0,9,0,0,127,127,127
+SDI_2026,1032_2026,1439,Fish caught that are then discarded (%),1.0,1.0,108,14,0,7,0,0,108,14,0,7,0,0,108,14,0,7,0,0,129,129,129
+SDI_2026,1032_2026,1440,Marine biodiversity threats embodied in imports (per million population),1.0,1.0,153,2,0,0,0,0,153,2,0,0,0,0,153,2,0,0,0,0,155,155,155
+SDI_2026,1032_2026,1441,Mean area that is protected in terrestrial sites important to biodiversity (%),1.0,1.0,169,0,0,0,0,0,169,0,0,0,0,0,169,0,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1442,Mean area that is protected in freshwater sites important to biodiversity (%),1.0,1.0,154,0,0,0,0,0,154,0,0,0,0,0,154,0,0,0,0,0,154,154,154
+SDI_2026,1032_2026,1443,Red List Index of species survival (worst 0-1 best) ,1.0,1.0,164,2,0,0,0,0,164,2,0,0,0,0,164,2,0,0,0,0,166,166,166
+SDI_2026,1032_2026,1444,"Permanent deforestation (% of forest area, 3-year average)",1.0,1.0,123,6,0,0,0,0,123,6,0,0,0,0,123,6,0,0,0,0,129,129,129
+SDI_2026,1032_2026,1446,"Homicides (per 100,000 population)",1.0,1.0,75,7,0,67,0,0,75,7,0,67,0,0,75,7,0,67,0,0,149,149,149
+SDI_2026,1032_2026,1447,Unsentenced detainees (% of prison population),1.0,1.0,54,1,0,97,0,0,54,1,0,97,0,0,54,1,0,97,0,0,152,152,152
+SDI_2026,1032_2026,1449,Birth registrations with civil authority (% of children under age 5),1.0,1.0,31,1,0,132,0,0,31,1,0,132,0,0,31,1,0,132,0,0,164,164,164
+SDI_2026,1032_2026,1450,Corruption Perceptions Index (worst 0-100 best),1.0,1.0,165,4,0,0,0,0,165,4,0,0,0,0,165,4,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1451,Children involved in child labor (% of population aged 5 to 14),1.0,1.0,64,1,0,60,0,0,64,1,0,60,0,0,64,1,0,60,0,0,125,125,125
+SDI_2026,1032_2026,1452,"Exports of major conventional weapons (TIV constant million USD per 100,000 population)",1.0,1.0,144,4,0,21,0,0,144,4,0,21,0,0,144,4,0,21,0,0,169,169,169
+SDI_2026,1032_2026,1453,Press Freedom Index (worst 0-100 best),1.0,1.0,123,43,0,0,0,0,123,43,0,0,0,0,123,43,0,0,0,0,166,166,166
+SDI_2026,1032_2026,1454,Access to and affordability of justice (worst 0–1 best),1.0,1.0,128,7,0,0,0,0,128,7,0,0,0,0,128,7,0,0,0,0,135,135,135
+SDI_2026,1032_2026,1455,Timeliness of administrative proceedings (worst 0 - 1 best),1.0,1.0,132,3,0,0,0,0,132,3,0,0,0,0,132,3,0,0,0,0,135,135,135
+SDI_2026,1032_2026,1456,Expropriations are lawful and adequately compensated (worst 0 - 1 best),1.0,1.0,107,28,0,0,0,0,107,28,0,0,0,0,107,28,0,0,0,0,135,135,135
+SDI_2026,1032_2026,1457,Government spending on health and education (% of GDP),1.0,1.0,164,2,0,1,0,0,164,2,0,1,0,0,164,2,0,1,0,0,167,167,167
+SDI_2026,1032_2026,1458,For high-income and all OECD DAC countries: International concessional public fi,1.0,1.0,37,3,0,2,0,0,37,3,0,2,0,0,37,3,0,2,0,0,42,42,42
+SDI_2026,1032_2026,1459,Other countries: Government revenue excluding grants (% of GDP),1.0,1.0,33,3,0,53,0,0,33,3,0,53,0,0,33,3,0,53,0,0,89,89,89
+SDI_2026,1032_2026,1460,Corporate Tax Haven Score (best 0-100 worst),1.0,1.0,169,0,0,0,0,0,169,0,0,0,0,0,169,0,0,0,0,0,169,169,169
+SDI_2026,1032_2026,1461,Statistical Performance Index (worst 0-100 best),1.0,1.0,167,0,0,0,0,0,167,0,0,0,0,0,167,0,0,0,0,0,167,167,167
+SDI_2026,1032_2026,1697,Imported deforestation (m²/capita),1.0,1.0,150,3,0,0,0,0,150,3,0,0,0,0,150,3,0,0,0,0,153,153,153
+SDI_2026,1032_2026,1698,Crime is effectively controlled ,1.0,1.0,129,6,0,0,0,0,129,6,0,0,0,0,129,6,0,0,0,0,135,135,135
+SDI_2026,1032_2026,1699,Index  of countries support to UN based multilateralism ,1.0,1.0,165,4,0,0,0,0,165,4,0,0,0,0,165,4,0,0,0,0,169,169,169
+SDI_2026,1032_2026,3235,Minimum dietary diversity among children aged 6-23 months (%),1.0,1.0,1,41,0,103,0,0,1,41,0,103,0,0,1,41,0,103,0,0,145,145,145
+SDI_2026,1032_2026,3236,Total patent applications by applicant's origin (per million population),1.0,1.0,116,22,0,27,0,0,116,22,0,27,0,0,116,22,0,27,0,0,165,165,165
+SDI_2026,1032_2026,3237,Shifted profits of multinationals (US$ billion),1.0,1.0,167,2,0,0,0,0,167,2,0,0,0,0,167,2,0,0,0,0,169,169,169
+SDI_2026,1032_2026,3617,Poverty headcount ratio at $3.00/day (%),1.0,1.0,152,5,0,0,0,0,152,5,0,0,0,0,152,5,0,0,0,0,157,157,157
+SDI_2026,1032_2026,3618,Poverty headcount ratio at $4.20/day (%),1.0,1.0,134,23,0,0,0,0,134,23,0,0,0,0,134,23,0,0,0,0,157,157,157
+SDI_2026,1032_2026,3619,Progress towards productive and sustainable agriculture (worst 1-5 best),1.0,1.0,167,0,0,1,0,0,167,0,0,1,0,0,167,0,0,1,0,0,168,168,168
+SDI_2026,1032_2026,3620,E-government: Online Services Index,1.0,1.0,166,3,0,0,0,0,166,3,0,0,0,0,166,3,0,0,0,0,169,169,169
+SDI_2026,1032_2026,3621,"Air pollution associated with imports (DALYs per 1,000 population)",1.0,1.0,153,1,0,0,0,0,153,1,0,0,0,0,153,1,0,0,0,0,154,154,154
+SDI_2026,1032_2026,3622,"Production-based air pollution (DALYs per 1,000 population)",1.0,1.0,149,3,0,0,0,0,149,3,0,0,0,0,149,3,0,0,0,0,152,152,152
+EPI_2026,1034_2026,1584,Projected GHG Emissions in 2050,1.0,1.0,106,71,0,0,0,0,106,71,0,0,0,0,106,71,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1585,CO2 Growth Rate,1.0,1.0,167,10,0,0,0,0,167,10,0,0,0,0,167,10,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1586,CH4 Growth Rate,1.0,1.0,173,4,0,0,0,0,173,4,0,0,0,0,173,4,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1588, GHG intensity trend,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1589,F-Gas Growth Rate,1.0,1.0,145,3,0,0,0,0,145,3,0,0,0,0,145,3,0,0,0,0,148,148,148
+EPI_2026,1034_2026,1590,Black Carbon Growth Rate,1.0,1.0,155,22,0,0,0,0,155,22,0,0,0,0,155,22,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1591, GHG emissions per capita,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1592,N2O Growth Rate,1.0,1.0,158,19,0,0,0,0,158,19,0,0,0,0,158,19,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1593,Terrestrial Biome Protection (national),1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1596,Protected Areas Rep. Index,1.0,1.0,176,0,0,0,0,0,176,0,0,0,0,0,176,0,0,0,0,0,176,176,176
+EPI_2026,1034_2026,1597,Species Habitat Index,1.0,1.0,104,24,0,0,0,0,104,24,0,0,0,0,104,24,0,0,0,0,128,128,128
+EPI_2026,1034_2026,1598,Species Protection Index,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1604,Marine trophic index,1.0,1.0,128,5,0,0,0,0,128,5,0,0,0,0,128,5,0,0,0,0,133,133,133
+EPI_2026,1034_2026,1606,SO2 Growth Rate,1.0,1.0,148,29,0,0,0,0,148,29,0,0,0,0,148,29,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1607,NOX Growth Rate,1.0,1.0,153,24,0,0,0,0,153,24,0,0,0,0,153,24,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1608,Sustainable Nitrogen Mgmt. Index,1.0,1.0,174,1,0,0,0,2,174,1,0,0,0,2,174,1,0,0,0,2,175,175,175
+EPI_2026,1034_2026,1610,Wastewater Treatment,1.0,1.0,124,0,0,47,6,0,124,0,0,47,6,0,124,0,0,47,6,0,171,171,171
+EPI_2026,1034_2026,1611,PM2.5 Exposure ,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1612,Household Solid Fuels,1.0,1.0,150,27,0,0,0,0,150,27,0,0,0,0,150,27,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1613,Ozone Exposure,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1614,NOx Exposure,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1615,SO2 Exposure,1.0,1.0,166,11,0,0,0,0,166,11,0,0,0,0,166,11,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1616,CO Exposure,1.0,1.0,174,3,0,0,0,0,174,3,0,0,0,0,174,3,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1617,VOC Exposure,1.0,1.0,162,15,0,0,0,0,162,15,0,0,0,0,162,15,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1618,Unsafe Drinking Water,1.0,1.0,175,2,0,0,0,0,175,2,0,0,0,0,175,2,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1619,Unsafe Sanitation,1.0,1.0,173,4,0,0,0,0,173,4,0,0,0,0,173,4,0,0,0,0,177,177,177
+EPI_2026,1034_2026,1620,Lead Exposure,1.0,1.0,172,5,0,0,0,0,172,5,0,0,0,0,172,5,0,0,0,0,177,177,177
+EPI_2026,1034_2026,3204,Controlled Solid Waste,1.0,1.0,70,0,0,86,0,21,70,0,0,86,0,21,70,0,0,86,0,21,156,156,156
+EPI_2026,1034_2026,3206,Marine KBA Protection,1.0,1.0,125,0,0,0,0,0,125,0,0,0,0,0,125,0,0,0,0,0,125,125,125
+EPI_2026,1034_2026,3207,Marine Habitat Protection,1.0,1.0,111,0,0,0,0,0,111,0,0,0,0,0,111,0,0,0,0,0,111,111,111
+EPI_2026,1034_2026,3208,Marine Protection Effectiveness,1.0,1.0,73,46,0,2,0,0,73,46,0,2,0,0,73,46,0,2,0,0,121,121,121
+EPI_2026,1034_2026,3209,Terrestrial KBA Protection,1.0,1.0,177,0,0,0,0,0,177,0,0,0,0,0,177,0,0,0,0,0,177,177,177
+EPI_2026,1034_2026,3212,Red List Index,1.0,1.0,165,11,0,0,0,0,165,11,0,0,0,0,165,11,0,0,0,0,176,176,176
+EPI_2026,1034_2026,3213,Bioclimatic Ecosystem Resilience,1.0,1.0,166,10,0,0,0,0,166,10,0,0,0,0,166,10,0,0,0,0,176,176,176
+EPI_2026,1034_2026,3219,Fish Catch Discarded,1.0,1.0,120,0,0,8,0,0,120,0,0,8,0,0,120,0,0,8,0,0,128,128,128
+EPI_2026,1034_2026,3220,Domestic Bottom Trawling and Dredging,1.0,1.0,133,0,0,0,0,0,133,0,0,0,0,0,133,0,0,0,0,0,133,133,133
+EPI_2026,1034_2026,3221,Bottom trawling in global ocean,1.0,1.0,133,0,0,0,0,0,133,0,0,0,0,0,133,0,0,0,0,0,133,133,133
+EPI_2026,1034_2026,3224,Phosphorus surplus,1.0,1.0,175,0,0,0,0,0,175,0,0,0,0,0,175,0,0,0,0,0,175,175,175
+EPI_2026,1034_2026,3225,Pesticide pollution risk,1.0,1.0,176,1,0,0,0,0,176,1,0,0,0,0,176,1,0,0,0,0,177,177,177
+EPI_2026,1034_2026,3226,Relative Crop Yield,1.0,1.0,111,1,0,4,0,0,111,1,0,4,0,0,111,1,0,4,0,0,116,116,116
+EPI_2026,1034_2026,3230,Net carbon fluxes from land cover change,1.0,1.0,160,0,0,0,0,0,160,0,0,0,0,0,160,0,0,0,0,0,160,160,160
+EPI_2026,1034_2026,3721,Biodiversity Habitat Index,1.0,1.0,173,3,0,0,0,0,173,3,0,0,0,0,173,3,0,0,0,0,176,176,176
+EPI_2026,1034_2026,3722,Protected Area Connectedness Index,1.0,1.0,176,0,0,0,0,0,176,0,0,0,0,0,176,0,0,0,0,0,176,176,176
+EPI_2026,1034_2026,3723,Tree cover loss,1.0,1.0,161,0,0,0,0,0,161,0,0,0,0,0,161,0,0,0,0,0,161,161,161
+EPI_2026,1034_2026,3724,Tree cover loss within KBAs,1.0,1.0,157,0,0,0,0,0,157,0,0,0,0,0,157,0,0,0,0,0,157,157,157
+EPI_2026,1034_2026,3725,Grassland conversion,1.0,1.0,155,0,0,0,0,0,155,0,0,0,0,0,155,0,0,0,0,0,155,155,155
+EPI_2026,1034_2026,3726,Grassland conversion within KBAs,1.0,1.0,154,0,0,0,0,0,154,0,0,0,0,0,154,0,0,0,0,0,154,154,154
+WBL2_2026,1035_2026,1661,Can a woman choose where to live in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1663,Can a woman travel outside her home in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1665,Can a woman get a job in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1667,Does the law prohibit discrimination in employment based on gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1669,Does the law mandate equal remuneration for work of equal value?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1670,Can a woman work at night in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1673,Is the law free of legal provisions that require a married woman to obey her husband?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1674,Can a woman be “head of household” or “head of family” in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1675,Can a woman obtain a judgment of divorce in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1676,Does a woman have the same rights to remarry as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1677,Is paid leave of at least 14 weeks available to mothers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1678,Are leave benefits for mothers paid solely by the government?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1679,Is paid leave available to fathers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1680,Is dismissal of pregnant workers prohibited?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1686,Does the law prohibit discrimination in access to credit based on gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1687,Does the law prescribe a gender quota for corporate boards?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1688,Does the law include gender-sensitive procurement provisions for public procurement processes?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1690,Do sons and daughters have equal rights to inherit assets?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1691,Do male and female surviving spouses have equal rights to inherit assets?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1692,Does the law provide for the valuation of nonmonetary contributions?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1693,Are the ages at which a woman and a man can retire with full pension benefits the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1695,Is the mandatory retirement age for a woman and a man the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,1696,Are periods of absence due to childcare accounted for in pension benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3530,Is the legal age of marriage 18 or higher for boys and girls?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3531,Is the law free of parental consent exceptions to the legal age of marriage (or is the age of marriage with parental consent 18 or higher)?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3532,Is marriage under the legal age void or voidable?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3533,"Are there penalties for adults who authorize, celebrate, register, or enter into child marriage?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3534,Is there legislation on sexual harassment in employment with criminal penalties or civil remedies?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3535,Is there legislation on sexual harassment in education/schools with criminal penalties or civil remedies?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3536,Is there legislation on sexual harassment in public places (or on transportation) with criminal penalties or civil remedies?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3537,Is there legislation on cyberharassment or cyberstalking with criminal penalties or civil remedies?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3538,Is there a law or legal provision on domestic violence?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3539,Does legislation on domestic violence establish criminal penalties?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3540,Does legislation on domestic violence provide for protection orders?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3541,"Does legislation on domestic violence address physical, sexual (including marital rape), psychological, and financial/economic violence?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3542,Does legislation on domestic violence address physical violence?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3543,Does legislation on domestic violence address psychological violence?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3544,Does legislation on domestic violence address economic or financial violence?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3545,"Does legislation on domestic violence address sexual violence, including marital rape?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3546,Does the law specifically criminalize femicide (the intentional killing of a woman with a genderrelated motivation)?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3547,Does the law provide for aggravated penalties for the intentional killing of women?,1.0,1.0,168,0,0,0,0,0,168,0,0,0,0,0,168,0,0,0,0,0,168,168,168
+WBL2_2026,1035_2026,3548,Does the law allow a woman to travel abroad in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3549,Does the law allow a woman to apply for a passport in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3550,Does a women have the same legal rights to confer nationality to her children?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3551,Does a women have the same legal rights to confer nationality to her husband?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3552,Does the law prohibit discrimination in recruitment based on marital status?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3553,Does the law prohibit discrimination in recruitment based on parental status?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3554,Does the law prohibit discrimination in recruitment based on age?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3555,Does the law allow employees to request flexibility regarding the time of work?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3556,Does the law allow employees to request flexibility regarding the place of work?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3557,Can a woman work in a job deemed hazardous in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3558,Can a woman work in a job deemed arduous in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3559,Can a woman work in a job deemed morally inappropriate in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3560,Is the law free of legal provisions that explicitly give the relevant government authority the power to restrict or prohibit women from working in jobs deemed dangerous?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3561,Can a woman work in the mining sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3562,Can a woman work in the construction sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3563,Can a woman work in the manufacturing sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3564,Can a woman work in the agriculture sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3565,Can a woman work in the transportation sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3566,Can a woman work in the energy sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3567,Can a woman work in the water sector in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3568,Is the law free of legal provisions that explicitly give the relevant government authority the power to restrict or prohibit women from working in different economic sectors?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3569,Does the law establish the provision of center-based childcare services by the government?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3570,Does the law establish the provision of childcare services by private centers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3571,Does the law establish the provision of childcare services by employers not conditional on female employees?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3572,Does the law establish any form of financial support for families for childcare services?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3573,Does the law establish tax incentives for families for childcare services?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3574,Does the law establish any form of financial support for private childcare centers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3575,Does the law establish tax incentives for private childcare centers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3576,Does the law establish any form of financial support for employers for providing or supporting childcare services for their employees?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3577,Does the law establish tax incentives for employers for providing or supporting childcare services for their employees?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3578,Does the law establish caregiver-to-child ratio or a maximum group size in childcare centers (public or private)?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3579,Does the law establish a minimum level of specialized education or training for educators in childcare centers (public or private)?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3580,Does the law establish mandatory periodic inspection of childcare centers (public or private) by authorized bodies or periodic reporting by childcare centers (public or private) to authorized bodies?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3581,Does the law allow a woman to sign a contract in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3582,Does the law allow a woman to register a business in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3583,Does the law allow a woman to open a bank account in the same way as a man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3584,"Does the law grant men and women equal ownership rights over immovable property, excluding land?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3585,"Does the law grant men and women equal administrative authority over immovable property, excluding land?",1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3586,Does the law grant men and women equal ownership rights over land?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3587,Does the law grant men and women equal administrative authority over land?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3588,Does the law specify equal eligibility criteria for widows and widowers to access survivor pension benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3589,Does the law specify an equal minimum age at which spouses can receive survivor benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3590,Does the law specify that benefit payments are paid in installments for widows and widowers?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3591,Does the Law Allow a Woman to Choose Where to Live in the Same Way as a Man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3592,Does the Law Allow a Woman to Leave the Marital Home and Travel Domestically in the Same Way as a Man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3593,Does the Law Allow Women to Get a Job in the Same Way as a Man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3594,Does the Law Prohibit Discrimination in Employment Based on Gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3595,Does the Law Mandate Equal Remuneration for Work of Equal Value?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3596,Can a Woman Work at Night in the Same Way as a Man?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3597,Does the Law Prohibit Discrimination in Access to Credit Based on Gender?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3598,Does the Law Prescribe a Gender Quota for Corporate Boards?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3599,Does the Law Include Gender-Responsive Procurement Provisions for Public Procurement Processes?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3600,Does the Law Grant Equal Inheritance Rights to Sons and Daughters?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3601,Does the Law Grant Equal Inheritance Rights to Male and Female Surviving Spouses?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3602,Does the Law Provide for the Valuation of Nonmonetary Contributions in the Case of the Dissolution of Marriage?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3603,Are the ages at which a woman and a man can retire the same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3604,Is the Mandatory Retirement Age for a Woman and a Man the Same?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WBL2_2026,1035_2026,3605,Are Periods of Absence Due to Childcare Accounted for in the Calculation of Pension Benefits?,1.0,1.0,190,0,0,0,0,0,190,0,0,0,0,0,190,0,0,0,0,0,190,190,190
+WPF_2026,1036_2026,1700,Political Context,1.0,1.0,175,0,0,0,0,3,175,0,0,0,0,3,175,0,0,0,0,3,175,175,175
+WPF_2026,1036_2026,1701,Economic Context,1.0,1.0,175,0,0,0,0,3,175,0,0,0,0,3,175,0,0,0,0,3,175,175,175
+WPF_2026,1036_2026,1702,Legal Context,1.0,1.0,175,0,0,0,0,3,175,0,0,0,0,3,175,0,0,0,0,3,175,175,175
+WPF_2026,1036_2026,1703,Social Context,1.0,1.0,175,0,0,0,0,3,175,0,0,0,0,3,175,0,0,0,0,3,175,175,175
+WPF_2026,1036_2026,1704,Safety,1.0,1.0,174,0,0,0,1,3,174,0,0,0,1,3,174,0,0,0,1,3,174,174,174
+GTMI_2022,1037_2022,1705,Is there a shared cloud platform available for all government entities?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1706,Type of cloud platform established,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1707,Government Cloud data hosting policy?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1708,Cloud services provided,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1709,Is there one shared Government Cloud platform or several?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1710,"Monitoring & publishing of cloud usage, security, savings, etc.?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1711,Is there a government enterprise architecture framework?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1712,GEA operational status,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1713,GEA scope > Is there a shared GEA?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1714,Which entity is maintaining/extending GEA?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1715,Which entity is monitoring compliance with GEA?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1716,"Monitoring & publishing of GEA usage, compliance, benefits, etc.?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1717,Is there a government interoperability framework?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1718,GIF operational status,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1719,GIF scope > Is there a shared GIF?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1720,Is there a data quality framework?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1721,Is there a system to monitor the 'uptime' of government information systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1722,Is there guidance for replacing legacy government information systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1723,"Monitoring & publishing of GIF usage, compliance, benefits?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1724,Is there a government service bus platform?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1725,GSB operational status,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1726,GSB scope > Is there a shared GSB platform?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1727,"Monitoring & publishing of GSB usage, security, savings?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1728,Is there an operational FMIS in place to support core PFM functions?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1729,FMIS functional capabilities,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1730,Scope of FMIS (coverage of budgets),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1731,Type of FMIS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1732,Is there a unified budget classification/chart of accounts?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1733,Does FMIS capture expenses linked to the SDGs and other strategic goals?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1734,Does FMIS capture non-financial data (KPIs) on programs/projects?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1735,Does FMIS exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1736,"Governance of FMIS operations (compliance, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1737,Is there a TSA supported by FMIS to automate payments and bank reconciliation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1738,Scope of TSA operations,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1739,Type of electronic payment systems in place,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1740,Is there a TSA interface linking FMIS with the Central Bank systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1741,"Governance of TSA operations (compliance, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1742,Is there a Tax Management Information System in place?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1743,Type of TMIS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1744,Does TMIS exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1745,"Governance of TMIS operations (compliance, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1746,Is there a Customs Management Information System in place?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1747,Type of CMIS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1748,Does CMIS exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1749,"Governance of CMIS operations (compliance, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1750,Is there a Human Resources Management Information System with self-service portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1751,Type of HRMIS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1752,HRMIS topology,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1753,Is there a HRMIS self-service portal for employees and managers?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1754,Does HRMIS exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1755,Does HRMIS use national ID as primary or secondary identifier?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1756,"Governance of HRMIS operations (registers, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1757,Is there a Payroll System (MIS) linked with HRMIS?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1758,Type of Payroll System software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1759,Payroll System topology,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1760,"Governance of Payroll System operations (registers, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1761,Is there a Social Insurance system (non-health) providing pensions (including public sector) and other SI programs?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1762,Status of public sector SI / Pension MIS platform,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1763,Type of primary SI / Pension MIS platform,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1764,Is primary SI / Pension MIS exchanging data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1765,Does the primary SI / Pension MIS use national ID as primary or secondary identifier?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1766,Are all SI / Pension beneficiary records fully digitized?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1767,Are all active insured public employee records fully digitized?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1768,Can a contribution report and payment be submitted online?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1769,"Governance of SI / Pension MIS operations (registers, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1770,Is there an e-Procurement portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1771,e-Procurement Portal capabilities,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1772,e-Procurement data published in line with OCDS?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1773,Does eProcurement Portal exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1774,"Governance of eProcurement operations (registers, security, audit trails, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1775,Is there a Debt Management System (DMS) in place? (foreign and domestic debt),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1776,Type of DMS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1777,Is there a Public Investment Management System (PIMS) in place?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1778,Type of PIMS software,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1779,PIMS functional capabilities,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1780,Does PIMS exchange data with other systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1781,"Publishing of PIMS project database, results?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1782,Is there a government Open Source Software policy/action plan for public sector?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1783,Is there an entity taking decisions on adopting/procuring an OSS solution?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1784,What is the level of adoption of OSS policy?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1785,UN Telecommunication Infrastructure Index (TII),1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GTMI_2022,1037_2022,1786,Does government have a national strategy on disruptive / innovative technologies?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1787,DT strategy focus area(s) [please select all that apply],1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1788,Is there a ministry/department responsible for implementing the DT strategy?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1789,Does the DT strategy have committed funding?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1790,Publishing of use cases on DT applications?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1791,UN Online Service Index (OSI),1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GTMI_2022,1037_2022,1792,"Is there an online public service portal? (also called ""One-Stop Shop"" or similar)",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1793,Are citizens / businesses involved in the design of e-Services (user-centric design)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1794,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1795,Has the government released any mobile app for the citizens' access to public services?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1796,Can residents start a business through online service portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1797,Can individuals establish an e-residency through online service portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1798,Publishing of online service delivery performance/user experience?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1799,Is there a Tax online service portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1800,Available Tax online transactional services,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1801,Electronic Invoicing ,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1802,Are citizens/businesses involved in the design of tax online services?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1803,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1804,Is e-Filing available for tax and/or customs declarations?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1805,Type of e-Filing service,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1806,Available for all tax types and customs declarations?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1807,Available services for interconnectivity with business information systems?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1808,Available pre-populated returns?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1809,Are e-Payment services available?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1810,Type of e-Payment service,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1811,Available e-Payment methods?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1812,e-Payment service for government / treasury payments?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1813,Is there a Customs online service portal (single window)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1814,Available Customs online transactional services,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1815,Are citizens/businesses involved in the design of customs online services?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1816,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1817,Is there a Social Insurance/Pension online service portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1818,Available SI / Pension online transactional services,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1819,Are citizens involved in the design of SI / Pension services/portal? ,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1820,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1821,Is there a Job portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1822,Available online transactional Job portal services,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1823,Inclusion of public sector positions in the Job portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1824,Are citizens/employees involved in the design of services/portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1825,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1826,Is there a digital ID [credential / system] that enables remote authentication for (fully) online service access / transactions?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1827,UN E-Participation Index (EPI),1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GTMI_2022,1037_2022,1828,Is there an Open Government portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1829,Update frequency of Open Gov portal,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1830,Contents / maturity of Open Gov portal,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1831,Is there an Open Data portal?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1832,Update frequency of Open Data portal,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1833,Contents / maturity of Open Data portal,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1834,Is the portal dynamically updated (via APIs)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1835,Are there national platforms that allow citizens to participate in policy decision-making?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1836,Can citizens / businesses participate in policy decision-making through this platform?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1837,Can citizens / businesses provide anonymous feedback?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1838,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1839,Are government's responses to citizens / businesses publicly available?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1840,"Are there government platforms that allow citizens to provide feedback (e.g., complements, complaints, suggestions, info requests) on service delivery?",1.0,1.0,88,0,0,0,110,0,88,0,0,0,110,0,88,0,0,0,110,0,88,88,88
+GTMI_2022,1037_2022,1841,"Does the government make the service standards (e.g., response times and procedures) available to the public?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1842,"Is there any advanced technology (e.g., chatbots or AI-enabled discussion forums) used to improve citizen engagement?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1843,Universal accessibility (omnichannel access)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1844,Does the Gov respond to citizen feedback? (how the Gov has updated their services in response to citizen feedback),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1845,Does the government publish its citizen engagement statistics and performance regularly?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1846,Are there standards or indicators to measure the performance of service delivery (and compliance)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1847,Does the government publish its citizen engagement performance/results?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1848,Any government initiative to improve the representation of vulnerable groups?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1849,"Is there a government entity focused on GovTech (digital transformation, WoG, online services, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1850,Type of main GovTech organization,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1851,Institutional responsibility for GovTech,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1852,GovTech roles & responsibilities [please select all that apply],1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1853,"Is there a Coordination Body (SC, Council) leading GovTech initiatives?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1854,Is there an entity to monitor & report Digital/GovTech spending for the whole government?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1855,Publishing of the GovTech institution's annual progress report (results / spending)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1856,Is there a dedicated government entity in charge of data governance or data management?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1857,Type of Data Governance institution,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1858,Data Governance implementation arrangements,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1859,Is there a Data Governance strategy / policy?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1860,Publishing of the Data Governance institution's progress report (results/spending)?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1861,Is there a GovTech / Digital Transformation strategy? ,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1862,Is there a whole-of-government approach to public sector digital transformation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1863,Is there a Ministry / Dept leading the public sector digital transformation / cultural change / WoG approach?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1864,"Is there a cross government forum where strategic WoG topics (digital, data, technology, capacity) can be addressed by senior digital officials across government?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1865,"Publishing of the progress in WoG approach / digital transformation (results, spending)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1866,Are there RTI Laws to make data/info available to the public online or digitally?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1867,Is there an entity monitoring implementation/compliance?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1868,"Publishing of the progress in implementing RTI laws (RTI requests received, granted, etc.)?",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1869,Is there a Data Protection / Privacy law?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1870,Is there an entity monitoring implementation/compliance?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1871,Publishing of the data protection/privacy complaints and feedback?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1872,Is there a Data Protection Authority?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1873,Publishing of the Data Protection Authority performance/results?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1874,Is there a national ID (or similar foundational ID) system?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1875,Are records in the national ID system stored in a digitized (electronic) format?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1876,Is there a digital signature regulation and PKI to support service delivery?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1877,Use of Digital Signature in public sector?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1878,Is Digital Signature linked with Digital ID/Mobile devices?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1879,Which entities provide Digital Signature services?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1880,Publishing of the Digital Signature issuance/utilization?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1881,ITU Global Cybersecurity Index (GCI) ,1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GTMI_2022,1037_2022,1882,UN Human Capital Index (HCI),1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GTMI_2022,1037_2022,1883,Is there a government strategy / program to improve digital skills in the public sector?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1884,Focus areas of the DS strategy,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1885,Is there a DS program?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1886,If Yes > Type of primary DS program(s),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1887,If Yes > DS program mandatory for new public employees?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1888,Are there digital skills programs offered by governments for citizens/schools?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1889,Publishing of the results/progress in DS programs?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1890,Is there a strategy and/or program to improve public sector innovation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1891,Is there a PSI program?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1892,If Yes > Type of primary PSI program(s),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1893,If Yes > PSI program mandatory for new public employees?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1894,Publishing of the results/progress in PSI programs?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1895,Is there a government entity focused on public sector innovation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1896,Focus areas of PSI institution (Innovation Lab),1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1897,Is there any collaboration on PSI with the private sector?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1898,If Yes > Is there any financial support/incentive for private GovTech entities,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1899,Publishing the PSI institution annual performance/results?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1900,Is there a government policy to support GovTech startups and private sector investments?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1901,Does the Government provide financing to startups/SMEs for innovation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1902,Capacity of Government to deliver online services via PPPs,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1903,"Is there a procurement policy aimed at prioritizing bids from startups/SMEs? (e.g., having a quota for SMEs)",1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+GTMI_2022,1037_2022,1904,Publishing of the results/progress in supporting startups/SMEs for innovation?,1.0,1.0,198,0,0,0,0,0,198,0,0,0,0,0,198,0,0,0,0,0,198,198,198
+IIAG_2024,1049_2024,2877,Absence of Violent Events in State-Based Conflict,1.0,1.0,47,0,0,0,7,0,47,0,0,0,7,0,47,0,0,0,7,0,47,47,47
+IIAG_2024,1049_2024,2878,Absence of Non-State Armed Conflict,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2879,Absence of Violent Events in Non-State Conflict,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2880,Absence of Government Violence against Civilians,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2881,Absence of Political Violence,1.0,1.0,25,0,0,8,21,0,25,0,0,8,21,0,25,0,0,8,21,0,33,33,33
+IIAG_2024,1049_2024,2882,Absence of Non-State Actor Violence against Civilians,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2883,Absence of Internally Displaced Persons (IDPs),1.0,1.0,24,0,0,0,0,0,24,0,0,0,0,0,24,0,0,0,0,0,24,24,24
+IIAG_2024,1049_2024,2884,Absence of Refugees,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2885,Absence of Human Trafficking,1.0,1.0,50,0,0,0,4,0,50,0,0,0,4,0,50,0,0,0,4,0,50,50,50
+IIAG_2024,1049_2024,2886,Absence of Forced Labour,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2887,Absence of Criminal Actors,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2888,Absence of Criminal Markets,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2889,Absence of Homicides,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2890,Absence of Fear of Crime,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2891,Public Trust in the Police,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2892,Public Trust In the Military,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2893,Satisfaction with Government Handling Crime,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2894,Executive Compliance with the Constitution,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2895,Lawful Transfers of Power,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2896,Absence of Military-Determined Changes of Power,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2897,Executive Compliance with Judicial Decisions,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2898,Independence of Courts,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2899,Judicial Autonomy,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2900,Appointment of Judges,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2901,Absence of Judicial Purges,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2902,Access to Justice,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2903,Access to & Affordability of Civil Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2904,Due & Fair Process,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2905,Timeliness of Civil Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2906,Timeliness of Criminal Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2907,Enforcement of Civil Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2908,Enforcement of Criminal Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2909,Equal Treatment before the Law,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2910,Absence of Discrimination in Civil Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2911,Absence of Discrimination in Criminal Justice,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2912,Reliability of Police Services,1.0,1.0,28,0,0,0,0,0,28,0,0,0,0,0,28,0,0,0,0,0,28,28,28
+IIAG_2024,1049_2024,2913,Police Misconduct Investigation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2914,Sanctioning of Police for Misconduct,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2915,Functioning Criminal Justice System,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2916,Property Rights & Regulations,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2917,Private Property Rights,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2918,Right to Private Property,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2919,Perceived Respect for the Law by the Executive,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2920,Perceived Equal Treatment before the Law,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2921,Separation of Powers,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2922,Legislature Checks on the Executive,1.0,1.0,52,0,0,2,0,0,52,0,0,2,0,0,52,0,0,2,0,0,54,54,54
+IIAG_2024,1049_2024,2923,Judicial Checks on the Executive,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2924,Sanctions for Misconduct or Abuse of Office,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2925,Effective Power to Govern,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2926,Determination of Policies by Elected Representatives,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2927,Absence of Political Interference in the Civil Service,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2928,Citizen Complaint Mechanisms,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2929,Petitions & Civic Engagement,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2930,Cooperative Associations & Interest Groups,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2931,Civil Society Consultation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2932,Budget Transparency,1.0,1.0,42,0,0,0,0,0,42,0,0,0,0,0,42,0,0,0,0,0,42,42,42
+IIAG_2024,1049_2024,2933,Asset Disclosure in Government,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2934,Asset Disclosure in Civil Service,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2935,Publicised Laws,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2936,Transparency of Judicial Reasoning,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2937,Access to Publicly Available Information,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2938,Access to Legislative Information,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2939,Access to Records of State-Owned Companies,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2940,Government Provision of Online Services,1.0,1.0,33,0,0,0,0,0,33,0,0,0,0,0,33,0,0,0,0,0,33,33,33
+IIAG_2024,1049_2024,2941,Quality & Reliability of Information Requests,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2942,Access to Public Party Financing Information,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2943,Access to Private Party Financing Information,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2944,Access to Financial Records of Natural Resources Exploitation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2945,Perceived Respect for the Legislature by the Executive,1.0,1.0,28,0,2,6,0,0,28,0,2,6,0,0,28,0,2,6,0,0,36,36,36
+IIAG_2024,1049_2024,2946,Perceived Accountability of Public Officials,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2947,Anti-Corruption Policy,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,2948,Anti-Corruption Bodies,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2949,Anti-Corruption Investigation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2950,Independent Appointments to Anti-Corruption Bodies,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2951,Absence of Corruption in the Judiciary,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2952,Absence of Corruption in the Judiciary2,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2953,Absence of Corruption in the Legislature,1.0,1.0,51,0,0,2,0,0,51,0,0,2,0,0,51,0,0,2,0,0,53,53,53
+IIAG_2024,1049_2024,2954,Absence of Corruption in the Legislature2,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2955,Absence of Bribery in the Executive,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2956,Absence of Embezzlement & Theft in the Executive,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2957,Absence of Diversion of Public Funds,1.0,1.0,24,0,0,16,0,0,24,0,0,16,0,0,24,0,0,16,0,0,40,40,40
+IIAG_2024,1049_2024,2958,Absence of Embezzlement & Theft in the Public Sector,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2959,Absence of Bribery in Administrative Processes,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2960,Absence of Bribery in the Police & Military,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2961,Absence of Bribery or Corrupt Exchanges in the Public Sector,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2962,Competitive Bidding in Procurement,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2963,Exclusion of Incriminated Companies from Procurement,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2964,Absence of Corruption in Government Procurement,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2965,Absence of Irregular Payments & Bribes by Firms,1.0,1.0,24,0,0,16,0,0,24,0,0,16,0,0,24,0,0,16,0,0,40,40,40
+IIAG_2024,1049_2024,2966,Absence of Corruption in Business,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2967,Perceived Integrity of the Head of the Executive,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2968,Perceived Integrity of Members of Parliament,1.0,1.0,28,0,0,8,0,0,28,0,0,8,0,0,28,0,0,8,0,0,36,36,36
+IIAG_2024,1049_2024,2969,Perceived Integrity of the Police,1.0,1.0,31,0,1,4,0,0,31,0,1,4,0,0,31,0,1,4,0,0,36,36,36
+IIAG_2024,1049_2024,2970,Perceived Freedom from Paying Bribes for Administrative Services,1.0,1.0,30,0,2,4,0,0,30,0,2,4,0,0,30,0,2,4,0,0,36,36,36
+IIAG_2024,1049_2024,2971,Satisfaction with Fighting Corruption,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2972,Freedom of Association,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2973,Freedom of Assembly,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2974,Freedom of Political Parties,1.0,1.0,35,0,19,0,0,0,35,0,19,0,0,0,35,0,19,0,0,0,54,54,54
+IIAG_2024,1049_2024,2975,Equal Party Access to State-Owned Media,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2976,Public Party Campaign Finance,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2977,Civil Society Entry & Exit,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2978,Absence of Barriers to Non-Governmental Organisations (NGOs),1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2979,Absence of Civil Society Repression,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2980,Absence of Persecution of Non-Governmental Organisations (NGOs),1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2981,Free & Fair Executive Elections,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2982,Free & Fair Elections,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,2983,Autonomy & Capacity of Election Management Bodies,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,2984,Independence of Election Monitoring Agencies,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2985,Reporting of Election Monitoring Agencies,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2986,Public & Reasoned Justifications for Policy Changes,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2987,Common Good Justifications for Policy Changes,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2988,Respect for Counterarguments,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2989,Range of Political Consultation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2990,Independent & Public Deliberations of Policy Changes,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2991,Perceived Freedom & Fairness of Elections,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2992,Public Trust in the Electoral Commission,1.0,1.0,31,0,0,5,0,0,31,0,0,5,0,0,31,0,0,5,0,0,36,36,36
+IIAG_2024,1049_2024,2993,Perception of Electoral Participation,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2994,Perception of Political Pluralism,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,2995,Freedom of Movement,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,2996,Personal Social Freedoms,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2997,Right to Privacy,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,2998,Freedom to Express Personal Opinion,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,2999,Academic Freedom,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3000,Freedom of Religion,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3001,Guaranteed Freedom of Religion & Belief,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3002,Political Context,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3003,Media Impartiality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3004,Legal Framework,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3005,Absence of Media Censorship,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3006,Economic Context,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3007,Sociocultural Context,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3008,Safety,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3009,Absence of Harassment of Journalists,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3010,Internet Users' Privacy Protection,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3011,Absence of Internet & Social Media Shutdowns,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,3012,Unrestricted Access to Internet Content,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3013,Absence of Online Censorship,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3014,Absence of Arrests for Political Content Online,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3015,Protection against Ethnic Discrimination,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3016,Protection against Religious Discrimination,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3017,Protection against Sexual Orientation Discrimination,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3018,Public Perception of Freedom of Speech,1.0,1.0,31,0,1,4,0,0,31,0,1,4,0,0,31,0,1,4,0,0,36,36,36
+IIAG_2024,1049_2024,3019,Political Power by Income Level,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3020,Political Power by Sexual Orientation,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3021,Political Power by Social Group,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3022,Political Power by Urban-Rural Location,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3023,Equal Political Rights & Opportunities,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3024,Representation of Disadvantaged Social Groups in Parliament,1.0,1.0,51,0,0,0,0,0,51,0,0,0,0,0,51,0,0,0,0,0,51,51,51
+IIAG_2024,1049_2024,3025,Representation of Youth in Parliament,1.0,1.0,34,0,0,9,0,0,34,0,0,9,0,0,34,0,0,9,0,0,43,43,43
+IIAG_2024,1049_2024,3026,Equality in Civil Liberties by Region,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3027,Equality in Civil Liberties by Income Level,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3028,Equality in Civil Liberties by Social Group,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3029,Equality in Civil Liberties by Political Group,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3030,Equality in Civil Liberties by Urban-Rural Location,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3031,Socioeconomic Opportunity by Income Level,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,3032,Socioeconomic Opportunity by Social Group,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,3033,Socioeconomic Opportunity by Urban-Rural Location,1.0,1.0,34,0,20,0,0,0,34,0,20,0,0,0,34,0,20,0,0,0,54,54,54
+IIAG_2024,1049_2024,3034,Promotion of Socioeconomic Integration of Youth,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3035,Access to Public Services by Income Level,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3036,Access to Public Services by Social Group,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3037,Access to Public Services by Political Group,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3038,Access to Public Services by Urban-Rural Location,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3039,Perceived Equal Treatment of Ethnic Groups,1.0,1.0,30,0,0,4,0,0,30,0,0,4,0,0,30,0,0,4,0,0,34,34,34
+IIAG_2024,1049_2024,3040,Public Acceptance of Different Ethnic Groups,1.0,1.0,35,0,0,0,0,0,35,0,0,0,0,0,35,0,0,0,0,0,35,35,35
+IIAG_2024,1049_2024,3041,Public Acceptance of Different Religious Groups,1.0,1.0,36,0,0,0,0,0,36,0,0,0,0,0,36,0,0,0,0,0,36,36,36
+IIAG_2024,1049_2024,3042,Public Acceptance of Homosexuals,1.0,1.0,36,0,0,0,0,0,36,0,0,0,0,0,36,0,0,0,0,0,36,36,36
+IIAG_2024,1049_2024,3043,Political Power for Women,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3044,Representation of Women in the Executive,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3045,Representation of Women in Parliament,1.0,1.0,51,0,0,3,0,0,51,0,0,3,0,0,51,0,0,3,0,0,54,54,54
+IIAG_2024,1049_2024,3046,Representation of Women in the Judiciary,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3047,Women's Equality in Civil Liberties,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3048,Participation of Women in Civil Society,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3049,Women's Equality in Property Rights,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3050,Women's Socioeconomic Opportunities,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3051,Workplace Equality for Women,1.0,1.0,10,0,0,0,44,0,10,0,0,0,44,0,10,0,0,0,44,0,10,10,10
+IIAG_2024,1049_2024,3052,Access to Public Services for Women,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3053,Laws on Violence against Women,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3054,Public Perception of Female Leadership,1.0,1.0,29,0,1,4,0,0,29,0,1,4,0,0,29,0,1,4,0,0,34,34,34
+IIAG_2024,1049_2024,3055,Birth Registration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3056,Death Registration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3057,Statistical Capacity,1.0,1.0,51,0,0,0,0,0,51,0,0,0,0,0,51,0,0,0,0,0,51,51,51
+IIAG_2024,1049_2024,3058,Statistical Data Coverage,1.0,1.0,48,0,0,3,0,0,48,0,0,3,0,0,48,0,0,3,0,0,51,51,51
+IIAG_2024,1049_2024,3059,Statistical Data Openness,1.0,1.0,48,0,0,3,0,0,48,0,0,3,0,0,48,0,0,3,0,0,51,51,51
+IIAG_2024,1049_2024,3060,Independence of the National Statistics Office,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3061,Government Cyber Security Capacity,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3062,Administrative Appointments,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3063,Rigorous and Impartial Administration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3064,Meritocratic Civil Service,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3065,Quality of public administration - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3066,Quality of public administration - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3067,Taxation Capacity,1.0,1.0,30,0,0,17,0,0,30,0,0,17,0,0,30,0,0,17,0,0,47,47,47
+IIAG_2024,1049_2024,3068,Efficiency of revenue mobilisation - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3069,Efficiency of revenue mobilisation - world bank,1.0,1.0,39,0,0,0,1,0,39,0,0,0,1,0,39,0,0,0,1,0,39,39,39
+IIAG_2024,1049_2024,3070,Budgetary & financial management - african development bank,1.0,1.0,29,0,18,1,6,0,29,0,18,1,6,0,29,0,18,1,6,0,48,48,48
+IIAG_2024,1049_2024,3071,Budgetary & financial management - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3072,Public Perception of Easiness to Obtain an Identity Document,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3073,Government Development of Regional Integration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3074,Regional Trade Integration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3075,Regional Travel Integration,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3076,Diversification of Exports,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3077,Economic Complexity,1.0,1.0,34,0,0,2,0,0,34,0,0,2,0,0,34,0,0,2,0,0,36,36,36
+IIAG_2024,1049_2024,3078,Business regulatory environment - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3079,Business regulatory environment2 - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3080,Competition Policy,1.0,1.0,49,0,1,0,0,0,49,0,1,0,0,0,49,0,1,0,0,0,50,50,50
+IIAG_2024,1049_2024,3081,Access to Banks,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3082,Access to Financial Institution Accounts,1.0,1.0,36,0,2,1,0,0,36,0,2,1,0,0,36,0,2,1,0,0,39,39,39
+IIAG_2024,1049_2024,3083,Access to Mobile Money Accounts,1.0,1.0,35,0,0,1,0,0,35,0,0,1,0,0,35,0,0,1,0,0,36,36,36
+IIAG_2024,1049_2024,3084,Access to Financial Products,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3085,Cooperation in Labour-Employer Relations,1.0,1.0,23,0,0,16,1,0,23,0,0,16,1,0,23,0,0,16,1,0,39,39,39
+IIAG_2024,1049_2024,3086,Freedom of Trade Unions,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3087,Fundamental Rights at Work,1.0,1.0,47,0,0,0,0,0,47,0,0,0,0,0,47,0,0,0,0,0,47,47,47
+IIAG_2024,1049_2024,3088,Absence of Working Poverty,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3089,Absence of Vulnerable Employment,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3090,Satisfaction with Employment Creation,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3091,Satisfaction with Country's Present Economic Condition,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3092,Road Infrastructure,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3093,Rail Infrastructure,1.0,1.0,24,0,0,15,0,0,24,0,0,15,0,0,24,0,0,15,0,0,39,39,39
+IIAG_2024,1049_2024,3094,Air Infrastructure,1.0,1.0,37,0,0,3,0,0,37,0,0,3,0,0,37,0,0,3,0,0,40,40,40
+IIAG_2024,1049_2024,3095,Access to Electricity,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3096,Access to Clean Cooking,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3097,Mobile Phone Subscribers,1.0,1.0,35,0,0,19,0,0,35,0,0,19,0,0,35,0,0,19,0,0,54,54,54
+IIAG_2024,1049_2024,3098,Access to Mobile Internet,1.0,1.0,33,0,0,21,0,0,33,0,0,21,0,0,33,0,0,21,0,0,54,54,54
+IIAG_2024,1049_2024,3099,Cost of Mobile Internet,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3100,Households with Computers,1.0,1.0,51,0,0,1,0,0,51,0,0,1,0,0,51,0,0,1,0,0,52,52,52
+IIAG_2024,1049_2024,3101,Households with Internet Access,1.0,1.0,44,0,0,10,0,0,44,0,0,10,0,0,44,0,0,10,0,0,54,54,54
+IIAG_2024,1049_2024,3102,Internet Bandwidth Usage,1.0,1.0,36,0,0,17,0,0,36,0,0,17,0,0,36,0,0,17,0,0,53,53,53
+IIAG_2024,1049_2024,3103,Cost of Broadband Internet,1.0,1.0,45,0,0,1,0,0,45,0,0,1,0,0,45,0,0,1,0,0,46,46,46
+IIAG_2024,1049_2024,3104,Internet Security,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3105,Seaport Services,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3106,Postal Development,1.0,1.0,49,0,0,2,0,0,49,0,0,2,0,0,49,0,0,2,0,0,51,51,51
+IIAG_2024,1049_2024,3107,Satisfaction with Road & Bridge Maintenance,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3108,Satisfaction with Electricity Supply,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3109,Rural Access to Land,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3110,Rural Access to Water,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3111,Rural Market Access,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3112,Framework for Rural Development,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3113,Investment Climate for Rural Businesses,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3114,Rural Financial Services,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3115,Agricultural Extension Services,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3116,Freedom of Rural Organisations,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3117,Representation & Influence of Rural Organisations,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3118,Healthcare Affordability,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3119,Healthcare Equality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3120,Access to Drinking Water,1.0,1.0,50,0,0,4,0,0,50,0,0,4,0,0,50,0,0,4,0,0,54,54,54
+IIAG_2024,1049_2024,3121,Access to Handwashing Facilities,1.0,1.0,36,0,0,9,0,0,36,0,0,9,0,0,36,0,0,9,0,0,45,45,45
+IIAG_2024,1049_2024,3122,Access to Basic Sanitation,1.0,1.0,48,0,0,6,0,0,48,0,0,6,0,0,48,0,0,6,0,0,54,54,54
+IIAG_2024,1049_2024,3123,Absence of Open Defecation,1.0,1.0,48,0,0,5,0,0,48,0,0,5,0,0,48,0,0,5,0,0,53,53,53
+IIAG_2024,1049_2024,3124,Absence of Malaria,1.0,1.0,48,0,0,0,0,0,48,0,0,0,0,0,48,0,0,0,0,0,48,48,48
+IIAG_2024,1049_2024,3125,Absence of Tuberculosis,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3126,Provision of Antiretroviral Treatment (ART),1.0,1.0,48,0,0,0,0,0,48,0,0,0,0,0,48,0,0,0,0,0,48,48,48
+IIAG_2024,1049_2024,3127,Provision of Antiretroviral Treatment (ART) for Pregnant Women,1.0,1.0,47,0,0,0,0,0,47,0,0,0,0,0,47,0,0,0,0,0,47,47,47
+IIAG_2024,1049_2024,3128,Immunisation against Measles,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3129,Immunisation against DPT,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3130,Immunisation against Hepatitis B,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3131,Absence of Metabolic Risks,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3132,Absence of Deaths Due to Non-Communicable Diseases (NCDs),1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3133,Control of Child Mortality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3134,Control of Maternal Mortality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3135,Women's Access to Modern Contraceptives,1.0,1.0,53,0,0,0,0,0,53,0,0,0,0,0,53,0,0,0,0,0,53,53,53
+IIAG_2024,1049_2024,3136,Absence of Child Stunting,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3137,Health Human Resources,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3138,Health Services Provision,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3139,Health Emergency Management,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3140,Perceived Ease of Obtaining Medical Care,1.0,1.0,32,0,0,3,0,0,32,0,0,3,0,0,32,0,0,3,0,0,35,35,35
+IIAG_2024,1049_2024,3141,Satisfaction with Basic Health Services,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3142,Satisfaction with Water & Sanitation Services,1.0,1.0,32,0,0,3,0,0,32,0,0,3,0,0,32,0,0,3,0,0,35,35,35
+IIAG_2024,1049_2024,3143,Gender Parity in Primary Education,1.0,1.0,27,0,0,22,0,0,27,0,0,22,0,0,27,0,0,22,0,0,49,49,49
+IIAG_2024,1049_2024,3144,Gender Parity in Lower Secondary Education,1.0,1.0,18,0,0,0,0,0,18,0,0,0,0,0,18,0,0,0,0,0,18,18,18
+IIAG_2024,1049_2024,3145,Education Equality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3146,Enrolment in pre-Primary Education,1.0,1.0,18,0,0,15,0,0,18,0,0,15,0,0,18,0,0,15,0,0,33,33,33
+IIAG_2024,1049_2024,3147,Enrolment in Primary Education,1.0,1.0,28,0,0,23,0,0,28,0,0,23,0,0,28,0,0,23,0,0,51,51,51
+IIAG_2024,1049_2024,3148,Enrolment in Secondary Education,1.0,1.0,15,0,0,26,0,0,15,0,0,26,0,0,15,0,0,26,0,0,41,41,41
+IIAG_2024,1049_2024,3149,Enrolment in Tertiary Education,1.0,1.0,15,0,0,26,0,0,15,0,0,26,0,0,15,0,0,26,0,0,41,41,41
+IIAG_2024,1049_2024,3150,Completion of Primary Education,1.0,1.0,13,0,0,23,0,0,13,0,0,23,0,0,13,0,0,23,0,0,36,36,36
+IIAG_2024,1049_2024,3151,Completion of Lower Secondary Education,1.0,1.0,31,0,0,6,0,0,31,0,0,6,0,0,31,0,0,6,0,0,37,37,37
+IIAG_2024,1049_2024,3152,Completion of Upper Secondary Education,1.0,1.0,24,0,0,8,0,0,24,0,0,8,0,0,24,0,0,8,0,0,32,32,32
+IIAG_2024,1049_2024,3153,Pupil-Qualified Teacher Ratio in Primary Education,1.0,1.0,21,0,0,16,0,0,21,0,0,16,0,0,21,0,0,16,0,0,37,37,37
+IIAG_2024,1049_2024,3154,Qualified Teachers in Primary Education,1.0,1.0,22,0,0,15,0,0,22,0,0,15,0,0,22,0,0,15,0,0,37,37,37
+IIAG_2024,1049_2024,3155,Education Policy,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3156,Education Alignment with Market Needs,1.0,1.0,28,0,0,12,0,0,28,0,0,12,0,0,28,0,0,12,0,0,40,40,40
+IIAG_2024,1049_2024,3157,Expected Years of Learning-Adjusted Schooling,1.0,1.0,45,0,0,0,0,0,45,0,0,0,0,0,45,0,0,0,0,0,45,45,45
+IIAG_2024,1049_2024,3158,Perceived Ease of Obtaining Public School Services,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3159,Satisfaction with Education Services,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3160,Social Safety Nets for the Elderly,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3161,Social Safety Nets for Illness & Health Conditions,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3162,Social Safety Nets for Unemployment,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3163,Social Safety Nets,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3164,Absence of Socioeconomic Barriers,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3165,Social protection & labour policies - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3166,Social protection & labour policies2 - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3167,Welfare policies & services - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3168,Welfare policies & services2 - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3169,Equity of public resource use - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3170,Equity of public resource use2 - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3171,Income Equality,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3172,Inclusive Economy,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3173,Absence of Slum Households,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3174,Affordable Urban Housing,1.0,1.0,53,0,0,1,0,0,53,0,0,1,0,0,53,0,0,1,0,0,54,54,54
+IIAG_2024,1049_2024,3175,Absence of Undernourishment,1.0,1.0,50,0,1,0,0,0,50,0,1,0,0,0,50,0,1,0,0,0,51,51,51
+IIAG_2024,1049_2024,3176,Dietary Food Supply,1.0,1.0,51,0,0,0,0,0,51,0,0,0,0,0,51,0,0,0,0,0,51,51,51
+IIAG_2024,1049_2024,3177,Food Supply Stability,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3178,Absence of Moderate or Severe Food Insecurity,1.0,1.0,30,0,16,0,0,0,30,0,16,0,0,0,30,0,16,0,0,0,46,46,46
+IIAG_2024,1049_2024,3179,Perceived Living Conditions,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3180,Absence of Food Deprivation,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3181,Absence of Water Deprivation,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3182,Absence of Cooking Fuel Deprivation,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3183,Satisfaction with Improving Living Standards of the Poor,1.0,1.0,32,0,0,4,0,0,32,0,0,4,0,0,32,0,0,4,0,0,36,36,36
+IIAG_2024,1049_2024,3184,Environmental Policies,1.0,1.0,50,0,0,0,0,0,50,0,0,0,0,0,50,0,0,0,0,0,50,50,50
+IIAG_2024,1049_2024,3185,Environmental policies & regulations - african development bank,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3186,Environmental policies & regulations2 - world bank,1.0,1.0,40,0,0,0,0,0,40,0,0,0,0,0,40,0,0,0,0,0,40,40,40
+IIAG_2024,1049_2024,3187,Effectiveness of Environmental Protection Authorities,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3188,Enforcement of Environmental Regulations,1.0,1.0,24,0,0,3,0,0,24,0,0,3,0,0,24,0,0,3,0,0,27,27,27
+IIAG_2024,1049_2024,3189,Absence of Air Pollution,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3190,Absence of Household Air Pollution,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3191,Diversification of Agriculture,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3192,Sustainable Agriculture,1.0,1.0,33,0,0,8,0,0,33,0,0,8,0,0,33,0,0,8,0,0,41,41,41
+IIAG_2024,1049_2024,3193,Control of Primary Forest Loss,1.0,1.0,33,0,0,0,0,0,33,0,0,0,0,0,33,0,0,0,0,0,33,33,33
+IIAG_2024,1049_2024,3194,Absence of Forest Depletion,1.0,1.0,52,0,0,0,0,0,52,0,0,0,0,0,52,0,0,0,0,0,52,52,52
+IIAG_2024,1049_2024,3195,Terrestrial Biome Protection,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3196,Marine Protected Areas,1.0,1.0,38,0,0,0,0,0,38,0,0,0,0,0,38,0,0,0,0,0,38,38,38
+IIAG_2024,1049_2024,3197,Absence of Illegal Exploitation of Flora,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+IIAG_2024,1049_2024,3198,Absence of Illegal Exploitation of Fauna,1.0,1.0,54,0,0,0,0,0,54,0,0,0,0,0,54,0,0,0,0,0,54,54,54
+GHI_2025,1050_2025,3231,Undernourishment  (% of population),1.0,1.0,100,0,16,0,6,1,100,0,16,0,6,1,100,0,16,0,6,1,116,116,116
+GHI_2025,1050_2025,3232,Child stunting  (% of children under five years old),1.0,1.0,117,0,0,0,0,6,117,0,0,0,0,6,117,0,0,0,0,6,117,117,117
+GHI_2025,1050_2025,3233,Child wasting  (% of children under five years old),1.0,1.0,36,0,1,32,49,5,36,0,1,32,49,5,36,0,1,32,49,5,69,69,69
+GHI_2025,1050_2025,3234,Child mortality  (% of children under five years old),1.0,1.0,120,0,2,0,0,1,120,0,2,0,0,1,120,0,2,0,0,1,122,122,122
+WJP_2025,1052_2025,3623,Government powers are effectively limited by the legislature,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3624,Government powers are effectively limited by the judiciary,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3625,Government powers are effectively limited by independent auditing and review,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3626,Government officials are sanctioned for misconduct,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3627,Government powers are subject to non-governmental checks,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3628,Transition of power is subject to the law,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3629,Government officials in the executive branch do not use public office for pri...,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3630,Government officials in the judicial branch do not use public office for priv...,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3631,Government officials in the police and the military do not use public office ...,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3632,Government officials in the legislative branch do not use public office for p...,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3633,Publicized laws and government data,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3634,Right to information,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3635,Civic participation,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3636,Complaint mechanisms,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3637,Equal treatment and absence of discrimination,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3638,The right to life and security of the person is effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3639,Due process of the law and rights of the accused,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3640,Freedom of opinion and expression is effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3641,Freedom of belief and religion is effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3642,Freedom from arbitrary interference with privacy is effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3643,Freedom of assembly and association is effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3644,Fundamental labor rights are effectively guaranteed,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3645,Crime is effectively controlled,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3646,Civil conflict is effectively limited,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3647,People do not resort to violence to redress personal grievances,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3648,Government regulations are effectively enforced,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3649,Government regulations are applied and enforced without improper influence,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3650,Administrative proceedings are conducted without unreasonable delay,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3651,Due process is respected in administrative proceedings,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3652,The government does not expropriate without lawful process and adequate compe...,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3653,People can access and afford civil justice,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3654,Civil justice is free of discrimination,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3655,Civil justice is free of corruption,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3656,Civil justice is free of improper government influence,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3657,Civil justice is not subject to unreasonable delay,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3658,Civil justice is effectively enforced,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3659,"Alternative dispute resolution mechanisms are accessible, impartial, and effe...",1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3660,Criminal investigation system is effective,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3661,Criminal adjudication system is timely and effective,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3662,Correctional system is effective in reducing criminal behavior,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3663,Criminal system is impartial,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3664,Criminal system is free of corruption,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3665,Criminal system is free of improper government influence,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+WJP_2025,1052_2025,3666,Due process of the law and rights of the accused,1.0,1.0,143,0,0,0,0,0,143,0,0,0,0,0,143,0,0,0,0,0,143,143,143
+BTI_2026,1053_2026,3667,Monopoly on the use of force,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3668,State identity,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3669,No interference  of religious dogmas,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3670,Basic  administration,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3671,Free and fair elections,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3672,Effective power to govern,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3673,Association / assembly rights,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3674,Freedom of expression,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3675,Separation of powers,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3676,Independent judiciary,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3677,Prosecution of office abuse,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3678,Civil rights,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3679,Performance of democratic institutions,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3680,Commitment to democratic institutions,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3681,Party  system,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3682,Interest  groups,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3683,Approval of  democracy,1.0,1.0,60,0,0,0,0,0,60,0,0,0,0,0,60,0,0,0,0,0,60,60,60
+BTI_2026,1053_2026,3684,Social capital,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3685,Socioeconomic barriers,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3686,Market organization,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3687,Competition  policy,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3688,Liberalization of foreign trade,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3689,Banking  system,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3690,Monetary stability,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3691,Fiscal stability,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3692,Property rights,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3693,Private enterprise,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3694,Social  safety nets,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3695,Equal  opportunity,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3696,Output strength,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3697,Environmental policy,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3698,Education policy/ R&D,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3699,Structural  constraints,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3700,Civil society traditions,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3701,Conflict intensity,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3702,GNI p.c. Atlas method rescaled,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3703,UN Educ. Index rescaled,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3704,BTI Stateness & Rule of Law,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3705,Prioritization,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3706,Implementation,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3707,Policy learning,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3708,Efficient use of assets,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3709,Policy coordination,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3710,Anti-corruption policy,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3711,Consensus on goals,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3712,Anti-democratic actors,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3713,Cleavage/conflict management,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3714,Public  consultation,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3715,Reconciliation,1.0,1.0,118,0,0,0,0,0,118,0,0,0,0,0,118,0,0,0,0,0,118,118,118
+BTI_2026,1053_2026,3716,Effective use of support,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3717,Credibility,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+BTI_2026,1053_2026,3718,Regional cooperation,1.0,1.0,137,0,0,0,0,0,137,0,0,0,0,0,137,0,0,0,0,0,137,137,137
+DARE_2020,10_2020,287,CRPD ratification (UN Treaty),1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,288,General Law protecting the Rights of Persons with Disabilities,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,289,Definition of ICT accessibility,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,290,Definition of Reasonable Accommodation,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,291,Universal Service Obligation includes Persons with Disabilities,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,292,Government agency for Persons with Disabilities,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,293,Government agency for ICTs,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+DARE_2020,10_2020,294,Process to involve DPOs in ICT accessibility policy making,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,295,Country refers to international ICT accessibility standards,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,296,ICT accessibility courses available at universities,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,297,Web,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,298,TV & Multimdeia,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,299,Mobile Telephone,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+DARE_2020,10_2020,300,E-books and digital contents,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,301,Promoting the Internet among Persons with Disabilities,1.0,1.0,136,0,0,0,0,0,136,0,0,0,0,0,136,0,0,0,0,0,136,136,136
+DARE_2020,10_2020,302,Inclusive ICTs for all in education,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,303,Enabling ICTs for all in employment,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+DARE_2020,10_2020,304,E-government and Smart Cities for all,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,305,Enabling Assistive Technologies and ICTs for independent living,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+DARE_2020,10_2020,306,Procurement of accessible public goods and services for all citizens,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+DARE_2020,10_2020,405,Marrakesh Treaty Ratifaction,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+EPART_2024,12_2024,406,E-Information,1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+EPART_2024,12_2024,407,E-decisionmaking,1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+EPART_2024,12_2024,408,E-Consulation ,1.0,1.0,193,0,0,0,0,0,193,0,0,0,0,0,193,0,0,0,0,0,193,193,193
+GCI_2024,3_2024,1,Cybercrime substantive law,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,10,National Cybersecurity Strategy,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,11,Responsible Agency,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,12,Cybersecurity metrics,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,13,Public cybersecurity awareness campaigns,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,14,Training for Cybersecurity Professionals,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,15,Educational programs/academic curricula in cybersecurity,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,17,Research and development programs,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,18,Government incentive mechanisms,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,19,National cybersecurity industry,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,2,Cybersecurity regulations,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,20,Bilateral cybersecurity agreements,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,2040,Child Online Protection ,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,21,Cybersecurity multilateral agreements,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,22,Government participation in international cybersecurity mechanisms,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,23,Partnerships with the private sector (PPPs),1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,24,Inter agency cooperation,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,4,National CERT/CIRT/ CSIRT,1.0,1.0,193,0,0,0,1,0,193,0,0,0,1,0,193,0,0,0,1,0,193,193,193
+GCI_2024,3_2024,5,National framework for implementation of cybersecurity standards,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+GCI_2024,3_2024,6,Sectorial CERT/CIRT/ CSIRT,1.0,1.0,193,0,0,1,0,0,193,0,0,1,0,0,193,0,0,1,0,0,194,194,194
+IDI_2024,5_2024,1626,Population covered by at least a 3G mobile network (%),1.0,1.0,159,0,0,4,3,3,159,0,0,4,3,3,159,0,0,4,3,3,163,163,163
+IDI_2024,5_2024,1627,Population covered by at least a 4G/LTE mobile network (%),1.0,1.0,157,0,5,2,4,1,157,0,5,2,4,1,157,0,5,2,4,1,164,164,164
+IDI_2024,5_2024,1628,Mobile broadband Internet traffic per subscription (GB),1.0,1.0,87,0,42,9,12,0,87,0,42,9,12,0,87,0,42,9,12,0,138,138,138
+IDI_2024,5_2024,1629,Fixed broadband Internet traffic per subscription (GB),1.0,1.0,9,0,90,2,17,0,9,0,90,2,17,0,9,0,90,2,17,0,101,101,101
+IDI_2024,5_2024,1630,Mobile data and voice high-consumption basket price (% GNI p.c.),1.0,1.0,159,0,0,2,0,6,159,0,0,2,0,6,159,0,0,2,0,6,161,161,161
+IDI_2024,5_2024,1631,Fixed-broadband internet basket price (% GNI p.c.),1.0,1.0,148,0,7,2,2,4,148,0,7,2,2,4,148,0,7,2,2,4,157,157,157
+IDI_2024,5_2024,1632,Individuals owning a mobile phone (%),1.0,1.0,39,0,0,8,41,75,39,0,0,8,41,75,39,0,0,8,41,75,47,47,47
+IDI_2024,5_2024,44,Percentage of households with internet access,1.0,1.0,144,0,7,6,0,1,144,0,7,6,0,1,144,0,7,6,0,1,157,157,157
+IDI_2024,5_2024,45,Percentage of individuals using the Internet,1.0,1.0,149,0,7,6,1,1,149,0,7,6,1,1,149,0,7,6,1,1,162,162,162
+IDI_2024,5_2024,46,Active mobile broadband subscription per 100 inh,1.0,1.0,96,0,58,0,5,10,96,0,58,0,5,10,96,0,58,0,5,10,154,154,154
+GII_2026,7_2026,116,Operational stability for businesses,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,117,Government effectiveness,1.0,1.0,0,1,93,2,43,0,0,1,93,2,43,0,0,1,93,2,43,0,96,96,96
+GII_2026,7_2026,118,Regulatory Quality ,1.0,1.0,0,1,116,0,22,0,0,1,116,0,22,0,0,1,116,0,22,0,117,117,117
+GII_2026,7_2026,119,Rule of Law ,1.0,1.0,0,1,138,0,0,0,0,1,138,0,0,0,0,1,138,0,0,0,139,139,139
+GII_2026,7_2026,123,Expenditure on education,1.0,1.0,79,0,0,56,0,0,79,0,0,56,0,0,79,0,0,56,0,0,135,135,135
+GII_2026,7_2026,124,Government funding per secondary student,1.0,1.0,67,0,0,25,0,0,67,0,0,25,0,0,67,0,0,25,0,0,92,92,92
+GII_2026,7_2026,1242,Policies for doing business,1.0,1.0,109,0,0,25,0,1,109,0,0,25,0,1,109,0,0,25,0,1,134,134,134
+GII_2026,7_2026,1243,Entrepreneurship policies and culture,1.0,1.0,54,0,0,28,9,0,54,0,0,28,9,0,54,0,0,28,9,0,82,82,82
+GII_2026,7_2026,1244,Finance for startups and scaleups,1.0,1.0,54,0,0,37,0,0,54,0,0,37,0,0,54,0,0,37,0,0,91,91,91
+GII_2026,7_2026,1245,"Loans from microfinance institutions, % GDP",1.0,1.0,7,0,39,3,16,0,7,0,39,3,16,0,7,0,39,3,16,0,49,49,49
+GII_2026,7_2026,1247,"Intangible asset intensity, top , %",1.0,1.0,71,1,0,8,0,0,71,1,0,8,0,0,71,1,0,8,0,0,80,80,80
+GII_2026,7_2026,1248,GitHub commits/mn pop 15-69,1.0,1.0,136,1,0,0,0,0,136,1,0,0,0,0,136,1,0,0,0,0,137,137,137
+GII_2026,7_2026,125,School life expectancy,1.0,1.0,58,0,1,59,1,0,58,0,1,59,1,0,58,0,1,59,1,0,118,118,118
+GII_2026,7_2026,126,"PISA scales in reading, maths and science",1.0,1.0,83,0,0,0,0,0,83,0,0,0,0,0,83,0,0,0,0,0,83,83,83
+GII_2026,7_2026,127,"Pupil-teacher ratio, secondary",1.0,1.0,73,0,0,57,0,0,73,0,0,57,0,0,73,0,0,57,0,0,130,130,130
+GII_2026,7_2026,128,Tertiary enrolment,1.0,1.0,77,0,1,52,0,0,77,0,1,52,0,0,77,0,1,52,0,0,130,130,130
+GII_2026,7_2026,129,Graduates in Science and engineering,1.0,1.0,39,0,0,54,24,1,39,0,0,54,24,1,39,0,0,54,24,1,93,93,93
+GII_2026,7_2026,130,Tertiary inbound mobility,1.0,1.0,63,2,0,54,0,0,63,2,0,54,0,0,63,2,0,54,0,0,119,119,119
+GII_2026,7_2026,136,Gross expenditure on R&D (GERD),1.0,1.0,26,0,2,43,44,0,26,0,2,43,44,0,26,0,2,43,44,0,71,71,71
+GII_2026,7_2026,137,"Global corporate R&D investors, top , mn US$",1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+GII_2026,7_2026,138,QS university ranking average score of top  universities,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,139,Resarchers FTE,1.0,1.0,25,0,1,39,44,0,25,0,1,39,44,0,25,0,1,39,44,0,65,65,65
+GII_2026,7_2026,140,ICT access,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,141,ICT use,1.0,1.0,132,0,0,0,0,0,132,0,0,0,0,0,132,0,0,0,0,0,132,132,132
+GII_2026,7_2026,142,Government online service,1.0,1.0,132,0,0,0,0,6,132,0,0,0,0,6,132,0,0,0,0,6,132,132,132
+GII_2026,7_2026,144,Electricity output,1.0,1.0,77,2,0,53,1,0,77,2,0,53,1,0,77,2,0,53,1,0,132,132,132
+GII_2026,7_2026,145,Logistics performance,1.0,1.0,114,0,0,0,0,0,114,0,0,0,0,0,114,0,0,0,0,0,114,114,114
+GII_2026,7_2026,146,Gross capital formation,1.0,1.0,131,0,0,2,0,0,131,0,0,2,0,0,131,0,0,2,0,0,133,133,133
+GII_2026,7_2026,147,GDP per unit of energy use,1.0,1.0,133,0,0,0,0,0,133,0,0,0,0,0,133,0,0,0,0,0,133,133,133
+GII_2026,7_2026,149,ISO 14001 environmental certificates,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,151,Domestic credit to private sector,1.0,1.0,43,0,59,19,7,0,43,0,59,19,7,0,43,0,59,19,7,0,121,121,121
+GII_2026,7_2026,154,Market capitalisation,1.0,1.0,66,1,0,16,0,0,66,1,0,16,0,0,66,1,0,16,0,0,83,83,83
+GII_2026,7_2026,155,"Venture capital investors, deals/bn PPP$ GDP",1.0,1.0,109,3,0,0,3,1,109,3,0,0,3,1,109,3,0,0,3,1,112,112,112
+GII_2026,7_2026,156,"Applied tariff rate, weighted average",1.0,1.0,114,0,0,24,0,0,114,0,0,24,0,0,114,0,0,24,0,0,138,138,138
+GII_2026,7_2026,157,Domestic industry diversification,1.0,1.0,78,1,0,32,0,0,78,1,0,32,0,0,78,1,0,32,0,0,111,111,111
+GII_2026,7_2026,1574,Unicorn valuation ,1.0,1.0,134,5,0,0,0,0,134,5,0,0,0,0,134,5,0,0,0,0,139,139,139
+GII_2026,7_2026,158,Domestic market scale,1.0,1.0,137,0,0,0,2,0,137,0,0,0,2,0,137,0,0,0,2,0,137,137,137
+GII_2026,7_2026,159,"Knowledge-intensive employment, %",1.0,1.0,52,0,0,73,0,0,52,0,0,73,0,0,52,0,0,73,0,0,125,125,125
+GII_2026,7_2026,161,GERD performed by business enterprise,1.0,1.0,59,1,0,36,0,0,59,1,0,36,0,0,59,1,0,36,0,0,96,96,96
+GII_2026,7_2026,162,GERD financed by business enterpise,1.0,1.0,76,0,0,24,0,0,76,0,0,24,0,0,76,0,0,24,0,0,100,100,100
+GII_2026,7_2026,163,Females employed with advanced degrees,1.0,1.0,51,0,0,49,28,1,51,0,0,49,28,1,51,0,0,49,28,1,100,100,100
+GII_2026,7_2026,164,University–industry R&D collaboration,1.0,1.0,109,0,0,26,0,0,109,0,0,26,0,0,109,0,0,26,0,0,135,135,135
+GII_2026,7_2026,165,state of cluster ,1.0,1.0,109,0,0,25,0,1,109,0,0,25,0,1,109,0,0,25,0,1,134,134,134
+GII_2026,7_2026,168,Patent families/bn PPP$ GDP,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+GII_2026,7_2026,169,Intellectual property payments,1.0,1.0,104,5,0,28,2,0,104,5,0,28,2,0,104,5,0,28,2,0,137,137,137
+GII_2026,7_2026,170,High tech imports,1.0,1.0,125,1,0,11,0,0,125,1,0,11,0,0,125,1,0,11,0,0,137,137,137
+GII_2026,7_2026,171,ICT services imports,1.0,1.0,108,1,0,30,0,0,108,1,0,30,0,0,108,1,0,30,0,0,139,139,139
+GII_2026,7_2026,172,Foreign direct investment net inflows,1.0,1.0,137,0,0,0,1,1,137,0,0,0,1,1,137,0,0,0,1,1,137,137,137
+GII_2026,7_2026,173,Research talent in business entreprise ,1.0,1.0,54,0,0,35,1,0,54,0,0,35,1,0,54,0,0,35,1,0,89,89,89
+GII_2026,7_2026,174,Patent applications by origin,1.0,1.0,121,0,0,12,2,0,121,0,0,12,2,0,121,0,0,12,2,0,133,133,133
+GII_2026,7_2026,175,PCT patents by inventor origin/bn PPP$ GDP,1.0,1.0,118,4,0,0,0,0,118,4,0,0,0,0,118,4,0,0,0,0,122,122,122
+GII_2026,7_2026,176,Utility models by origin,1.0,1.0,68,2,0,16,1,0,68,2,0,16,1,0,68,2,0,16,1,0,86,86,86
+GII_2026,7_2026,177,Scientific and technical publications,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,178,Citable documents H index,1.0,1.0,138,1,0,0,0,0,138,1,0,0,0,0,138,1,0,0,0,0,139,139,139
+GII_2026,7_2026,179,"Labor productivity growth, %",1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+GII_2026,7_2026,181,Total computer software spending,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,182,ISO 9001 quality ,1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,183,High tech and medium high tech output,1.0,1.0,78,0,0,31,0,0,78,0,0,31,0,0,78,0,0,31,0,0,109,109,109
+GII_2026,7_2026,184,IP receipts,1.0,1.0,110,0,0,29,0,0,110,0,0,29,0,0,110,0,0,29,0,0,139,139,139
+GII_2026,7_2026,185,High Tech exports,1.0,1.0,122,1,0,14,0,0,122,1,0,14,0,0,122,1,0,14,0,0,137,137,137
+GII_2026,7_2026,186,ICT services export,1.0,1.0,106,3,0,25,5,0,106,3,0,25,5,0,106,3,0,25,5,0,134,134,134
+GII_2026,7_2026,188,Trademarks by origin/bn PPP$ GDP,1.0,1.0,127,0,0,9,0,0,127,0,0,9,0,0,127,0,0,9,0,0,136,136,136
+GII_2026,7_2026,189,Industrial designs by origin/bn PPP$ GDP,1.0,1.0,125,0,0,1,6,0,125,0,0,1,6,0,125,0,0,1,6,0,126,126,126
+GII_2026,7_2026,1905,"Low-carbon energy use, %",1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,1907,"Public research–industry co-publications, %",1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,1908,Top-level domains (TLDs)/th pop15 –69,1.0,1.0,136,2,1,0,0,0,136,2,1,0,0,0,136,2,1,0,0,0,139,139,139
+GII_2026,7_2026,192,"Cultural and creative services exports, % total trade",1.0,1.0,124,4,0,1,0,0,124,4,0,1,0,0,124,4,0,1,0,0,129,129,129
+GII_2026,7_2026,193,National feature films/mn pop -9,1.0,1.0,91,0,0,5,1,0,91,0,0,5,1,0,91,0,0,5,1,0,96,96,96
+GII_2026,7_2026,194,Entertainment and media market/th pop 15-69,1.0,1.0,62,0,0,0,1,0,62,0,0,0,1,0,62,0,0,0,1,0,62,62,62
+GII_2026,7_2026,196,"Creative goods exports, % total trade",1.0,1.0,121,0,0,3,11,2,121,0,0,3,11,2,121,0,0,3,11,2,124,124,124
+GII_2026,7_2026,200,Mobile app creation/bn PPP$ GDP,1.0,1.0,138,0,0,0,0,0,138,0,0,0,0,0,138,0,0,0,0,0,138,138,138
+GII_2026,7_2026,3238,"Late-stage VC deal count, % global VC",1.0,1.0,99,0,0,6,0,0,99,0,0,6,0,0,99,0,0,6,0,0,105,105,105
+GII_2026,7_2026,3240,"Youth demographic dividend, %",1.0,1.0,139,0,0,0,0,0,139,0,0,0,0,0,139,0,0,0,0,0,139,139,139
+GII_2026,7_2026,3241,"University industry & international engagement, top ",1.0,1.0,106,0,0,0,0,0,106,0,0,0,0,0,106,0,0,0,0,0,106,106,106
+GII_2026,7_2026,3727,Aviation import dwell time,1.0,1.0,106,0,0,9,0,0,106,0,0,9,0,0,106,0,0,9,0,0,115,115,115
+GII_2026,7_2026,3728,Greenfield R&D & high-tech FDI,1.0,1.0,129,0,0,7,0,0,129,0,0,7,0,0,129,0,0,7,0,0,136,136,136
+GII_2026,7_2026,447,"Venture capital recipients, deals/bn PPP$ GDP",1.0,1.0,111,1,0,0,4,1,111,1,0,0,4,1,111,1,0,0,4,1,112,112,112
+GII_2026,7_2026,448,Production and export complexity,1.0,1.0,129,0,0,0,0,0,129,0,0,0,0,0,129,0,0,0,0,0,129,129,129
+GII_2026,7_2026,449,"Global brand value, top ,000, % GDP",1.0,1.0,124,0,0,0,0,0,124,0,0,0,0,0,124,0,0,0,0,0,124,124,124
+EGDI_2024,9_2024,1237,Content Provision,1.0,1.0,187,0,1,0,4,1,187,0,1,0,4,1,187,0,1,0,4,1,188,188,188
+EGDI_2024,9_2024,1238,E-participation,1.0,1.0,187,0,0,0,5,1,187,0,0,0,5,1,187,0,0,0,5,1,187,187,187
+EGDI_2024,9_2024,1239,Institutional Framework,1.0,1.0,192,0,0,0,0,1,192,0,0,0,0,1,192,0,0,0,0,1,192,192,192
+EGDI_2024,9_2024,1240,Service Provision,1.0,1.0,187,0,0,0,5,1,187,0,0,0,5,1,187,0,0,0,5,1,187,187,187
+EGDI_2024,9_2024,1241,Technology,1.0,1.0,188,0,2,0,2,1,188,0,2,0,2,1,188,0,2,0,2,1,190,190,190
+EGDI_2024,9_2024,1940,E-government Iteracy,1.0,1.0,185,0,0,0,7,1,185,0,0,0,7,1,185,0,0,0,7,1,185,185,185
+EGDI_2024,9_2024,1941,Percentage of Mobile data and voice high-consumption basket price,1.0,1.0,99,0,33,3,54,4,99,0,33,3,54,4,99,0,33,3,54,4,135,135,135
+EGDI_2024,9_2024,1942,Percentage of Fixed-broadband Internet basket price,1.0,1.0,95,0,45,3,46,4,95,0,45,3,46,4,95,0,45,3,46,4,143,143,143
+EGDI_2024,9_2024,271,Mobile cellular telephone subscriptions per 100 inhabitants ,1.0,1.0,14,0,0,9,169,1,14,0,0,9,169,1,14,0,0,9,169,1,23,23,23
+EGDI_2024,9_2024,272,Percentage of Individuals using the Internet,1.0,1.0,32,0,140,11,9,1,32,0,140,11,9,1,32,0,140,11,9,1,183,183,183
+EGDI_2024,9_2024,274,Active mobile-broadband subscriptions per 100 inhabitants ,1.0,1.0,5,0,126,6,55,1,5,0,126,6,55,1,5,0,126,6,55,1,137,137,137
+EGDI_2024,9_2024,279,Adult Literacy (%) ,1.0,1.0,34,0,13,54,58,34,34,0,13,54,58,34,34,0,13,54,58,34,101,101,101
+EGDI_2024,9_2024,280,Gross Enrollment Ratio,1.0,1.0,23,0,33,1,132,4,23,0,33,1,132,4,23,0,33,1,132,4,57,57,57
+EGDI_2024,9_2024,281,Expected Year of Schooling,1.0,1.0,30,0,0,12,145,6,30,0,0,12,145,6,30,0,0,12,145,6,42,42,42
+EGDI_2024,9_2024,282,Mean Year of Schooling,1.0,1.0,187,0,2,1,2,1,187,0,2,1,2,1,187,0,2,1,2,1,190,190,190

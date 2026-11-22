@@ -1,43 +1,44 @@
 """
-Metadata Automation - Batch 2 - script version of 'Metadata Automation v1.2.ipynb' (version 1.2).
+Metadata Automation - Batch 3 - script version of 'Metadata Automation v1.3.ipynb' (version 1.3).
 
-Batch 1 (as in Archive/metadata_v1.1.py) plus the DQP Batch 2 changes (Batch 2 sections of utils/formatting_functions.py and utils/excel_functions.py):
-- Snippet 2 (percentages): every user-facing % / _pct column is on a 0-100 scale; the exported matching
-  ratio is value_difference_ratio_inferred, with value_difference_pct_inferred (x100) next to it.
-- Snippet 1 (country-code audit): 'Country code audit' sheet in the metadata workbook - every ISO in the
-  simulator and/or historical file (BOTH / SIMULATOR_ONLY / HISTORICAL_ONLY), checked against the ISPAR country
-  reference (<data-root>/Reference Data/Country_Reference.xlsx: canonical codes, publisher aliases, code history,
-  country names; or --country-reference FILE): VALID / ALIAS / UNKNOWN, the canonical code (KSV -> XKX, PES -> PSE) and the presence
-  after mapping. Alias codes are then corrected to the canonical code in both data tables before matching
-  (iso_corrected in the audit; --no-iso-fix keeps the file codes). Codes outside the reference are kept as they
-  are; a correction that would duplicate a country's KPI/year row stops that index.
-  --no-country-reference: NOT_CHECKED, no correction.
-- Snippet 3 (country coverage): 'Country Profile Coverage' sheet (AVAILABLE / NOT_COVERED_BY_INDEX_EDITION for each
-  requested country; default the 22 ESCWA members, or --countries SOM ...) in the metadata, ISPAR input and
-  country profile workbooks. Country profile sheets are written only for AVAILABLE countries.
-
-Batch 1 (Snippet 1, negative/zero matching, is in the shared utils and applies to every version).
-Batch 1 Snippet 2 (UCE cap/floor bounds):
-- Caps/floors come from the UCE bounds extract (<data-root>/Reference Data/DQP_UCE_Bounds_Extract_v41_2026-11-01.csv)
-  via utils/bound_rules.py.
-- A1 is evaluated before A/B is finalised and takes precedence (A1_overrode_A_B records overridden matches).
-- Only report-value bounds (RAW_PRETRANSFORM_CLIP, RAW_TRUNCATE) on the reviewed A1 list
-  (utils/bound_rules.py REVIEWED_A1_KPIS) can produce A1; all other bounds are flagged in uce_beyond_bound only.
-- Legacy A1 logic is kept and runs with --legacy-a1.
-- Output names have no suffix (add one with --suffix); version 1.2 is in the Run Info sheet.
-Snippet 3 (run stamp, non-overwriting outputs): see utils/run_stamp.py.
+Batch 1 and Batch 2 as in metadata_v1.2.py, plus the DQP Batch 3 input boundary
+(Changes/Batch_3/ALFONSO_BATCH3_COMPLETE_HANDOFF.md; shared package code in utils/batch3_package/, the connection in
+utils/batch3_functions.py):
+- Inputs (--inputs manifest, the default): the DQP reads only the two files named by the shared manifest
+  (<data-root>/Reference Data/DQP Manifest/current23_manifest.csv) for each index-edition, read where they are on Drive: each Drive file ID
+  is found on G: through Google Drive for Desktop (folders shared with you must be added to My Drive as shortcuts;
+  --list shows what is missing). No copies; data_files_dict / utils/index_files.py, folder searches and the
+  index_<id>.xlsx copies are not used. --inputs legacy keeps the v1.2 behaviour (DATA_FILES,
+  --from-db) for ad-hoc runs; it is not the production path.
+- Gate: prepare_checked runs the universal pre-check and the approved rules on the two files. PASS /
+  PASS_APPROVED_RULE: the DQP runs. REVIEW / HOLD: that index-edition is not run (BLOCKED in the batch summary),
+  the others continue. Every run writes Gate_Summary_<date>.xlsx (sheet 'Gate by index-edition', the findings,
+  the manifest files and a check against Reference Data/DQP Manifest/current23_gate_status_v1.5.csv).
+- Blocked countries (bundle.blocked_countries): removed before matching, no profile, reported in the
+  'Country Profile Coverage' table as BLOCKED_BY_GATE with the reason.
+- Approved comparison factors (bundle.comparison_factors, e.g. FII 2025 KPI 1332 x100): the historical value is
+  multiplied by the factor in the comparison only (matching and the A1 bound test); the stored value is unchanged.
+- Provenance: a 'Gate Provenance' sheet in the metadata workbook with the input file IDs, sha256, gate status,
+  rules applied, factors, blocked countries and open questions. 'Gate Provenance' and 'Run Info' are the last two
+  sheets (after the 'outliers' plot sheet).
+- Latest ISPAR DB (--db-diagnostic): the same engine is run on the DB data and compared with the manifest result in
+  DB_Diagnostic_<index>_<date>.xlsx. Diagnostic only: it never replaces the manifest result.
+- UCE bounds vintage: the manifest vintage code (e.g. GDI_2025) instead of UCE_VINTAGES.
 
 Examples
 --------
-  python metadata_batch2.py
-  python metadata_batch2.py --hist "D:/data/Historical" --sim "D:/data/Simulator Data" --index index_9 --ispar
+  python metadata_v1.3.py --list                                  # manifest files and whether they are readable on G:
+  python metadata_v1.3.py --gate-only                             # gate of every index-edition, no DQP
+  python metadata_v1.3.py --index FII_2025 --all-outputs
+  python metadata_v1.3.py --inputs legacy --index index_9         # v1.2 inputs (ad hoc)
 
-Outputs (per index; <date> = run date, e.g. 20261115; _2, _3 ... for more runs that day)
+Outputs (per index; <date> = run date, e.g. 20261119; _2, _3 ... for more runs that day)
   Metadata_Automation_<index>_<date>.xlsx    default on   (--no-metadata to turn off)
   Profile_Input_ISPAR_<index>.xlsx           default off  (--ispar; no date, replaced each run)
   Profile_ESCWA_<index>_<date>.xlsx          default off  (--profile)
-Each workbook has a 'Run Info' sheet (run time, version 1.2, input files).
---no-date (or --flat): old names without the date; existing files are overwritten.
+  Gate_Summary_<date>.xlsx                   manifest inputs, one per run (metadata folder)
+  DB_Diagnostic_<index>_<date>.xlsx          --db-diagnostic
+Each workbook has a 'Run Info' sheet (run time, version 1.3, input files).
 """
 import os
 import re
@@ -59,6 +60,7 @@ from utils.formatting_functions import (                                        
     build_profile_coverage_table, profile_isos_to_generate, print_coverage, AUDIT_SHEET, COVERAGE_SHEET)
 from utils.excel_functions import append_sheet                                  # Batch 2
 from utils.bound_rules import load_uce_bounds, empty_uce_bounds, uce_beyond_bound, uce_a1_mask   # Snippet 2
+from utils.bound_rules import kpi_summary_official_bounds    # official UCE floor/cap in the KPI summary
 from utils.outlier_detection import detect_outliers_by_series
 from utils.formatting_functions import (
     format_simulator_data, format_historical_kpi_data, get_simulator_data_cap,
@@ -70,11 +72,12 @@ from utils.excel_functions import write_dataframes_to_excel, write_country_sheet
 from utils.ispar_profile import get_profile_data_ispar, MAJORITY_THRESHOLD
 from utils.run_stamp import (run_info_df, append_run_info, ensure_new, file_input, RUN_INFO_SHEET,
                              output_path as output_path_for)   # Snippet 3
+from utils import batch3_functions as b3                                         # Batch 3 (all Batch 3 code)
 
 UCE_BOUNDS_CSV_NAME = 'DQP_UCE_Bounds_Extract_v41_2026-11-01.csv'   # read from <data-root>/Reference Data/
 
-# Internal version (Snippet 3): original pipeline 1.0, Batch 1 1.1, Batch 2 1.2. Raise it when the code changes.
-VERSION = '1.2'
+# Internal version (Snippet 3): original pipeline 1.0, Batch 1 1.1, Batch 2 1.2, Batch 3 1.3. Raise it when the code changes.
+VERSION = '1.3'
 
 escwa_members = ESCWA_MEMBERS
 
@@ -139,19 +142,8 @@ def compare_kpi_sets(historical_long, simulator_data, kpi_key):
     return report
 
 
-def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_path, args, manifest):
-    """Notebook cells 3-26 for one index. Returns the list of files written."""
-    only_escwa_countries = args.escwa_only
-    OUTPUT_SUFFIX = args.suffix
-    written = []
-
-    # Snippet 2 - UCE authoritative cap/floor bounds (config)
-    # True  -> A1 uses the UCE bounds extract (single source of truth) and takes precedence over A/B
-    # False -> legacy A1 logic (cap inferred from simulator data via get_simulator_data_cap)
-    USE_UCE_BOUNDS = not args.legacy_a1
-    UCE_BOUNDS_CSV = args.uce_csv
-    uce_vintage = UCE_VINTAGES.get(index_name)
-
+def load_legacy_inputs(index_name, index_historical_kpi_data_path, index_simulator_data_path, args):
+    """v1.2 inputs (--inputs legacy): DATA_FILES Excel files, or the DB with --from-db. Not the production path."""
     ###############
     #### Setup ####
     ###############
@@ -172,22 +164,31 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
     #### Format Simulator and Historical Data #####
     ###############################################
     if args.from_db:
-        from utils.db_functions import get_connection_string, get_latest_sim_data, get_latest_hist_data
-        connection_string = get_connection_string(env=args.db_env)
-        # Simulator Data
-        simulator_data = get_latest_sim_data(connection_string, kpi_list)
-
-        # Historical KPI Data
-        historical_kpi_data_long = get_latest_hist_data(connection_string, kpi_list)
-        historical_kpi_data_long['data_historical_automated'] = pd.to_numeric(
-            historical_kpi_data_long['data_historical_automated'], errors='coerce').astype('Float64')
-        historical_kpi_data_long['KPI ID'] = historical_kpi_data_long['KPI ID'].astype(str).str.strip()
-        historical_kpi_data_long['year_historical_automated'] = pd.to_numeric(
-            historical_kpi_data_long['year_historical_automated'], errors='coerce').astype('Int64')
+        simulator_data, historical_kpi_data_long = b3.load_db_data(kpi_list, args.db_env)
     else:
         simulator_data = format_simulator_data(simulator_data_raw, kpi_key,
                                                pivot_names=('Country', 'ISO', 'Region', 'Sub-region', 'Income Type'))
         historical_kpi_data_long = format_historical_kpi_data(historical_kpi_data_raw, iso_filter=None)
+    return simulator_data, historical_kpi_data_long, kpi_key
+
+
+def run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args, manifest, uce_vintage,
+            comparison_factors=None, blocked_countries=None, gate_sheets=None, write=True):
+    """Notebook cells 5-26 for one index (the v1.2 engine). Returns (files written, result tables).
+
+    Batch 3: comparison_factors {KPI ID: factor} (comparison only), blocked_countries {ISO: [reasons]} (reported as
+    BLOCKED_BY_GATE; their rows must already be removed), gate_sheets {sheet: frame} added to the metadata workbook.
+    None for all three = the v1.2 behaviour. write=False computes the tables only (DB diagnostic)."""
+    only_escwa_countries = args.escwa_only
+    OUTPUT_SUFFIX = args.suffix
+    written = []
+
+    # Snippet 2 - UCE authoritative cap/floor bounds (config)
+    # True  -> A1 uses the UCE bounds extract (single source of truth) and takes precedence over A/B
+    # False -> legacy A1 logic (cap inferred from simulator data via get_simulator_data_cap)
+    USE_UCE_BOUNDS = not args.legacy_a1
+    UCE_BOUNDS_CSV = args.uce_csv
+
     historical_kpi_data_long_escwa = historical_kpi_data_long[historical_kpi_data_long['ISO'].isin(escwa_members)]
 
     kpi_mismatch_report = compare_kpi_sets(historical_kpi_data_long, simulator_data, kpi_key)
@@ -231,7 +232,12 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
     kpi_country_summary_df = get_kpi_country_summary(historical_kpi_data_long)
 
     # Match Data - to be used for bucketing records
-    match_data = get_match_data(simulator_data, historical_kpi_data_long, kpi_country_summary_df)
+    # Batch 3: approved factors multiply the historical value in the comparison only
+    if comparison_factors is None:                    # v1.2 (legacy inputs)
+        match_data = get_match_data(simulator_data, historical_kpi_data_long, kpi_country_summary_df)
+    else:
+        match_data = b3.get_match_data(simulator_data, historical_kpi_data_long, kpi_country_summary_df,
+                                       comparison_factors=comparison_factors)
 
     # Newest KPI Data for each country
     newest_kpi_data = historical_kpi_data_long.copy()
@@ -408,7 +414,10 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
         ##### Snippet 2 - authoritative UCE bound, evaluated before A/B is finalised #####
         # A1: data_report sits on the UCE cap/floor and the most recent historical value is beyond it
         #     (only report-value bounds: RAW_PRETRANSFORM_CLIP / RAW_TRUNCATE).
-        a1_mask = uce_a1_mask(metadata_automated, report_col='data_report', hist_col='most_recent_data')
+        # Batch 3: the bound test compares the historical value with the approved factor (stored value unchanged)
+        a1_hist = b3.comparison_values(metadata_automated, comparison_factors, value_col='most_recent_data')
+        a1_mask = uce_a1_mask(metadata_automated.assign(most_recent_data_compare=a1_hist),
+                              report_col='data_report', hist_col='most_recent_data_compare')
 
         # A1 takes precedence over A/B: record what was overridden, then clear the A/B match
         metadata_automated['A1_overrode_A_B'] = (a1_mask & (metadata_automated['A_B_match_total'] > 0)).astype(int)
@@ -435,11 +444,14 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
         ##### Legacy A1 logic (inferred cap, only when no A/B match) - kept, not active when USE_UCE_BOUNDS #####
         metadata_automated['A1_overrode_A_B'] = 0
         cap_adjusted_match = metadata_automated.copy()
+        # Batch 3: compare with the approved factor applied (the stored most_recent_data is unchanged)
+        cap_adjusted_match['most_recent_data_compare'] = b3.comparison_values(
+            cap_adjusted_match, comparison_factors, value_col='most_recent_data')
         mask = (
             (cap_adjusted_match['A_B_match_total'] == 0) &                                   # - No A or B match
             (cap_adjusted_match['cap_present'] == 1) &                                       # - cap_present == 1
             (cap_adjusted_match['most_recent_data'].notna()) &                               # - most_recent_data available
-            (cap_adjusted_match['most_recent_data'] > cap_adjusted_match['possible_cap']) &  # - most_recent_data > likely_cap
+            (cap_adjusted_match['most_recent_data_compare'] > cap_adjusted_match['possible_cap']) &  # - most_recent_data > likely_cap
             (cap_adjusted_match['data_report'] == cap_adjusted_match['possible_cap'])        # - data_report == likely_cap
         )
         cap_adjusted_match = cap_adjusted_match[mask]
@@ -550,11 +562,12 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
     # For Summary sheet
     kpi_year = get_kpi_year_stats(metadata_automated)
     kpi_data = get_kpi_totals(metadata_automated).merge(kpi_year, on='KPI ID', how='left')
+    kpi_data = kpi_summary_official_bounds(kpi_data, uce_bounds)   # official UCE floor/cap, not the inferred ones
 
-    # Final column ordering
+    # Final column ordering (official UCE floor/cap; the inferred possible_cap/floor columns are not written)
     base_cols = ['Country', 'ISO', 'Series Name', 'KPI ID', 'data_report', 'total_rows',
-                 'nonnull_rows', 'nonnull_pct', 'latest_year_nonnull', 'possible_cap',
-                 'cap_count', 'max_kpi_value_hist', 'possible_floor', 'floor_count', 'cap_present',
+                 'nonnull_rows', 'nonnull_pct', 'latest_year_nonnull', 'uce_floor', 'uce_cap',
+                 'max_kpi_value_hist',
                  'n_unique_categorical_simulator', 'unique_categorical_values_simulator',
                  'most_recent_year', 'most_recent_data']
     inferred_cols = ['year_inferred', 'data_inferred', 'year_difference_inferred', 'value_difference_inferred', 'value_difference_percentage_inferred']
@@ -562,7 +575,7 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
                    'C_data_available_no_match', 'D_possible_impute', 'E_no_historical_data', 'F_no_report_data', 'G_no_historical_and_report_data', 'total_buckets']
     misc_cols = ['outlier_detected',
                  # Snippet 2 - UCE bounds
-                 'uce_floor', 'uce_cap', 'uce_semantics', 'uce_a1_eligible', 'uce_beyond_bound', 'A1_overrode_A_B']
+                 'uce_semantics', 'uce_a1_eligible', 'uce_beyond_bound', 'A1_overrode_A_B']
 
     # All Countries
     metadata_automated = metadata_automated[base_cols + inferred_cols + totals_cols + misc_cols]
@@ -660,9 +673,21 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
         escwa_members, iso_to_country)
 
     # Batch 2 Snippet 3: explicit coverage for the requested countries (default: ESCWA members)
-    requested_countries = args.countries or escwa_members
-    country_coverage = build_profile_coverage_table(metadata_automated, requested_countries, names=country_names)
-    print_coverage(country_coverage)
+    requested_countries = list(args.countries or escwa_members)
+    if blocked_countries is None:                     # v1.2 (legacy inputs)
+        country_coverage = build_profile_coverage_table(metadata_automated, requested_countries, names=country_names)
+        print_coverage(country_coverage)
+    else:
+        # Batch 3: every country blocked by the gate is reported (BLOCKED_BY_GATE + reason), requested or not
+        country_coverage = b3.build_profile_coverage_table(metadata_automated, requested_countries,
+                                                           names=country_names, blocked=blocked_countries)
+        b3.print_coverage(country_coverage)
+
+    results = {'metadata_automated': metadata_automated, 'kpi_data': kpi_data, 'summary_stats': summary_stats,
+               'summary_stats_kpi': summary_stats_kpi, 'summary_stats_country': summary_stats_country,
+               'country_coverage': country_coverage}
+    if not write:                         # Batch 3: DB diagnostic computes the tables only
+        return written, results
 
     ##############################################
     #### Metadata Automation Output to file ######
@@ -685,6 +710,7 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
             COVERAGE_SHEET: country_coverage,   # Batch 2 Snippet 3
             'Raw Data Long format': data_long_escwa,
             'Outliers data': df_outliers,
+            **(gate_sheets or {}),                   # Batch 3: Gate Provenance
             RUN_INFO_SHEET: run_info_df(manifest),   # Snippet 3
         }
         ensure_new(output_path, args.flat)
@@ -699,10 +725,12 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
             index=False,
             plot_df=df_outliers,          # the frame with the plot columns
         )
+        # v1.3: Gate Provenance and Run Info are the last sheets (after the 'outliers' plot sheet)
+        b3.move_sheets_to_end(output_path, [*(gate_sheets or {}), RUN_INFO_SHEET])
         written.append(output_path)
 
     if not (args.write_ispar or args.write_profile):
-        return written
+        return written, results
 
     ################################
     #### Country Profile Output ####
@@ -796,12 +824,83 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
             )
         written.append(output_path)
 
+    return written, results
+
+
+def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_path, args, manifest, gate=None):
+    """One index. gate=None: --inputs legacy (v1.2 inputs). gate = utils.batch3_functions.GateResult of a runnable
+    index-edition: the bundle of the Batch 3 gate feeds the engine. Returns the list of files written."""
+    if gate is None:
+        simulator_data, historical_kpi_data_long, kpi_key = load_legacy_inputs(
+            index_name, index_historical_kpi_data_path, index_simulator_data_path, args)
+        written, _ = run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args, manifest,
+                             uce_vintage=UCE_VINTAGES.get(index_name))
+        return written
+
+    ##############################################
+    #### Batch 3: validated input bundle #########
+    ##############################################
+    assert gate.runnable, f'{gate.vintage_code}: gate {gate.status} - the DQP must not run'
+    bundle = gate.bundle
+    blocked = gate.blocked_countries                     # {ISO: [reasons]}: no profile, BLOCKED_BY_GATE
+    factors = gate.comparison_factors                    # {KPI: factor}: comparison only
+    simulator_data = b3.drop_blocked_countries(bundle.simulator_data, blocked)
+    historical_kpi_data_long = b3.drop_blocked_countries(bundle.historical_data, blocked)
+    kpi_key = gate.kpi_key
+
+    # Batch 3: input file IDs, rules applied, factors, blocked countries, open questions -> 'Gate Provenance'
+    gate_sheets = {b3.PROVENANCE_SHEET: b3.provenance_sheet(b3.provenance_record(gate, run_id=manifest['run_id']))}
+
+    written, results = run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args, manifest,
+                               uce_vintage=gate.vintage_code, comparison_factors=factors,
+                               blocked_countries=blocked, gate_sheets=gate_sheets)
+    if args.db_diagnostic:
+        written += db_diagnostic(index_name, gate, kpi_key, results, args, manifest)
     return written
+
+
+def db_diagnostic(index_name, gate, kpi_key, results, args, manifest):
+    """Same engine on the latest ISPAR DB data, compared with the manifest result (diagnostic only; meaningful only
+    when this edition is the latest vintage in the DB)."""
+    print('\n' + '-' * 60 + f'\nDB DIAGNOSTIC (latest ISPAR DB, diagnostic only): {gate.vintage_code}\n' + '-' * 60)
+    db_sim, db_hist = b3.load_db_data(kpi_key['KPI ID'].tolist(), args.db_env)
+    db_sim = b3.drop_blocked_countries(db_sim, gate.blocked_countries)
+    db_hist = b3.drop_blocked_countries(db_hist, gate.blocked_countries)
+    _, db_results = run_dqp(index_name, db_sim, db_hist, kpi_key, args, manifest, uce_vintage=gate.vintage_code,
+                            comparison_factors=gate.comparison_factors, blocked_countries=gate.blocked_countries,
+                            write=False)
+    out = output_path_for(args.out_dirs['metadata'], f'DB_Diagnostic_{index_name}{args.suffix}', args.run_time, args.flat)
+    ensure_new(out, args.flat)
+    sheets = b3.db_comparison_sheets(results, db_results, gate)
+    sheets[RUN_INFO_SHEET] = run_info_df(manifest)
+    write_dataframes_to_excel(sheets, output_path=out, freeze_header=True, autofit_columns=True, header_bold=True,
+                              add_borders=True, add_autofilter=True, index=False)
+    print(f"DB diagnostic -> {out}")
+    return [out]
+
+
+def notebook_args(*, escwa_only, legacy_a1, uce_csv, country_ref, fix_iso, countries, db_env='prod'):
+    """Settings run_dqp(write=False) needs, from the notebook's variables (notebook DB-diagnostic cell)."""
+    from types import SimpleNamespace
+    return SimpleNamespace(escwa_only=escwa_only, suffix='', legacy_a1=legacy_a1, uce_csv=uce_csv,
+                           country_ref=country_ref, fix_iso=fix_iso, countries=countries, db_env=db_env,
+                           write_metadata=False, write_ispar=False, write_profile=False)
 
 
 def main(argv=None):
     utf8_console()
     parser = build_parser(__doc__)
+    g = parser.add_argument_group('batch 3 (shared manifest and gate)')
+    g.add_argument('--inputs', choices=['manifest', 'legacy'], default='manifest',
+                   help='manifest (default, production): the files of <data-root>/Reference Data/DQP Manifest/current23_manifest.csv through '
+                        'the gate. legacy: the v1.2 inputs (utils/index_files.py, --from-db) for ad-hoc runs')
+    g.add_argument('--drive-root', default='G:/', metavar='DRIVE',
+                   help='Drive letter of Google Drive for Desktop (default: G:/). The manifest files are read there, '
+                        'found by their Drive file ID')
+    g.add_argument('--gate-only', action='store_true',
+                   help='Run the gate for the index-editions and write the gate summary; no DQP')
+    g.add_argument('--db-diagnostic', action='store_true',
+                   help='Also run the DQP on the latest ISPAR DB data and compare (diagnostic only; needs .env)')
     g = parser.add_argument_group('snippet 2 (UCE bounds)')
     g.add_argument('--legacy-a1', action='store_true',
                    help='Use the legacy inferred-cap A1 logic instead of the UCE bounds extract')
@@ -820,7 +919,19 @@ def main(argv=None):
     g.add_argument('--no-iso-fix', dest='fix_iso', action='store_false',
                    help='Audit only: keep the country codes as in the files (default: alias codes are corrected '
                         'to the canonical code before matching)')
-    args = resolve(parser.parse_args(argv))
+    args = parser.parse_args(argv)
+    if args.inputs == 'manifest' and args.from_db:
+        sys.exit('--from-db replaces the inputs and is for --inputs legacy only. With the manifest, the DB is a '
+                 'diagnostic comparison: use --db-diagnostic.')
+    if args.db_diagnostic and args.inputs != 'manifest':
+        sys.exit('--db-diagnostic compares with the manifest result: use it with --inputs manifest.')
+    args = b3.resolve_manifest_args(args) if args.inputs == 'manifest' else resolve(args)
+    if args.db_diagnostic:
+        from dotenv import load_dotenv, find_dotenv
+        env_path = find_dotenv(usecwd=True)
+        if not env_path:
+            sys.exit('--db-diagnostic: no .env file found in the current directory or its parents')
+        load_dotenv(env_path, override=True)
     args.countries = [c.strip().upper() for c in args.countries] if args.countries else None
     if args.no_country_reference:
         args.country_ref, args.country_ref_files = None, []
@@ -833,18 +944,24 @@ def main(argv=None):
     args.uce_csv = args.uce_csv or args.data_root / 'Reference Data' / UCE_BOUNDS_CSV_NAME
     if not args.legacy_a1 and not args.uce_csv.is_file():
         sys.exit(f'UCE bounds CSV not found: {args.uce_csv}')
+
     # Snippet 3: Snippet 2 settings that change results are part of the fingerprint
     def stamp_inputs(args, index_name):
         files = [] if args.legacy_a1 else [file_input('uce_bounds', args.uce_csv)]
         files += [file_input('country_reference', f) for f in args.country_ref_files]
         return files
 
-    def stamp_options(args, index_name):
+    def stamp_options(args, index_name, uce_vintage=None):
+        if args.inputs == 'legacy':
+            uce_vintage = UCE_VINTAGES.get(index_name)
         return {'a1_logic': 'legacy' if args.legacy_a1 else 'uce',
-                'uce_vintage': None if args.legacy_a1 else UCE_VINTAGES.get(index_name),
-                'requested_countries': ','.join(args.countries) if args.countries else 'ESCWA members'}
+                'uce_vintage': None if args.legacy_a1 else uce_vintage,
+                'requested_countries': ','.join(args.countries) if args.countries else 'ESCWA members',
+                'inputs': args.inputs}
 
-    return run_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options)
+    if args.inputs == 'legacy':
+        return run_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options)
+    return b3.run_manifest_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options)
 
 
 if __name__ == '__main__':
