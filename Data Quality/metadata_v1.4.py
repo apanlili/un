@@ -9,6 +9,8 @@ Batch 4 (Changes/Batch_4/DQP_Batch4_v1.2_2026-11-19/SPECIFICATION.md; code in ut
 - New columns match_type, decimals_index, decimals_historical, a_years_from, later_value_in_source; year
   statistics second_year, second_year_pct, a_years_from (A and B records only). The B conclusion text is written
   only when later_value_in_source is false. Run Info: Drive ID and SHA-256 of each input file.
+- Assumptions on the points still open with the DQP team: utils/batch4_functions.py (ASSUMPTIONS), listed in
+  every Run Info sheet.
 
 Version 1.3 (Batch 3): Batch 1 and Batch 2 as in metadata_v1.2.py, plus the DQP Batch 3 input boundary
 (Changes/Batch_3/ALFONSO_BATCH3_COMPLETE_HANDOFF.md; shared package code in utils/batch3_package/, the connection in
@@ -439,11 +441,9 @@ def run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args,
     tol_yr_old = 4
     # Percent Accurate [A + C]
     metadata_automated['Accurate_A_A1'] = metadata_automated['A_total'] + metadata_automated['A1_cap_adjusted_match']
-    # Percent Old (Within 4 years of most recent data, could be within 4 years of most recent KPI data)
-    metadata_automated['Old_B'] = np.where(
-        (metadata_automated['B_total'] == 1) & (metadata_automated['year_difference_inferred'] <= tol_yr_old), 1, 0)
-    metadata_automated['Very_Old_B'] = np.where(
-        (metadata_automated['B_total'] == 1) & (metadata_automated['year_difference_inferred'] > tol_yr_old), 1, 0)
+    # Percent Old - Batch 4 assumption Q5: years behind the A-years start of the KPI (a_years_from - year used),
+    # <= tol_yr_old Old, > tol_yr_old Very old (v1.3: years behind the country's own last year)
+    metadata_automated = b4.add_old_b_flags(metadata_automated, max_years=tol_yr_old)
     # Percent Unmatched (D, E, F)
     metadata_automated['Unmatched_C_D_E_F'] = metadata_automated[
         ['C_data_available_no_match', 'D_possible_impute', 'E_no_historical_data', 'F_no_report_data']

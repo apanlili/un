@@ -14,8 +14,16 @@ is unchanged.
 - later_value_in_source (section 4): the country's series has a value for a year later than the year used.
 - Run Info: Drive ID and SHA-256 of each input file (section 2).
 
-Approved comparison factors (Batch 3, e.g. FII 2025 KPI 1332 x100): the decimals of the historical value are read on
-the value compared (stored value x factor). Open point with the DQP team.
+Assumptions on the points still open with the DQP team (ASSUMPTIONS below; listed in every Run Info sheet):
+  Q1 manifest     current23_manifest.csv is the manifest in force (same Drive IDs / SHA-256 as expected_inputs.csv).
+  Q2 factors      with an approved comparison factor (FII 2025 KPI 1332 x100) the decimals of the historical value
+                  are read on the value compared (stored value x factor): DECIMALS_ON_COMPARED_VALUE.
+  Q3 D            D unchanged from v1.3: nonnull_pct = years with a value / rows of the historical file for the
+                  country and KPI (the DQP tables use years with a value / years with data for the KPI).
+  Q4 aggregates   rows of the historical file that are not countries (HDI ZZA.VHHD ... ZZK.WORLD) are dropped by the
+                  Batch 3 reader; the counts of expected_inputs.csv include them.
+  Q5 Old_B        Old_B / Very_Old_B on years_behind = a_years_from - year used (<= 4 / > 4); v1.3 used the
+                  years behind the country's own last year (a B country on its last year counted 0).
 """
 from __future__ import annotations
 
@@ -31,10 +39,25 @@ ROUND_PLACES = 8
 REL_TOL = 1e-9            # floating-point tolerance on both limits (exactly half a unit; exactly 1 %)
 CLOSE_TOL = 0.01          # 1 % (v1.2 tolerance)
 
+# Q2: True -> decimals of the historical value read on stored value x approved factor; False -> on the stored value
+DECIMALS_ON_COMPARED_VALUE = True
+
+# Open points with the DQP team and the assumption v1.4 runs on (see the module docstring); written to Run Info
+ASSUMPTIONS = [
+    ('Q1 manifest', 'current23_manifest.csv is the manifest in force'),
+    ('Q2 factors', 'decimals read on the value compared (stored x factor)' if DECIMALS_ON_COMPARED_VALUE
+                   else 'decimals read on the stored value'),
+    ('Q3 D', 'unchanged from v1.3: years with a value / rows of the historical file (country x KPI)'),
+    ('Q4 aggregates', 'non-country rows of the historical file (e.g. HDI ZZ* aggregates) are dropped'),
+    ('Q5 Old_B', 'years behind the A-years start: a_years_from - year used (<= 4 Old, > 4 Very old)'),
+]
+OLD_B_MAX_YEARS = 4       # Old_B: at most 4 years behind a_years_from; Very_Old_B: more
+
 MATCH_IDENTICAL, MATCH_CLOSE, MATCH_CAP, MATCH_NONE = 'identical', 'close', 'cap', 'none'
 YEAR_STATS_NEW_COLS = ['second_year', 'second_year_pct', 'a_years_from']
 # Columns added to the Metadata_automated sheet
-METADATA_COLS_B4 = ['match_type', 'decimals_index', 'decimals_historical', 'a_years_from', 'later_value_in_source']
+METADATA_COLS_B4 = ['match_type', 'decimals_index', 'decimals_historical', 'a_years_from', 'later_value_in_source',
+                    'years_behind']
 
 _AB_COLS = [f'{b}_{k}_{f}' for b in ('A', 'B') for k in ('exact', 'approx')
             for f in ('year', 'data', 'value_diff', 'value_diff_pct')]
@@ -79,7 +102,8 @@ def get_match_data(simulator_data, historical_kpi_data_long, kpi_country_summary
                            comparison_factors=comparison_factors)
     hist_compare = b3.comparison_values(md, comparison_factors)
     md['decimals_index'] = n_decimals(md['data_report']).to_numpy()
-    md['decimals_historical'] = n_decimals(hist_compare).to_numpy()
+    md['decimals_historical'] = n_decimals(hist_compare if DECIMALS_ON_COMPARED_VALUE              # assumption Q2
+                                           else md['data_historical_automated']).to_numpy()
     md['identical'], md['close'] = identical_close(md['data_report'], hist_compare,
                                                    md['decimals_index'], md['decimals_historical'])
     md['exact_match'] = md['identical']
@@ -194,6 +218,18 @@ def assign_matches(metadata_automated: pd.DataFrame, match_data: pd.DataFrame, a
     return meta.drop(columns=['_m_year', '_m_data', '_m_diff', '_m_diff_pct', '_m_identical'])
 
 
+def add_old_b_flags(metadata_automated: pd.DataFrame, max_years: int = OLD_B_MAX_YEARS) -> pd.DataFrame:
+    """Assumption Q5: years_behind = a_years_from - year used, on B records (>= 1 by construction);
+    Old_B = B and years_behind <= max_years, Very_Old_B = B and years_behind > max_years."""
+    m = metadata_automated
+    is_b = m['B_total'] == 1
+    m['years_behind'] = (pd.to_numeric(m['a_years_from'], errors='coerce')
+                         - pd.to_numeric(m['year_inferred'], errors='coerce')).where(is_b)
+    m['Old_B'] = (is_b & (m['years_behind'] <= max_years)).astype(int)
+    m['Very_Old_B'] = (is_b & (m['years_behind'] > max_years)).astype(int)
+    return m
+
+
 def print_match_summary(metadata_automated: pd.DataFrame) -> None:
     m = metadata_automated
     print(f"Batch 4 ({RULE}): match {m['match_type'].value_counts().to_dict()}; "
@@ -235,7 +271,7 @@ def run_info_df(manifest: dict) -> pd.DataFrame:
     and its SHA-256, and the Batch 4 rule."""
     base = _run_info_df(manifest)
     ids = manifest.get('drive_ids') or {}
-    rows = [('Matching rule', RULE)]
+    rows = [('Matching rule', RULE)] + [(f'Assumption {k}', v) for k, v in ASSUMPTIONS]
     for i in manifest.get('inputs', []):
         label = ROLE_LABELS.get(i['role'], i['role'])
         if i['role'] in ids:
