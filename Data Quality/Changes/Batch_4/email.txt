@@ -1,0 +1,16 @@
+One point of the rule changes, in section 3 of the specification (identical after rounding). The rules of sections 2 and 4 are unchanged.
+
+1. The number of decimals is read number by number: on the index value and on the historical value you compare with it. Take the smaller of the two and compare at that precision. It is no longer read on the whole KPI or on the year row, and the threshold of 10 values is withdrawn. This is simpler to code.
+
+2. When one of the two values is a whole number, zero included, there is no rounding: the two are identical only when they are equal. Otherwise 1 would be "identical" to 0.5.
+
+3. Two limits are now written out: a difference of exactly half a unit is identical (5.6 and 5.55), and a difference of exactly 1 % is close (4.0 and 3.96). Both need a small tolerance for floating point, given in the specification; please do not use round() for the comparison.
+
+The expected tables of GHI 2025 and EGDI 2024 change accordingly; in those of HDI 2025 and SDI 2026 only the two decimals columns change. The list of edge cases now has 44 rows; cases 18 to 21 are the new ones.
+
+The specification also writes out a few things that were implicit: the definitions of D, E and A1 that the expected tables use, what the comparison script checks and does not check, and the four commands to run it. If one of these definitions differs from your code, tell me. CHANGELOG.md gives the detail.
+
+To avoid confusion: in the documents "v1.2" always means your code; the issues of this package are called releases.
+
+Thank you,
+Nathalie

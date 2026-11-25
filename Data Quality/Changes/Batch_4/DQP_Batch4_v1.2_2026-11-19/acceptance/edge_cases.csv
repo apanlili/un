@@ -1,0 +1,45 @@
+case,index_id,edition,KPI,ISO,index_value,match,year_used,value_matched,most_frequent_year,second_year,a_years_from,country_last_year,most_recent_value,years_with_value,share_years_filled,bucket
+01 identical after rounding: the historical value has fewer decimals than the index value,9,2024,271,DOM,90.39,identical,2022.0,90.4,2022.0,2023.0,2022.0,2023.0,,34.0,94.44,A
+01 identical after rounding: the historical value has fewer decimals than the index value,9,2024,272,AGO,39.29,identical,2022.0,39.3,2022.0,2023.0,2022.0,2022.0,,28.0,82.35,A
+01 identical after rounding: the historical value has fewer decimals than the index value,9,2024,1941,BEN,12.55,identical,2022.0,12.6,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,A
+01 identical after rounding: the historical value has fewer decimals than the index value,9,2024,274,SOM,2.53,identical,2022.0,2.5,2022.0,2021.0,2021.0,2022.0,,12.0,70.59,A
+02 identical after rounding: the index value has fewer decimals than the historical value,9,2024,279,AGO,72.4,identical,2022.0,72.4000015258789,2022.0,2021.0,2021.0,2022.0,,4.0,8.16,A
+02 identical after rounding: the index value has fewer decimals than the historical value,1050,2025,3234,AFG,5.6,identical,2023.0,5.55,2023.0,2021.0,2023.0,2023.0,,67.0,43.51,A
+03 identical: the two numbers differ only by their floating-point representation,9,2024,1941,BOL,7.36,identical,2022.0,7.359999999999999,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,A
+03 identical: the two numbers differ only by their floating-point representation,9,2024,1942,GTM,6.26,identical,2022.0,6.260000000000001,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,A
+"04 close (within 1 %), bucket A",9,2024,1942,AFG,14.96,close,2022.0,15.0,2022.0,2021.0,2021.0,2024.0,,12.0,70.59,A
+"05 close (within 1 %), bucket B",9,2024,1941,LTU,1.0,close,2020.0,0.99,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,B
+"05 close (within 1 %), bucket B",9,2024,1942,BLR,1.0,close,2019.0,0.99,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,B
+"06 A at the second most frequent year, consecutive to the most frequent year",9,2024,1942,BWA,7.39,identical,2021.0,7.39,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,A
+"06 A at the second most frequent year, consecutive to the most frequent year",9,2024,274,ARG,72.9,close,2021.0,72.8,2022.0,2021.0,2021.0,2022.0,,11.0,64.71,A
+"06 A at the second most frequent year, consecutive to the most frequent year",9,2024,279,AFG,37.27,close,2021.0,37.0,2022.0,2021.0,2021.0,2021.0,,4.0,8.16,A
+07 A at a year later than the most frequent year,9,2024,1941,FJI,10.39,identical,2023.0,10.4,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,A
+07 A at a year later than the most frequent year,9,2024,1942,CAN,1.05,identical,2023.0,1.05,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,A
+"08 B one year before the most frequent year, because the second most frequent year is another year",9,2024,1941,NRU,1.49,identical,2021.0,1.49,2022.0,2020.0,2022.0,2024.0,,6.0,85.71,B
+"08 B one year before the most frequent year, because the second most frequent year is another year",9,2024,271,BFA,112.0,identical,2021.0,112.0,2022.0,2023.0,2022.0,2022.0,,33.0,91.67,B
+09 B although the year used is the country's last year (A under the rule of v1.2),9,2024,272,AFG,17.6,identical,2019.0,17.6,2022.0,2023.0,2022.0,2019.0,,20.0,58.82,B
+09 B although the year used is the country's last year (A under the rule of v1.2),9,2024,274,FSM,0.0,identical,2017.0,0.0,2022.0,2021.0,2021.0,2017.0,,9.0,52.94,B
+09 B although the year used is the country's last year (A under the rule of v1.2),9,2024,279,ARM,99.79,close,2020.0,100.0,2022.0,2021.0,2021.0,2020.0,,6.0,12.24,B
+10 A although the series holds a later value (B under the rule of v1.2),9,2024,1941,AGO,4.49,identical,2022.0,4.49,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,A
+10 A although the series holds a later value (B under the rule of v1.2),9,2024,1942,AFG,14.96,close,2022.0,15.0,2022.0,2021.0,2021.0,2024.0,,12.0,70.59,A
+10 A although the series holds a later value (B under the rule of v1.2),9,2024,271,AGO,66.69,close,2022.0,66.6,2022.0,2023.0,2022.0,2023.0,,34.0,94.44,A
+"11 B, and the series holds a later value",9,2024,1941,LKA,1.0,identical,2018.0,1.0,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,B
+"11 B, and the series holds a later value",9,2024,1942,BLR,1.0,close,2019.0,0.99,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,B
+"12 C: the country has a series, the index value is not in it",9,2024,1238,CIV,0.411,none,,,2024.0,,2024.0,2024.0,,12.0,100.0,C
+"12 C: the country has a series, the index value is not in it",9,2024,1941,AFG,20.39,none,,,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,C
+13 D: value not found and short series,9,2024,1941,AND,1.1,none,,,2022.0,2020.0,2022.0,2024.0,,2.0,28.57,D
+13 D: value not found and short series,9,2024,1942,BDI,32.12,none,,,2022.0,2021.0,2021.0,2017.0,,5.0,29.41,D
+14 E: no value in the series for the country,9,2024,1237,SWZ,0.7778,none,,,2024.0,,2024.0,,,,,E
+14 E: no value in the series for the country,9,2024,1238,SWZ,0.3836,none,,,2024.0,,2024.0,,,,,E
+15 index value 0: identical only to 0; the 1 % rule does not apply,9,2024,1237,COM,0.0,identical,2024.0,0.0,2024.0,,2024.0,2024.0,,2.0,100.0,A
+16 EGDI 2024: country whose values were shifted by one column in the copy of 3 August,9,2024,1240,CIV,0.4819,identical,2024.0,0.4819,2024.0,,2024.0,2024.0,,2.0,100.0,A
+16 EGDI 2024: country whose values were shifted by one column in the copy of 3 August,9,2024,282,CIV,5.2,identical,2022.0,5.2,2022.0,,2022.0,2022.0,,31.0,100.0,A
+"17 A1 as in v1.2: index value on the cap, the country's most recent value beyond it",9,2024,271,AND,120.0,cap,,,2022.0,2023.0,2022.0,2023.0,156.097,34.0,94.44,A
+"17 A1 as in v1.2: index value on the cap, the country's most recent value beyond it",9,2024,274,ARE,120.0,cap,,,2022.0,2021.0,2021.0,2023.0,199.0,14.0,82.35,A
+"18 whole number (no decimal): no rounding, identical only when the two values are equal; 1.0 against 1.05 in 2023 is neither identical nor close, 1.01 in 2022 is close (exactly 1 %, see case 19)",1050,2025,3234,CRI,1.0,close,2022.0,1.01,2023.0,2021.0,2023.0,2023.0,,75.0,48.7,B
+"18 whole number (no decimal): no rounding, identical only when the two values are equal; 77.03 against 77 is close, not identical",9,2024,272,ARM,77.03,close,2022.0,77.0,2022.0,2023.0,2022.0,2022.0,,30.0,88.24,A
+"18 whole number (no decimal): no rounding, identical only when the two values are equal; index value 1, nearest values 0.5: no match",9,2024,1941,DNK,1.0,none,,,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,C
+"18 whole number (no decimal): no rounding, identical only when the two values are equal; the equal value of 2010 is used, not the more recent close value of 2015",9,2024,1942,LTU,1.0,identical,2010.0,1.0,2022.0,2021.0,2021.0,2024.0,,17.0,100.0,B
+19 difference of exactly 1 %: close (tolerance of 1e-9 for floating point),1050,2025,3234,BWA,4.0,close,2023.0,3.96,2023.0,2021.0,2023.0,2023.0,,70.0,45.45,A
+20 two close values and no identical one: the most recent is used,9,2024,272,BEL,94.01,close,2023.0,94.6,2022.0,2023.0,2022.0,2023.0,,34.0,100.0,A
+"21 two identical values: the most recent is used, here a value with one decimal in 2024",9,2024,1941,MNG,1.88,identical,2024.0,1.9,2022.0,2020.0,2022.0,2024.0,,7.0,100.0,A
