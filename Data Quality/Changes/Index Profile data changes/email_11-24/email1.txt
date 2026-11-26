@@ -1,0 +1,18 @@
+Dear Alfonso,
+
+The page will read only what we upload to the back office, so everything it needs must be in the profile data you prepare. Since 20 November a few decisions add fields. The attached technical note describes them (section 2); in short:
+
+1. Source type of each indicator: a field source_type, with one of four values: hard_data, survey_national_respondents, assessed_by_publisher, published_score_only. It comes from the source metadata the UCE is revising (first indices, those of the Somalia training, by 27 November). Missing means hard_data. The category of an indicator never depends on it; only the comment shown does.
+
+2. For indices that publish only scores (for example the BTI 2026): at index level, score_only (yes/no), score_reason (expert_assessment, opinion_survey, document_review or measurements_not_released), score_scale (as the publisher states it), and the number of score-only indicators and of all indicators. When score_only is yes, the page shows a short notice instead of the audit, and the index appears in light grey in the list of indices.
+
+3. Indicators that could not be compared: when the file of an edition has no series for an indicator, for any country, its rows take page_category = "not_compared". They are left out of the six categories. This happened for three indicators of the SDG Index 2024; the UCE is checking whether the publisher's 2024 database holds these series under new names.
+
+4. Already in the profile rows, to keep: short_series, years_at_source and first_year_at_source (note when the source has only a few years of data for the country), and estimate_basis (estimates the publisher declares in its method).
+
+The texts the page shows for these cases are in section 10 of the attached texts file (rows X1 to X7, ST1 to ST16, SO1 to SO11). Murray may still edit them until 1 December; the keys will not change. Sections 1 to 9 are the texts validated on 20 November, with the page name now "Index Data Audit" (row F6).
+
+Could you tell me when the first profiles with these fields can be uploaded to the back office?
+
+Best regards,
+Nathalie

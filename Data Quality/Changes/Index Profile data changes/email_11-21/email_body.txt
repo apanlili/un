@@ -1,0 +1,54 @@
+Thanks so much Nathalie! And hi Alfonso!
+
+ 
+
+This looks terrific – and the HTML files are exciting. I have gone through all the wording in the latter, and everything looks great: typically, digital builds are iterative, so I expect there might be small word tweaks along the way to going live. Please involve me in any further reviews – such as the method note – and user testing. 
+
+ 
+
+Just some small observations on the HTML files:
+
+Some sub-pillar names have typos, as follows:
+Accurate and timely data > Input Sub-Index >Business sophistication > Innovation linkageas
+ Accurate and timely data > Output Sub-Index > Knowledge and Technology Output > Knolwedge Creation
+Accurate and timely data > Output Sub-Index > Creative Output > Intangible Assests
+I notice that we have quite a bit of variation in capitalization sub-pillar names – especially in the Lebanon example. I’m not sure if this is pulled directly from the Index and therefore not possible to change. If so, please ignore. Right now, we have the Regulatory environment and Business Environment. I would suggest using initial caps followed by lowercase, unless it is a proper noun. So: Business environment, Rule of law. Again, not a massive problem if this cannot be changed. 
+Sorry, I am still fussing over a couple of things on the Word file (this has been validated: apologies). There are a couple of comments in the attached file, and the small changes I have made are in red.
+
+ 
+
+The conclusion remains the one part that still does not read well. Each sentence serves as a template, but together they form one long paragraph in which every sentence begins with “For {n} indicators…”, and the voice alternates between instructions (“check which figure was sent”) and the passive (“the data need to be produced and sent”). 
+
+ 
+
+Two suggestions to improve this:
+
+Display: start each sentence on a new line. This changes no wording and lets the reader match each line to its box.
+Wording: make every action an instruction, as in the box titles - see below.
+Proposed changes:
+
+C5: “For {n} indicators, the index uses an older year than it does for most countries, so {country} is compared using older data.” [singular: “For one indicator, …”] 
+C5b: “The international source has no more recent figures: produce them and send them to the source.” [singular: “… has no more recent figure: produce one and send it to the source.”]
+C5c: “For {k} of these indicators, the international source already has more recent figures; for the other {m}, produce new figures and send them to the source.”
+C7: “For {n} indicators, the international source has figures for {country}, but the index shows no value for them. Ask the publisher why they were not used: they may have been too old for this edition.” [singular: “For one indicator, the international source has a figure for {country}, but the index shows no value for it. Ask the publisher why it was not used: it may have been too old for this edition.”] I have dropped “(latest year: {year})”: for Lebanon it reads as if all five figures were from 2023, when the table shows 2013 to 2023.
+C8, last sentence: “The score could then rise or fall, but it would be based on the country's own data.”
+C9: “For {n} indicators, neither the index nor the international source has a figure for {country}: produce these figures and send them to the international source.” [singular: “…: produce this figure and send it to the international source.”]
+If you agree with this, I can enter these into the file. Sorry for any confusion over this
+
+ 
+
+Just flagging there is some text on the page that is not in the Word file. Unless it is added, it may not reach the translators:
+
+“Details by category”, the heading above the sections
+“Share of the {N} {index} indicators in each category (%)”, the first column of “How {country} compares” (the file (T9) has “Countries”; I prefer the page's version)
+the count after “Year of the data for each indicator ({N})” (S4 has no count in the file – I have added one). 
+Finally, some labels show numbers, such as “One of 2 indicators has…”, while others read “5 of 6”, “Show the 2 indicators” and “UNESCO and 2 others”. Should labels follow the writing-out one-to-twenty rule throughout, or keep figures, as is common UN practice in tables? Either works if it is consistent.
+
+ 
+
+Sorry for yet another long email! Very happy to produce a final, clean Word document for the translators, and for you to work from Alfonso. 
+
+Kind regards – and happy weekend!
+
+Murray
+

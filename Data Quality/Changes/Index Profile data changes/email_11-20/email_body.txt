@@ -1,0 +1,33 @@
+Dear Samer,
+
+Murray has reviewed all the texts of the Data Quality Profile page and the wording and layout are now settled. Three kinds of files are attached:
+
+- the two interactive mock-ups (.html), Lebanon for the GII 2026 and Somalia for the EGDI 2024. Open them in any browser: they show the page as users should see it, with the sections closed as they will be on the platform, and you can open and close each part. This is the reference for the design;
+- the same two pages as images, with every section open, for those who prefer to read them in full;
+- a Word file with every text on the page, the values our code fills in and the conditions under which each text appears. Please use only its last column, "Validated text (20 Nov)": these are the texts for the labels table.
+
+The figures in the mock-ups remain provisional.
+
+Compared with the mock-ups of 19 November, the changes are the following.
+
+1. Box titles. The six boxes, and the sections that follow them, are now titled: Accurate and timely; Provide more recent data; Check the figure used; Follow up on unused figures; Replace the estimates; Produce the data. Their one-line explanations are in the file (section 2). As before, they are read from the labels table.
+
+2. Summary block. The conclusion, the six boxes, the legend, the line on more recent figures, the line on sources and the download button form one framed block at the top of the page. The download button is its last element, aligned right. Below it, a clear white space, then a small heading "Details by category". A reader who stops at the button has the full diagnosis.
+
+3. Conclusion. A stronger background colour than in the first mock-ups, and the main sentence in larger type, so that it is the first thing read. Colours within the ESCWA visual standards.
+
+4. Line on sources, just above the download button: "Profile of {date} compares the figures used in the {index} {edition} with the series of the international sources that publish national data ({sources}) | How this profile was prepared". "How this profile was prepared" links to the method note. For {sources}, the page shows the three organisations that supply the most indicators of the index, then "and {m} others"; the full list, in alphabetical order, appears when the user points at the brackets and in the downloadable report. Our tables will give the source of each indicator, so the page can compute this.
+
+5. Sections below the summary open in three steps. Closed (the default): only the title and the count. First click on the title: the explanation of the category, in a box filled with a medium tone of the category's colour, with a thick left border in the colour of the small square before the title. Second click, on the link "Show the {n} indicators" under the explanation: the full table. For "Accurate and timely data", the link is "Show the index structure" and opens the tree. The section on the year of the data works the same way, with its caption as explanation. The sections on pillars and on more recent figures have no explanation and open the table in one click.
+
+6. Structure tree in "Accurate and timely data". Indicators with accurate and timely data are shown in normal text with a check mark; all others in light grey, with the title of their box in grey italics on the right. Each level opens and closes on click.
+
+7. Column "Year used for {country}" in the table on the year of the data: "Not found" for indicators in "Check the figure used", "Estimate" for those in "Replace the estimates".
+
+The column headers of the tables are also revised (section 5 of the file). The page will also exist in Arabic; the Arabic texts will come in the same format once translated.
+
+
+Samer, my question of the first message stands: could you tell me by Tuesday 24 November when each change can be done? If the page cannot be ready before the Somalia training (7–11 December), I will use the interactive mock-up there to show participants how the page will look. @Alfonso Panlilio will tell you when the first profiles in the new format are available.
+
+Best regards,
+Nathalie
