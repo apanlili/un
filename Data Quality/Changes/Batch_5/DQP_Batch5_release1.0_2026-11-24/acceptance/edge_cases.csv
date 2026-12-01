@@ -1,0 +1,17 @@
+kind,case,n_scores,n_normalised,n_none_with_goalposts,n_empty_id,n_empty_normalization,n_repeated_score_rows,n_mixed,indicators,without_normalization_and_goalposts,scope
+real,BTI_2026: 52 of 53 indicators are scores taken as they are; share 0.9811 is above 0.90,,,,,,,,53,52,OUT_OF_SCOPE
+real,PHDI_2025: 1 of 3 indicators is a score taken as it is; share 0.3333 is below 0.90,,,,,,,,3,1,IN_SCOPE
+real,"WPS_2025: one indicator uses distance_to_target, the others minmax; none is a score taken as it is",,,,,,,,13,0,IN_SCOPE
+real,EGDI_2024: zscore normalization without goalposts is a normalization; no indicator counts,,,,,,,,15,0,IN_SCOPE
+real,"WJP_2025: 44 rows, 42 indicators: two indicators enter two parents and are written on two rows each",,,,,,,,42,42,OUT_OF_SCOPE
+constructed,"exact boundary: 9 of 10 is 0.90, equal to min_share: out of scope",9,1,0,0,0,0,0,10,9,OUT_OF_SCOPE
+constructed,just below the boundary: 8 of 10 is 0.80: in scope,8,2,0,0,0,0,0,10,8,IN_SCOPE
+constructed,exact boundary on other counts: 18 of 20 is 0.90: out of scope,18,2,0,0,0,0,0,20,18,OUT_OF_SCOPE
+constructed,"89 of 99 is 0.8990 (0.90 after rounding to two decimals): in scope, the share is not rounded before the test",89,10,0,0,0,0,0,99,89,IN_SCOPE
+constructed,normalization none but one goalpost is filled: the row is not a score row,5,0,5,0,0,0,0,10,5,IN_SCOPE
+constructed,"rows with an empty KPI_ID are ignored: 9 scores, 1 normalised, 5 rows without KPI_ID: 9 of 10",9,1,0,5,0,0,0,10,9,OUT_OF_SCOPE
+constructed,an empty normalization cell and no goalposts is a score row,0,1,0,0,9,0,0,10,9,OUT_OF_SCOPE
+constructed,"no indicator at all: in scope by the first test, the comparison is not made",0,0,0,3,0,0,0,0,0,IN_SCOPE
+constructed,"a KPI_ID on two rows is one indicator: 9 scores (2 of them written twice) and 1 normalised: 9 of 10, not 11 of 12",9,1,0,0,0,2,0,10,9,OUT_OF_SCOPE
+constructed,a KPI_ID with one score row and one normalised row is not a score: 9 scores and 1 such indicator: 9 of 10 out of scope; with 2 such indicators 9 of 11 would be in scope,9,0,0,0,0,0,1,10,9,OUT_OF_SCOPE
+constructed,the same with two mixed indicators: 9 of 11 is 0.8182: in scope,9,0,0,0,0,0,2,11,9,IN_SCOPE

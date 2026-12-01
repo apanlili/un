@@ -1,0 +1,2 @@
+parameter,value,meaning
+min_share,0.90,"An index edition is out of scope when the share of its indicators without normalization and without goalposts is greater than or equal to this value (decision of 20 and 22 November 2026)"

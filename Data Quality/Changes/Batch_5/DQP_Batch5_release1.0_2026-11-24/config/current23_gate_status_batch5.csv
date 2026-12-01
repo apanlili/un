@@ -1,0 +1,24 @@
+vintage_code,index_id,edition,gate_v1_5,dqp_runs,blocked_countries,open_findings,inputs_with_open_questions,open_questions,kpis_in_engine,kpis_missing_from_historical_file,comparison_through_source_questions,raw_input_id,historical_id,gate_v1_4_package_of_11_Nov,scope,scope_indicators,scope_without_normalization_and_goalposts
+DARE_2020,10,2020,OUT_OF_SCOPE,no,,,,,0,,,,,PASS,OUT_OF_SCOPE,21,21
+WBL_2026,1021,2026,OUT_OF_SCOPE,no,,,,,0,,,,,PASS_APPROVED_RULE,OUT_OF_SCOPE,35,35
+WPS_2025,1022,2025,REVIEW,no,,KPI_NOT_RECONCILED:1118,historical_data raw_input,raw_input: see the notes of the manifest row || historical_data: see the notes of the manifest row,0,,False,,,REVIEW,IN_SCOPE,13,0
+FII_2025,1024,2025,PASS_APPROVED_RULE,yes,,,,,67,,False,1BqL-mija4aDPcT-ixk6ihO6NB0kcBE8N,1jvJ0-HyYmqTmVF6DRlknj4gTBLULDA6K,PASS_APPROVED_RULE,IN_SCOPE,67,0
+ODPI_2022,1026,2022,PASS,yes,,,,,10,,False,1ooDWv8OhOZ8UKgNGDmboncW0GsF9QzhP,1rsrOKuxs31gsx-3jadR5I5D53ck7ikIL,PASS,IN_SCOPE,10,0
+HDI_2025,1027,2025,PASS,yes,,,,,4,,False,1PtnQgh44quLnfAXRrcswlvttckJv088p,1r3YmMPr4yi5OGH51eKieKtrS7aR3U1TL,PASS_APPROVED_RULE,IN_SCOPE,4,0
+GDI_2025,1030,2025,PASS,yes,,,,,8,,False,1kz5Rjh_vBWYIhEUImlC4VYwz-1L-YDzh,1L2XRd4xXowdnX5Op-C4eC9UJbpKDXIZ-,PASS,IN_SCOPE,8,0
+PHDI_2025,1031,2025,PASS,yes,,,historical_data,historical_data: see the notes of the manifest row,3,,False,1ePWQDpe3Sf26r84CHE3ixtvRNaw-M87s,1qjufsR65zaLpi33JBwuyEjWE3hMJOdAV,PASS,IN_SCOPE,3,1
+SDI_2026,1032,2026,PASS,yes,,,,,101,,False,1nKW_-7Y5Hd7BugzQ066f8jVVEmedXrwR,1H2FNYN_X_yA2Upr7SMcvTWvV-TGMA45Z,PASS,IN_SCOPE,101,0
+EPI_2026,1034,2026,PASS,yes,,,,,47,,False,1851BRBYtPcJMGNCyeNYxjRZ3sO0Db-Jq,1-7Lm7_Hwhvj40P9LAWalSRO0HGD-Ty2n,PASS_APPROVED_RULE,IN_SCOPE,47,0
+WBL2_2026,1035,2026,OUT_OF_SCOPE,no,,,,,0,,,,,PASS,OUT_OF_SCOPE,40,40
+WPF_2026,1036,2026,OUT_OF_SCOPE,no,,,,,0,,,,,PASS,OUT_OF_SCOPE,5,5
+GTMI_2022,1037,2022,REVIEW,no,,KPI_IN_SIMULATOR_NOT_IN_HISTORICAL_FILE:GTMI_I_31_3 | KPI_NOT_RECONCILED:1705 | KPI_NOT_RECONCILED:1706 | KPI_NOT_RECONCILED:1708 | KPI_NOT_RECONCILED:1709 | KPI_NOT_RECONCILED:1717 | KPI_NOT_RECONCILED:1718 | KPI_NOT_RECONCILED:1719 | KPI_NOT_RECONCILED:1724 | KPI_NOT_RECONCILED:1728 | KPI_NOT_RECO,historical_data,historical_data: see the notes of the manifest row,0,GTMI_I_31_3,False,,,REVIEW,IN_SCOPE,201,0
+IIAG_2024,1049,2024,REVIEW,no,,KPI_NOT_RECONCILED:3051 | KPI_VALUES_MATCH_ANOTHER_KPI:3051,historical_data,historical_data: see the notes of the manifest row,0,,False,,,HOLD,NOT_ESTABLISHED,,
+GHI_2025,1050,2025,PASS,yes,,,,,4,,False,1QW8MlY71kZycw3n0mJ9sWRrV9EojCfs2,1f-xH1OMCXuAYcmHxkpAz795K0McvJ5OX,PASS_APPROVED_RULE,IN_SCOPE,4,0
+LNOB_2026,1051,2026,HOLD,no,,INPUT_AUTHORITY_HOLD,,,0,,,,,HOLD,IN_SCOPE,30,0
+WJP_2025,1052,2025,OUT_OF_SCOPE,no,,,,,0,,,,,PASS_APPROVED_RULE,OUT_OF_SCOPE,42,42
+BTI_2026,1053,2026,OUT_OF_SCOPE,no,,,,,0,,,,,PASS,OUT_OF_SCOPE,53,52
+EPART_2024,12,2024,OUT_OF_SCOPE,no,,,,,0,,,,,PASS_APPROVED_RULE,OUT_OF_SCOPE,3,3
+GCI_2024,3,2024,OUT_OF_SCOPE,no,,,,,0,,,,,PASS_APPROVED_RULE,OUT_OF_SCOPE,20,20
+IDI_2024,5,2024,PASS_APPROVED_RULE,yes,,,historical_data,historical_data: see the notes of the manifest row,10,,False,1XbEUH_0ThJJi2rdoMslm4iAV5uYFOOVK,1PpJTCYSfCitVddCLqXqRqbkYu1zSbeVc,PASS_APPROVED_RULE,NOT_ESTABLISHED,,
+GII_2026,7,2026,REVIEW,no,,KPI_NOT_RECONCILED:117 | KPI_NOT_RECONCILED:118,historical_data raw_input,"raw_input: see the notes of the manifest row || historical_data: KPIs 117 and 118 not reconciled; one non-numeric token | Identity card of 14 Nov 2026 (summary 14b): CHECKED_WITH_OPEN_QUESTIONS, C9 ('..' in the historical file), C11 (117, 118)",0,,False,,,HOLD,IN_SCOPE,79,0
+EGDI_2024,9,2024,PASS,yes,,,historical_data,historical_data: other years of 280 and 281 for the five countries (not testable against the raw file); CIV 1238/2024 0.441 against raw 0.411; Eswatini missing; release of 280 and 281,15,,False,14OslPsO5AN5nyOhOw7Ki0lu5015s1VNY,1AhA93LdbbRDmd-fkp4TqednxMtPt8tMH,PASS,IN_SCOPE,15,0

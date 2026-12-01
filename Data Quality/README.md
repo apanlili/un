@@ -1,9 +1,9 @@
-# Metadata Automation (v1.3)
+# Metadata Automation (v1.5)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.3.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.3.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.5.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.5.py` runs every index (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.3.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.3.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.3.py                               # run every index, metadata file only
-python metadata_v1.3.py --index FII_2025 --all-outputs
-python metadata_v1.3.py --inputs legacy --index index_9
+python metadata_v1.5.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.5.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.5.py                               # run every index, metadata file only
+python metadata_v1.5.py --index FII_2025 --all-outputs
+python metadata_v1.5.py --inputs legacy --index index_9
 ```
 
 ---
@@ -47,7 +47,17 @@ python metadata_v1.3.py --inputs legacy --index index_9
 
 ### The gate (manifest only, always on)
 
-Before anything runs, each index's two files are checked.
+Before anything runs, each index is checked in two steps.
+
+**1. Scope (Batch 5, v1.5).** The `indicators` sheet of the index's metadata file (manifest role `metadata`) is read. If 90 % or more of the indicators are scores used as they are (normalization `none`, no goalposts), the index gets no profile:
+
+- **OUT_OF_SCOPE:** skipped before its data files are read; nothing is written (shows `OUT OF SCOPE` in the batch summary; the notebook stops at Setup).
+- **IN_SCOPE:** goes on to the gate.
+- **NOT_ESTABLISHED:** no metadata file in the manifest yet; goes on to the gate as before.
+
+The 90 % threshold is `min_share` in `Reference Data/DQP Manifest/scope_parameters.csv`. The gate summary has three columns for it: `scope`, `scope_indicators`, `scope_without_normalization_and_goalposts`.
+
+**2. Gate.** The two data files are checked.
 
 - **PASS / PASS_APPROVED_RULE:** the index runs.
 - **REVIEW / HOLD:** the index is skipped (shows `BLOCKED` in the batch summary; the notebook stops at Setup).

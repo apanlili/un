@@ -1,0 +1,19 @@
+Batch 5 is ready in the release folder:
+
+https://www.google.com/url?q=https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR&source=gmail&ust=1795613818086000&sa=E
+
+File: DQP_Batch5_release1.0_2026-11-24.zip. The README of the folder lists the releases in force and keeps the delivery record. Please start with RELEASE_NOTE.md inside the file.
+
+What it asks. One change in the gate: an index edition of which 90 % or more of the indicators are scores that enter the index as they are gets no Data Quality Profile. For such an index there is no source figure to compare with, and a profile showing every indicator as accurate and timely would say nothing true. The test reads one sheet of the metadata file of the index edition. The function is ready to import (code/dqp_scope.py), with its tests; the specification says what to add around it: where the metadata file comes from, the new gate status OUT_OF_SCOPE and three new columns in the gate summary.
+
+Effect on the 23 index editions of your manifest: 8 no longer run (DARE 2020, WBL 2026, WBL2 2026, WPF 2026, WJP 2025, BTI 2026, EPART 2024, GCI 2024); nothing changes for the 15 others. The file acceptance/expected_scope.csv gives the expected result row by row, and acceptance/check_scope.py compares your gate summary with it.
+
+Batch 5 does not depend on Batch 4: it touches the gate, Batch 4 touches the matching. You can do it first if that is easier.
+
+From now on we work this way: one file per release, never changed after it is sent; smaller batches, sent as soon as each part is stable, without waiting for the previous one to be integrated.
+
+Questions or disagreement with the rule are welcome before you code.
+
+Best regards,
+Nathalie
+
