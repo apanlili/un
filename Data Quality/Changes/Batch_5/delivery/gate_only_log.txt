@@ -1,0 +1,299 @@
+Manifest:          C:\Users\alfon\Desktop\UN\Data\Reference Data\DQP Manifest\current23_manifest.csv (ISPAR_DQP_Batch3_Architecture_v1.5_2026-11-16)
+Scope rule:        DQP Batch 5 release 1.0 (2026-11-24), min_share 0.9
+Files read from:   G:/ (Google Drive for Desktop), by Drive file ID
+Version:           1.5
+Run time:          2026-12-02 18:05:12+09:00
+Outputs:           gate summary only
+Index-editions:    23
+
+######################################################################
+# index_1021  WBL_2026   (1/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: WBL_2026 (index_1021)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_WBL_2026.xlsx
+   35 of 35 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_1026  ODPI_2022   (2/23)
+######################################################################
+============================================================
+BATCH 3 GATE: ODPI_2022 (index_1026)  ->  PASS
+============================================================
+   raw_input        raw_ODPI_2022.xlsx
+   historical_data  historical_ODPI_2022.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 10 indicators are scores taken as they are)
+
+######################################################################
+# index_1027  HDI_2025   (3/23)
+######################################################################
+============================================================
+BATCH 3 GATE: HDI_2025 (index_1027)  ->  PASS
+============================================================
+   raw_input        raw_HDI_2025.xlsx
+   historical_data  historical_HDI_2025.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 4 indicators are scores taken as they are)
+
+######################################################################
+# index_1030  GDI_2025   (4/23)
+######################################################################
+============================================================
+BATCH 3 GATE: GDI_2025 (index_1030)  ->  PASS
+============================================================
+   raw_input        raw_GDI_2025.xlsx
+   historical_data  historical_GDI_2025.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 8 indicators are scores taken as they are)
+
+######################################################################
+# index_1031  PHDI_2025   (5/23)
+######################################################################
+============================================================
+BATCH 3 GATE: PHDI_2025 (index_1031)  ->  PASS
+============================================================
+   raw_input        raw_PHDI_2025.xlsx
+   historical_data  historical_index_1031_PHDI_2025.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (1 of 3 indicators is a score taken as it is)
+
+######################################################################
+# index_1035  WBL2_2026   (6/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: WBL2_2026 (index_1035)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_WBL2_2026.xlsx
+   40 of 40 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_1053  BTI_2026   (7/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: BTI_2026 (index_1053)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         SUPERSEDED_28a_metadata_BTI_2026.xlsx
+   52 of 53 indicators are scores taken as they are (share 0.9811)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_10  DARE_2020   (8/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: DARE_2020 (index_10)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_DARE_2020.xlsx
+   21 of 21 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_3  GCI_2024   (9/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: GCI_2024 (index_3)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_GCI_2024.xlsx
+   20 of 20 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_12  EPART_2024   (10/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: EPART_2024 (index_12)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         SUPERSEDED_28a_metadata_EPART_2024.xlsx
+   3 of 3 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_1022  WPS_2025   (11/23)
+######################################################################
+============================================================
+BATCH 3 GATE: WPS_2025 (index_1022)  ->  REVIEW
+============================================================
+   raw_input        raw_WPS_2025.xlsx
+   historical_data  historical_data_index_1022_Women_Peace_and_Security_2025.xlsx
+   ⛔ Not run: 1 open finding(s)
+      REVIEW KPI_NOT_RECONCILED:1118  Parliamentary representation (%: the index value is found in the historical file for 50% of the 171 countries 
+   Scope: IN_SCOPE (0 of 13 indicators are scores taken as they are)
+
+######################################################################
+# index_1036  WPF_2026   (12/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: WPF_2026 (index_1036)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_WPF_2026.xlsx
+   5 of 5 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_1050  GHI_2025   (13/23)
+######################################################################
+============================================================
+BATCH 3 GATE: GHI_2025 (index_1050)  ->  PASS
+============================================================
+   raw_input        raw_GHI_2025.xlsx
+   historical_data  historical_GHI_2025.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 4 indicators are scores taken as they are)
+
+######################################################################
+# index_1051  LNOB_2026   (14/23)
+######################################################################
+============================================================
+BATCH 3 GATE: LNOB_2026 (index_1051)  ->  HOLD
+============================================================
+   ⛔ Not run: 1 open finding(s)
+      HOLD   INPUT_AUTHORITY_HOLD  
+   Scope: IN_SCOPE (0 of 30 indicators are scores taken as they are)
+
+######################################################################
+# index_5  IDI_2024   (15/23)
+######################################################################
+============================================================
+BATCH 3 GATE: IDI_2024 (index_5)  ->  PASS_APPROVED_RULE
+============================================================
+   raw_input        raw_ITU_2024.xlsx
+   historical_data  historical_data_index_5 ICT_Developement_Index_2024.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: NOT_ESTABLISHED (no metadata file in the manifest)
+
+######################################################################
+# index_9  EGDI_2024   (16/23)
+######################################################################
+============================================================
+BATCH 3 GATE: EGDI_2024 (index_9)  ->  PASS
+============================================================
+   raw_input        SUPERSEDED_28a_raw_EGDI_2024.xlsx
+   historical_data  SUPERSEDED_historical_EGDI_2024_v4.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 15 indicators are scores taken as they are)
+
+######################################################################
+# index_1024  FII_2025   (17/23)
+######################################################################
+============================================================
+BATCH 3 GATE: FII_2025 (index_1024)  ->  PASS_APPROVED_RULE
+============================================================
+   raw_input        raw_FII_2025.xlsx
+   historical_data  historical_FII_2025.xlsx
+   Approved comparison factors: {'1332': 100.0}
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 67 indicators are scores taken as they are)
+
+######################################################################
+# index_1037  GTMI_2022   (18/23)
+######################################################################
+============================================================
+BATCH 3 GATE: GTMI_2022 (index_1037)  ->  REVIEW
+============================================================
+   raw_input        raw_GTMI_2022.xlsx
+   historical_data  historical_data_index_1037_World_Govtech_Maturity_Index_2022.xlsx
+   ⛔ Not run: 147 open finding(s)
+      REVIEW KPI_IN_SIMULATOR_NOT_IN_HISTORICAL_FILE:GTMI_I_31_3  indicator missing from the historical file (answer needed); reported for this KPI only
+      REVIEW KPI_NOT_RECONCILED:1705  I-1 Is there a shared cloud platform available for all government entities?: the index value is found in the h
+      REVIEW KPI_NOT_RECONCILED:1706  I-1.4 Type of cloud platform established: the index value is found in the historical file for 40% of the 198.0
+      REVIEW KPI_NOT_RECONCILED:1708  I-1.7 Cloud services provided: the index value is found in the historical file for 43% of the 198.0 countries 
+      REVIEW KPI_NOT_RECONCILED:1709  I-1.8 Is there one shared Government Cloud platform or several?: the index value is found in the historical fi
+      REVIEW KPI_NOT_RECONCILED:1717  I-3 Is there a government interoperability framework?: the index value is found in the historical file for 35%
+      REVIEW KPI_NOT_RECONCILED:1718  I-3.4 GIF operational status: the index value is found in the historical file for 48% of the 198.0 countries t
+      REVIEW KPI_NOT_RECONCILED:1719  I-3.5 GIF scope > Is there a shared GIF?: the index value is found in the historical file for 46% of the 198.0
+      ... 139 more (Gate Findings)
+   Scope: IN_SCOPE (0 of 201 indicators are scores taken as they are)
+
+######################################################################
+# index_1052  WJP_2025   (19/23)
+######################################################################
+============================================================
+BATCH 5 SCOPE: WJP_2025 (index_1052)  ->  OUT_OF_SCOPE
+============================================================
+   metadata         metadata_WJP_2025.xlsx
+   42 of 42 indicators are scores taken as they are (share 1.0000)
+   ⛔ No Data Quality Profile for this index edition (scores taken as they are).
+
+######################################################################
+# index_1032  SDI_2026   (20/23)
+######################################################################
+============================================================
+BATCH 3 GATE: SDI_2026 (index_1032)  ->  PASS
+============================================================
+   raw_input        SUPERSEDED_28a_raw_SDI_2026.xlsx
+   historical_data  historical_SDI_2026.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 101 indicators are scores taken as they are)
+
+######################################################################
+# index_1034  EPI_2026   (21/23)
+######################################################################
+============================================================
+BATCH 3 GATE: EPI_2026 (index_1034)  ->  PASS
+============================================================
+   raw_input        raw_EPI_2026.xlsx
+   historical_data  historical_EPI_2026.xlsx
+   ✅ The DQP runs for this index-edition.
+   Scope: IN_SCOPE (0 of 47 indicators are scores taken as they are)
+
+######################################################################
+# index_1049  IIAG_2024   (22/23)
+######################################################################
+============================================================
+BATCH 3 GATE: IIAG_2024 (index_1049)  ->  INPUT_NOT_FOUND
+============================================================
+   1049/2024 historical_data: 'historical_data_index_1049_Ibrahim_Index_2024_corrected_2026-11-12.xlsx' (Drive ID 17fYyyMk2oosnWu3wUChQOZhVoZ_J7QjB) cannot be read on G: - not shared with this Google account (ID unknown to Drive for Desktop). https://drive.google.com/file/d/17fYyyMk2oosnWu3wUChQOZhVoZ_J7QjB/view
+   Scope: NOT_ESTABLISHED (no metadata file in the manifest)
+
+######################################################################
+# index_7  GII_2026   (23/23)
+######################################################################
+============================================================
+BATCH 3 GATE: GII_2026 (index_7)  ->  REVIEW
+============================================================
+   raw_input        raw_GII_2026.xlsx
+   historical_data  Superseded_20261019_historical_data_index_7_GII_2026_corrected_20261112.xlsx
+   ⛔ Not run: 2 open finding(s)
+      REVIEW KPI_NOT_RECONCILED:117  Government effectiveness: the index value is found in the historical file for 35% of the 139 countries that ha
+      REVIEW KPI_NOT_RECONCILED:118  Regulatory quality: the index value is found in the historical file for 38% of the 139 countries that have bot
+   Scope: IN_SCOPE (0 of 79 indicators are scores taken as they are)
+
+======================================================================
+GATE SUMMARY
+======================================================================
+Saved: Changes\Batch_5\delivery\Gate_Summary_20261202.xlsx
+Reference check (gate, dqp_runs, blocked countries, scope vs current23_gate_status_batch5.csv): 22 of 23 index-editions the same
+   IIAG_2024   reference REVIEW              this run INPUT_NOT_FOUND   scope 'NOT_ESTABLISHED' vs 'NOT_ESTABLISHED'   blocked: '' vs ''
+Gate summary: Changes\Batch_5\delivery\Gate_Summary_20261202.xlsx
+
+======================================================================
+BATCH SUMMARY
+======================================================================
+index_1021     WBL_2026    OUT OF SCOPE 35 of 35 indicators are scores taken as they are
+index_1026     ODPI_2022   gate only    gate PASS, IN_SCOPE
+index_1027     HDI_2025    gate only    gate PASS, IN_SCOPE
+index_1030     GDI_2025    gate only    gate PASS, IN_SCOPE
+index_1031     PHDI_2025   gate only    gate PASS, IN_SCOPE
+index_1035     WBL2_2026   OUT OF SCOPE 40 of 40 indicators are scores taken as they are
+index_1053     BTI_2026    OUT OF SCOPE 52 of 53 indicators are scores taken as they are
+index_10       DARE_2020   OUT OF SCOPE 21 of 21 indicators are scores taken as they are
+index_3        GCI_2024    OUT OF SCOPE 20 of 20 indicators are scores taken as they are
+index_12       EPART_2024  OUT OF SCOPE 3 of 3 indicators are scores taken as they are
+index_1022     WPS_2025    BLOCKED      gate REVIEW: KPI_NOT_RECONCILED:1118
+index_1036     WPF_2026    OUT OF SCOPE 5 of 5 indicators are scores taken as they are
+index_1050     GHI_2025    gate only    gate PASS, IN_SCOPE
+index_1051     LNOB_2026   BLOCKED      gate HOLD: INPUT_AUTHORITY_HOLD
+index_5        IDI_2024    gate only    gate PASS_APPROVED_RULE, NOT_ESTABLISHED
+index_9        EGDI_2024   gate only    gate PASS, IN_SCOPE
+index_1024     FII_2025    gate only    gate PASS_APPROVED_RULE, IN_SCOPE
+index_1037     GTMI_2022   BLOCKED      gate REVIEW: KPI_IN_SIMULATOR_NOT_IN_HISTORICAL_FILE:GTMI_I_31_3 | KPI_NOT_RECONCILED:1705 | KPI_NOT_RECONCILED:1
+index_1052     WJP_2025    OUT OF SCOPE 42 of 42 indicators are scores taken as they are
+index_1032     SDI_2026    gate only    gate PASS, IN_SCOPE
+index_1034     EPI_2026    gate only    gate PASS, IN_SCOPE
+index_1049     IIAG_2024   NOT FOUND    file cannot be read on G: (see --list)
+index_7        GII_2026    BLOCKED      gate REVIEW: KPI_NOT_RECONCILED:117 | KPI_NOT_RECONCILED:118
+
+10 gate only, 8 OUT OF SCOPE, 4 BLOCKED, 1 NOT FOUND

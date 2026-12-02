@@ -58,6 +58,28 @@ Config in `C:/Users/alfon/Desktop/UN/Data/Reference Data/DQP Manifest` (approved
 - Notebook Setup cell checked on BTI_2026 (stops OUT_OF_SCOPE), FII_2025 (IN_SCOPE, runs), IDI_2024 (NOT_ESTABLISHED, runs).
 - Unreadable metadata file → `GATE_ERROR`, scope empty, reason in `note` (simulated).
 
+## Nathalie's check (2 Dec 2026)
+
+Her run (local copies of the same files, so IIAG readable): `check_scope.py` no difference, reference check 23 of 23.
+Her check is in the DQP checks folder (`CHECK_Alfonso_Batch5_v1.5_2026-12-02.md` + zip).
+
+To close Batch 5 she asked:
+- a) `metadata_v1.5.py` on Drive (no `metadata_v1.x.py` was on Drive before).
+- b) A `--gate-only` run: Gate_Summary + `check_scope.py` output on Drive → `delivery/`.
+- c) Confirm the 10 running editions' workbooks are unchanged from v1.4 apart from Run Info → `delivery/outputs_v14_vs_v15.txt`
+  (30 workbooks, every sheet except Run Info identical; Gate Provenance identical too).
+
+Small points, fixed in `batch5_functions.gate_summary_row` (b3 unchanged):
+- `comparison_through_source_questions` empty when the input files were not read (the 8 out of scope, and LNOB
+  HOLD), True/False otherwise.
+- `inputs_with_open_questions` from the manifest (roles CHECKED_WITH_OPEN_QUESTIONS), so the REVIEW editions get it
+  too; empty when out of scope. The package only puts it in the provenance of editions that pass.
+- `__pycache__` in `Code/utils/batch5_package` on Drive: delete it.
+
+After the fix, every shared column matches `current23_gate_status_batch5.csv` except IIAG_2024 (gate, open_findings,
+comparison_through_source_questions: file not shared with us) and GTMI_2022 `open_findings` (her reference cell is
+cut at 300 characters; ours is the full text and starts with it).
+
 ## To send to Nathalie
 
 1. Delivery date for Batch 5 code on Drive (she records it in the release folder README).

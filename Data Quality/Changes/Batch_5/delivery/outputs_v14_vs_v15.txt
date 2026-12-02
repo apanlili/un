@@ -1,0 +1,9 @@
+v1.5 vs v1.4: outputs of the 10 editions that still run
+Both versions run on 2026-11-26 with --all-outputs and the same manifest inputs.
+Editions: ODPI_2022 HDI_2025 GDI_2025 PHDI_2025 GHI_2025 IDI_2024 EGDI_2024 FII_2025 SDI_2026 EPI_2026
+Workbooks: Metadata_Automation_<index>, Profile_Input_ISPAR_<index>, Profile_ESCWA_<index> (30 per version)
+Compared: the values of every sheet, except Run Info (run time and run ID; v1.5 adds the metadata file and scope rows).
+Script: compare_outputs.py <v1.4 folder> <v1.5 folder>
+
+30 workbooks in v14, 30 in v15
+30 workbooks compared: no difference outside Run Info

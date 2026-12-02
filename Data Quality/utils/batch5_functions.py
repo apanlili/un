@@ -166,8 +166,29 @@ def print_gate(gr: GateResult) -> None:
 # ---------------------------------------------------------------------------
 # Gate summary and reference check
 # ---------------------------------------------------------------------------
-def gate_summary_row(gr: GateResult) -> dict:
+INPUT_ROLES = ('raw_input', 'historical_data', 'source_questions')
+
+
+def inputs_with_open_questions(factory, gr: GateResult) -> str:
+    """Roles of the edition's input files whose manifest status is CHECKED_WITH_OPEN_QUESTIONS, read from the
+    manifest (the package's provenance holds them only for an edition that passes the gate). Empty when out of
+    scope: the input files are not read."""
+    if gr.status == OUT_OF_SCOPE:
+        return ''
+    roles = {r.role for r in factory.manifest.rows(gr.index_id, gr.edition)
+             if r.role in INPUT_ROLES and r.source_type == 'FILE' and r.authority_status == 'CHECKED_WITH_OPEN_QUESTIONS'}
+    return ' '.join(sorted(roles))
+
+
+def gate_summary_row(gr: GateResult, factory=None) -> dict:
     row = b3.gate_summary_row(gr)
+    # Batch 5 review (Nathalie, 2 Dec 2026): empty when the input files were not read (out of scope, or stopped by
+    # the authority gate before reading, e.g. HOLD); True / False when the pre-check ran
+    prov = (gr.bundle.provenance or {}) if gr.bundle is not None else {}
+    if 'comparison_through_source_questions' not in prov:
+        row['comparison_through_source_questions'] = ''
+    if factory is not None:                                          # REVIEW editions too, not only the runnable
+        row['inputs_with_open_questions'] = inputs_with_open_questions(factory, gr)
     scope = {'scope': gr.scope, 'scope_indicators': gr.scope_indicators,
              'scope_without_normalization_and_goalposts': gr.scope_scores}
     if gr.status == OUT_OF_SCOPE and not row['note']:
@@ -177,8 +198,8 @@ def gate_summary_row(gr: GateResult) -> dict:
     return {**{k: row[k] for k in keys[:at]}, **scope, **{k: row[k] for k in keys[at:]}}
 
 
-def gate_summary(results: list[GateResult]) -> pd.DataFrame:
-    return pd.DataFrame([gate_summary_row(g) for g in results]).astype({c: 'Int64' for c in SCOPE_COLS[1:]})
+def gate_summary(results: list[GateResult], factory=None) -> pd.DataFrame:
+    return pd.DataFrame([gate_summary_row(g, factory) for g in results]).astype({c: 'Int64' for c in SCOPE_COLS[1:]})
 
 
 def compare_with_reference(summary: pd.DataFrame, ref_csv: str | Path, only_run: bool = True) -> pd.DataFrame:
@@ -206,11 +227,12 @@ def print_reference_check(check: pd.DataFrame) -> None:
               f"   blocked: '{r.blocked_countries_reference}' vs '{r.blocked_countries_this_run}'")
 
 
-def write_gate_summary(gates: list[GateResult], locator, out_dir, run_time, min_share: float, flat=False) -> Path:
+def write_gate_summary(gates: list[GateResult], locator, out_dir, run_time, min_share: float, flat=False,
+                       factory=None) -> Path:
     """Gate_Summary_<date>.xlsx as in b3.write_gate_summary, with the scope columns and the Batch 5 reference."""
     from utils.excel_functions import write_dataframes_to_excel
     from utils.run_stamp import output_path, ensure_new
-    summary = gate_summary(gates)
+    summary = gate_summary(gates, factory)
     check = compare_with_reference(summary, locator.config_dir / REFERENCE_GATE_CSV)
     findings = pd.concat([b3.findings_table(g).assign(vintage_code=g.vintage_code) for g in gates] or [pd.DataFrame()],
                          ignore_index=True)
@@ -356,7 +378,8 @@ def run_manifest_batch(run_index, args, script_file, version: str, stamp_inputs=
                 break
 
     print('\n' + '=' * 70 + '\nGATE SUMMARY\n' + '=' * 70)
-    summary_path = write_gate_summary(gates, locator, args.out_dirs['metadata'], run_time, min_share, args.flat)
+    summary_path = write_gate_summary(gates, locator, args.out_dirs['metadata'], run_time, min_share, args.flat,
+                                      factory=factory)
     print(f"Gate summary: {summary_path}")
 
     print('\n' + '=' * 70 + '\nBATCH SUMMARY\n' + '=' * 70)
