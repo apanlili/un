@@ -4,7 +4,7 @@ so that the page shows these cells as they are. Static texts (box titles and lin
 country, links such as "Show the n indicators", column headers) are not written here: the page holds them (decision of
 1 Dec 2026).
 
-Used by the v2 cells ("Country Profile Input into ISPAR v2") of 'Metadata Automation v1.5.ipynb'.
+Used by the v2 cells ("Country Profile Input into ISPAR v2") of 'Metadata Automation v1.5.ipynb' and v1.6.
 
 Wording: Changes/Index Profile data changes/email_11-24/Index_Data_Audit_page_texts_2026-11-23_v5.docx, column
 "Validated text (20 Nov)". The text ID of the texts file is given beside each template (C1, E2, Y4 ...). Section 10 of
@@ -108,8 +108,10 @@ def _ref_first(ref) -> int | None:
 
 
 def _counted(rows: pd.DataFrame) -> pd.DataFrame:
-    """Rows that enter the counts (same rule as the v2 code): one of the six categories, not a score-only indicator."""
-    return rows[rows['page_category'].isin(CATS) & (rows['source_type'] != SCORE_ONLY_TYPE)]
+    """Rows that enter the counts (same rule as the v2 code): one of the six categories. A published_score_only
+    indicator is counted like the others (DQP Batch 6, rule BOX-COUNT-ALL-INDICATORS-2026-11-24). No effect on v1.5,
+    where no indicator carries that source type."""
+    return rows[rows['page_category'].isin(CATS)]
 
 
 # ---------------------------------------------------------------------------

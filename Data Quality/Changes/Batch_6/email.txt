@@ -1,0 +1,24 @@
+To: Alfonso Panlilio <alfonso.panlilio@un.org>
+Subject: Data Quality Profile – Batch 6 (release 1.0): source type of each indicator and the fields that say why an index holds scores
+
+Dear Alfonso,
+
+Thank you for the news on Batch 4 and Batch 5, and for telling me that this way of working suits you. Batch 6 is ready. I am sending it now so that you have it before your days off on Friday and Monday; it does not have to wait for Batch 4 or Batch 5 to be closed.
+
+Where it is. Same folder as the other releases:
+https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR
+File: DQP_Batch6_release1.0_2026-11-25.zip
+SHA-256: c4a73c71962f3dbe3e3722d4db342c77730a29781991ac6b90002f7cb3215c1e
+The README of the folder lists the releases in force and the delivery record.
+
+What it asks, in short.
+
+For each indicator, the profile carries a new field, source_type: where the value comes from (hard data, a survey of national respondents, an assessment by the publisher, a score published without the value behind it, or a research model). It is read from the source metadata file of the index edition, not computed.
+For each index edition, the gate summary carries three fields read from the same file (score_only, score_reason, score_scale) and two derived ones (scope_in_force, scope_check). When an index edition is tagged, the field decides whether it is in the profile; when it is not tagged, the test of Batch 5 decides, as today. This is the answer to your question on where the score tag comes from.
+Five source metadata files are added to the manifest (EGDI 2024, WPS 2025/26, GHI 2025, SDG Index 2026, BTI 2026). These are the data files you asked for. Their Drive ids and SHA-256 are in config/manifest_rows_source_metadata.csv.
+What is in the zip. The release note (start there), the specification, the functions ready to import (code/dqp_source_fields.py) with their tests, the list of allowed values, the expected tables for the 23 index editions and the 186 indicators, 21 cases to look at first, and a script that compares your output with the expected tables. As before, your code is yours to edit: the functions are there to be imported or read, as you prefer.
+
+Two things you do not need to code. Both are explained in the release note.
+
+One BTI indicator has no source type: the two files do not write its identifier the same way. We are correcting the file on our side; it comes with the next batch.
+No profile changes with this batch. The fields are added; no category moves.

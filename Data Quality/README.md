@@ -1,9 +1,9 @@
-# Metadata Automation (v1.5)
+# Metadata Automation (v1.6)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.5.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.5.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.6.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.6.py` runs every index (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.5.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.5.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.5.py                               # run every index, metadata file only
-python metadata_v1.5.py --index FII_2025 --all-outputs
-python metadata_v1.5.py --inputs legacy --index index_9
+python metadata_v1.6.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.6.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.6.py                               # run every index, metadata file only
+python metadata_v1.6.py --index FII_2025 --all-outputs
+python metadata_v1.6.py --inputs legacy --index index_9
 ```
 
 ---
@@ -49,13 +49,15 @@ python metadata_v1.5.py --inputs legacy --index index_9
 
 Before anything runs, each index is checked in two steps.
 
-**1. Scope (Batch 5, v1.5).** The `indicators` sheet of the index's metadata file (manifest role `metadata`) is read. If 90 % or more of the indicators are scores used as they are (normalization `none`, no goalposts), the index gets no profile:
+**1. Scope (Batch 5 and Batch 6).** First the Batch 5 test: the `indicators` sheet of the index's metadata file (manifest role `metadata`) is read. If 90 % or more of the indicators are scores used as they are (normalization `none`, no goalposts), the index gets no profile:
 
 - **OUT_OF_SCOPE:** skipped before its data files are read; nothing is written (shows `OUT OF SCOPE` in the batch summary; the notebook stops at Setup).
 - **IN_SCOPE:** goes on to the gate.
 - **NOT_ESTABLISHED:** no metadata file in the manifest yet; goes on to the gate as before.
 
 The 90 % threshold is `min_share` in `Reference Data/DQP Manifest/scope_parameters.csv`. The gate summary has three columns for it: `scope`, `scope_indicators`, `scope_without_normalization_and_goalposts`.
+
+Then the source fields (Batch 6, v1.6). If the manifest has a `source_metadata` file for the index, it is read. Its first sheet gives each indicator's `source_type` and its sheet `Index` gives `score_only` / `score_reason` / `score_scale`. **The field decides:** `score_only` = yes means OUT_OF_SCOPE and = no means IN_SCOPE, whatever the test says. An index that is not tagged keeps the test's result. Seven more gate-summary columns: `score_only`, `score_reason`, `score_scale`, `n_score`, `n_indicators`, `scope_in_force`, `scope_check`. Indices where the field and the test disagree are listed at the end of the run (nothing is stopped). Errors in the source metadata file (unreadable, missing column, a value not in `Reference Data/DQP Manifest/source_field_values.csv`, ...) give `GATE_ERROR`.
 
 **2. Gate.** The two data files are checked.
 
@@ -102,9 +104,12 @@ With manifest inputs, the bounds are looked up by the manifest's vintage code (e
 
 Also written automatically:
 - `Gate_Summary_<date>.xlsx`: one per manifest run, in the metadata folder.
+- `Source_Types_<date>.xlsx`: one per manifest run, beside the gate summary. One row per index and indicator (indices with a source metadata file).
 - `DB_Diagnostic_<index>_<date>.xlsx`: only with `--db-diagnostic`.
 
 If you run more than once in a day, file names get `_2`, `_3`, and so on. Every workbook ends with a `Run Info` sheet (run time, version, input files, settings). Metadata workbooks from manifest runs also have a `Gate Provenance` sheet.
+
+Rows per country and indicator (`Metadata_automated`, `Older data table`, the `Country Level` tables of the country profiles) have a `source_type` column after `KPI ID`. It is empty when not set and never defaults to `hard_data`. It does not change any bucket or count.
 
 ---
 

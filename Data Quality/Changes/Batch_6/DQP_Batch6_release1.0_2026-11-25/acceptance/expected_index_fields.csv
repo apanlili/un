@@ -1,0 +1,24 @@
+vintage_code,index_id,edition,source_metadata_drive_id,score_only,score_reason,score_scale,n_score,n_indicators,scope_in_force,scope_check,scope_batch5,source_type_set,source_type_not_set,only_in_source_metadata
+DARE_2020,10,2020,,,,,21,21,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,21,0
+WBL_2026,1021,2026,,,,,35,35,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,35,0
+WPS_2025,1022,2025,1KzMsgusnwnZBXYVDW5bUXX5hU4QLVHaz,no,,0 to 1,0,13,IN_SCOPE,agree,IN_SCOPE,13,0,0
+FII_2025,1024,2025,,,,,0,67,IN_SCOPE,not_tagged,IN_SCOPE,0,67,0
+ODPI_2022,1026,2022,,,,,0,10,IN_SCOPE,not_tagged,IN_SCOPE,0,10,0
+HDI_2025,1027,2025,,,,,0,4,IN_SCOPE,not_tagged,IN_SCOPE,0,4,0
+GDI_2025,1030,2025,,,,,0,8,IN_SCOPE,not_tagged,IN_SCOPE,0,8,0
+PHDI_2025,1031,2025,,,,,1,3,IN_SCOPE,not_tagged,IN_SCOPE,0,3,0
+SDI_2026,1032,2026,1lX2BBLsy7i7qJvaKeaGPDhcS0BHyM6dV,no,,"0 to 100 (0 = worst, 100 = optimum); indicators rescaled 0-100",0,101,IN_SCOPE,agree,IN_SCOPE,101,0,0
+EPI_2026,1034,2026,,,,,0,47,IN_SCOPE,not_tagged,IN_SCOPE,0,47,0
+WBL2_2026,1035,2026,,,,,40,40,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,40,0
+WPF_2026,1036,2026,,,,,5,5,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,5,0
+GTMI_2022,1037,2022,,,,,0,201,IN_SCOPE,not_tagged,IN_SCOPE,0,201,0
+IIAG_2024,1049,2024,,,,,,,NOT_ESTABLISHED,not_tagged,NOT_ESTABLISHED,0,0,0
+GHI_2025,1050,2025,1XFdSp3yIQ76lmxfk-OP_YcFpg2tYBWIs,no,,"0 to 100 (0 = best, no hunger; 100 = worst)",0,4,IN_SCOPE,agree,IN_SCOPE,4,0,0
+LNOB_2026,1051,2026,,,,,0,30,IN_SCOPE,not_tagged,IN_SCOPE,0,30,0
+WJP_2025,1052,2025,,,,,42,42,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,42,0
+BTI_2026,1053,2026,1zcYOiDlVgn0Fd9xhTxXrKj-T625922IT,yes,expert_assessment,"1 to 10 (10 best, 1 worst)",52,53,OUT_OF_SCOPE,agree,OUT_OF_SCOPE,52,1,1
+EPART_2024,12,2024,,,,,3,3,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,3,0
+GCI_2024,3,2024,,,,,20,20,OUT_OF_SCOPE,not_tagged,OUT_OF_SCOPE,0,20,0
+IDI_2024,5,2024,,,,,,,NOT_ESTABLISHED,not_tagged,NOT_ESTABLISHED,0,0,0
+GII_2026,7,2026,,,,,0,79,IN_SCOPE,not_tagged,IN_SCOPE,0,79,0
+EGDI_2024,9,2024,1WA766XfcaTB0Dmq-dFvJY915zETriGwC,no,,0 to 1,0,15,IN_SCOPE,agree,IN_SCOPE,15,0,0
