@@ -1,9 +1,9 @@
-# Metadata Automation (v1.6)
+# Metadata Automation (v1.7)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.6.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.6.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.7.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.7.py` runs every index (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.6.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.6.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.6.py                               # run every index, metadata file only
-python metadata_v1.6.py --index FII_2025 --all-outputs
-python metadata_v1.6.py --inputs legacy --index index_9
+python metadata_v1.7.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.7.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.7.py                               # run every index, metadata file only
+python metadata_v1.7.py --index FII_2025 --all-outputs
+python metadata_v1.7.py --inputs legacy --index index_9
 ```
 
 ---
@@ -58,6 +58,8 @@ Before anything runs, each index is checked in two steps.
 The 90 % threshold is `min_share` in `Reference Data/DQP Manifest/scope_parameters.csv`. The gate summary has three columns for it: `scope`, `scope_indicators`, `scope_without_normalization_and_goalposts`.
 
 Then the source fields (Batch 6, v1.6). If the manifest has a `source_metadata` file for the index, it is read. Its first sheet gives each indicator's `source_type` and its sheet `Index` gives `score_only` / `score_reason` / `score_scale`. **The field decides:** `score_only` = yes means OUT_OF_SCOPE and = no means IN_SCOPE, whatever the test says. An index that is not tagged keeps the test's result. Seven more gate-summary columns: `score_only`, `score_reason`, `score_scale`, `n_score`, `n_indicators`, `scope_in_force`, `scope_check`. Indices where the field and the test disagree are listed at the end of the run (nothing is stopped). Errors in the source metadata file (unreadable, missing column, a value not in `Reference Data/DQP Manifest/source_field_values.csv`, ...) give `GATE_ERROR`.
+
+Batch 7 (v1.7) changes no code. It brings twelve `source_metadata` files in place of the five of Batch 6. GTMI_2022 becomes OUT_OF_SCOPE by its field (the only index where the field and the test disagree), and the same ten indices run.
 
 **2. Gate.** The two data files are checked.
 

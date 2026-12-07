@@ -1,0 +1,19 @@
+Dear Alfonso,
+
+Batch 7 is in the folder of releases:
+https://www.google.com/url?q=https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR&source=gmail&ust=1795724657893000&sa=E
+
+File: DQP_Batch7_release1.0_2026-11-26.zip
+https://www.google.com/url?q=https://drive.google.com/file/d/1Jq_sLMnD5fDu3u71VmUFqlruqaC00Nrc/view&source=gmail&ust=1795724657893000&sa=E
+SHA-256: 12c4e36a7fe27f5acecbd4286b18e10b52af01e96571bc354f7732d39f5a1b74
+
+What it is. A lot of data only. It contains no function and asks for no change of code: the functions of Batch 6 read the new files. It therefore comes after Batch 6 and can be loaded as soon as Batch 6 is in place.
+
+What it brings. Twelve source metadata files in place of the five of Batch 6: three are unchanged, two are replaced by a new file for the same index edition (BTI 2026 and SDG Index 2026), and seven are new (GCI 2024, GTMI 2022, HDI 2025, PHDI 2025, GDI 2025, WBL 1.0 2026, LNOB 2026). The twelve rows to put in the manifest are in config/manifest_rows_source_metadata.csv, each with its Drive id and SHA-256.
+
+What you should find after loading it, on the 23 index editions:
+- 487 indicators in the twelve index editions, 486 of them with a source type (one indicator of GTMI 2022 has no row in its file and stays empty, as the release note explains);
+- one index edition changes scope: GTMI 2022 becomes OUT_OF_SCOPE, because its field score_only says yes while the test of Batch 5 says in scope. It is the first real case of the rule "the field decides". It had no profile before and has none after;
+- no profile changes. The ten index editions that run today give the same workbooks as after Batch 6; only the column source_type takes new values or is filled.
+
+How to check. The folder acceptance holds the three expected tables and the comparison script of Batch 6 (check_source_fields.py), which prints one sentence when your results equal the expected ones. The release note lists what this batch replaces in the documents of Batch 6, so that the two never contradict each other.
