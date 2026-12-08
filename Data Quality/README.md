@@ -1,9 +1,9 @@
-# Metadata Automation (v1.7)
+# Metadata Automation (v1.8)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.7.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.7.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.8.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.8.py` runs every index (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.7.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.7.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.7.py                               # run every index, metadata file only
-python metadata_v1.7.py --index FII_2025 --all-outputs
-python metadata_v1.7.py --inputs legacy --index index_9
+python metadata_v1.8.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.8.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.8.py                               # run every index, metadata file only
+python metadata_v1.8.py --index FII_2025 --all-outputs
+python metadata_v1.8.py --inputs legacy --index index_9
 ```
 
 ---
@@ -64,12 +64,28 @@ Batch 7 (v1.7) changes no code. It brings twelve `source_metadata` files in plac
 **2. Gate.** The two data files are checked.
 
 - **PASS / PASS_APPROVED_RULE:** the index runs.
+- **PASS_KPI_NOT_RECONCILED (Batch 8, v1.8):** the gate's only open findings are indicators it could not reconcile with their series. The index runs. An indicator listed in `Reference Data/DQP Manifest/kpi_not_reconciled.csv` is not compared (`kpi_not_reconciled` = yes); any other one is compared as usual and shows in the `KPI_review` sheet.
 - **REVIEW / HOLD:** the index is skipped (shows `BLOCKED` in the batch summary; the notebook stops at Setup).
 
 The gate can also change the input:
 
 - **Blocked countries** are removed before matching. They get no profile and show as `BLOCKED_BY_GATE` in the `Country Profile Coverage` table.
-- **Comparison factors** (e.g. FII 2025, KPI 1332 ×100) multiply the historical value *only when comparing* it to the simulator value. The stored value is not changed.
+- **Comparison factors** (e.g. FII 2025, KPI 1332 ×100) multiply the historical value *only when comparing* it to the simulator value. The stored value is not changed. From v1.8 the factors in force are those of `Reference Data/DQP Manifest/factors.csv`; a warning is printed if the gate's approved rules give something else.
+
+### Matching and categories (Batch 8, v1.8)
+
+Rules: `Changes/Batch_8/SPECIFICATION.md`. Code: `utils/batch8_functions.py`.
+
+- **Matching.** Each index value is compared with every year of the country's series, in exact decimals. The first test that holds gives the `match`: `identical` (same after rounding to the decimals of the coarser figure), `truncated` (one figure is the other cut to fewer decimals), `close` (within 1 %). Identical and truncated need two significant digits of the index value. Other values of `match`: `cap` (A1), `none`, `no index value`, `not compared`.
+- **Year used** (`year_inferred`): the most recent year found, whatever the match. An A1 record has no year used.
+- **A or B.** `year_ref` is the most recent identical or truncated year, else the most recent close year; it counts the reference years of the indicator (`a_years_from`). `floor_year` = edition year − 4. A when the year used is at or after the later of the two, B otherwise, with `b_reason`: `behind` (older than for most countries) or `common_old` (the year of most countries, but old).
+- **`page_category`** for every cell of the raw file: A, B, C (no match, the source has a recent figure), D (no match and the source is old or empty; and every declared estimate), F (no index value, figures at the source), G (neither), NA (declared not applicable, not counted). `recent_from` is the year from which a source figure counts as recent.
+- **Declarations.** If the manifest has the provenance file of the index (role `uce_output`, title `provenance_*.xlsx`), its sheet `provenance` gives `declared` (`not_applicable`, `estimate`, `calculation_value`). Where the publisher's calculation value differs from the published value, the calculation value is compared and the published one is kept in `published_value`.
+- **Indicators without a usable series:** `kpi_no_series` (no row in the historical file) and `kpi_not_reconciled`. They are not compared: C with an index value, G without.
+- **`note_ids`:** Y11, X6a, X6b, X6c, X1, X2, SO1, separated by `;`.
+- **Old bucket columns.** `A_total` and `B_total` follow the new rule. C, D, E, F, G are the Batch 4 buckets on the new matching, so they are not the same as `page_category` C, D, F, G. `bucket_batch4` is the Batch 4 bucket before the floor, for information.
+- **`KPI_review` sheet:** one row per indicator with a series: reference years, flags F1 (low two-year coverage), F2 (top years not consecutive), F3 (most common year old), F4 (fewer than half of the countries equal to the source), `situation` and examples. The flags decide nothing; read the sheet at each run.
+- A manifest row with a `local_path` is read from that path instead of G: (used for the constructed test edition TEST 2026).
 
 ### Countries
 
@@ -124,3 +140,4 @@ Most options only control which files are read, which indices run, and where out
 - `--no-iso-fix` / `--no-country-reference`: alias codes no longer match, so some countries can move buckets.
 - `--inputs` / `--from-db`: a different data source can mean different values.
 - Gate blocked countries and comparison factors: applied automatically, not toggled by a flag.
+- `factors.csv`, `kpi_not_reconciled.csv` and the provenance file of the manifest (v1.8): applied automatically.

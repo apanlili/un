@@ -1,0 +1,4 @@
+index_id,edition,KPI_ID,reason,rule_id,since
+1022,2025,1118,the series is the share of seats in the lower or single chamber; the index uses both chambers combined,KPI-NOT-RECONCILED-WPS2025-1118,2026-11-24
+1049,2024,3051,not reconciled by the gate,KPI-NOT-RECONCILED-IIAG2024-3051,2026-11-25
+TEST,2026,9004,"constructed test edition (test 9): indicator listed as not reconciled, with short series",BATCH8-UNEXERCISED-RULES-TESTED-2026-11-30,2026-11-30

@@ -1,0 +1,19 @@
+Dear Alfonso,
+
+Batch 8 is in the folder of releases:
+https://www.google.com/url?q=https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR&source=gmail&ust=1796120474265000&sa=E
+
+File: DQP_Batch8_release1.1_2026-11-30.zip
+https://www.google.com/url?q=https://drive.google.com/file/d/1WjQVkMxSrdrcfbXMcc2jjrARnMtWV0eI/view&source=gmail&ust=1796120474265000&sa=E
+SHA-256: 712dc8fb6f8eead5f769f7f354137879f3d9261c000328f50d307caf7ad44324
+
+What it asks. Your code turns every country-indicator cell into one of the six categories of the page, with the reason of a B and the notes the page shows. It also changes the matching (a figure cut to the decimals of the other counts as found, a precision floor, the most recent year at which the figure is found), sets a floor on the recent years, counts the reference years of an indicator on a year of their own, reads the declarations of the publisher, and adds a check of each indicator's series to the review report. Your analysis of 24-26 November is behind the floor on recent years. Start with SPECIFICATION.md; section 1 lists the eleven changes against your v1.4.
+
+Inputs. The batch reads manifest 28b (shared_manifest_2026-11-28b.csv), in force since 30 November in place of manifest 28a. Two points follow from it: the raw file of EGDI 2024 now holds the source value in the cells that were at the cap of 120, so only 8 records remain on the cap; and the factor of LNOB 2025 KPI 3286 is withdrawn, because its raw file is now on the scale of the source (config/factors.csv keeps only FII 2025 1332).
+
+Order of the checks, and what to send back:
+1. First run acceptance/test_check_outputs_NA.py. It must print TEST PASSED. Please send me its output.
+2. Then run tests 8 and 9, which exercise rules that the five editions do not contain: test 8 is GII 2026 on real data; test 9 is a constructed edition, TEST 2026 (not an index: ten countries, five indicators, figures made up so that each rule has at least one cell; its four files are in inputs/TEST_2026/, in the formats of the real editions). Please send me the two workbooks and the output of check_outputs.py for each. The batch is accepted only when they pass.
+3. Then run acceptance/check_outputs.py on the five other editions (seven in all with tests 8 and 9). It prints RESULT: PASS when your workbook agrees with our expected table on every tested column. It reads both files as text, so empty cells must be left empty (not "nan" or "None"). Section 10 gives the expected counts.
+
+As in every batch, please send with your outputs your critical review (section 9): anything that you find wrong, unclear or questionable in the specification, the rules or our expected tables, with the case. It is the reading we need, and we answer each point.

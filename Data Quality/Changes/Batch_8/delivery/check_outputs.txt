@@ -1,0 +1,147 @@
+Batch 8, release 1.1 - outputs of the acceptance scripts, 8 Dec 2026 (Metadata Automation v1.8)
+TEST 2026 was run on a copy of the manifest with four rows for its files; the six real editions on the real run of 8 Dec.
+
+### python test_check_outputs_NA.py
+as expected: PASS
+NA left empty: DIFFERENCES
+TEST PASSED
+
+### python check_outputs.py Metadata_Automation_index_TEST.xlsx expected_TEST_2026.csv
+records expected 50; in both 50; expected only 0; output only 0
+match: 50 of 50 agree
+page_category: 50 of 50 agree
+b_reason: 50 of 50 agree
+kpi_not_reconciled: 50 of 50 agree
+kpi_no_series: 50 of 50 agree
+note_ids: 50 of 50 agree
+declared: 50 of 50 agree
+floor_year: 50 of 50 agree
+recent_from: 50 of 50 agree
+published_value: 50 of 50 agree
+year_ref: 50 of 50 agree
+year used (every cell; empty where none is expected): 50 of 50 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+### python check_outputs.py Metadata_Automation_index_7_20261208.xlsx expected_GII_2026.csv
+records expected 10981; in both 10981; expected only 0; output only 0
+match: 10981 of 10981 agree
+page_category: 10981 of 10981 agree
+b_reason: 10981 of 10981 agree
+kpi_not_reconciled: 10981 of 10981 agree
+kpi_no_series: 10981 of 10981 agree
+note_ids: 10981 of 10981 agree
+declared: 10981 of 10981 agree
+floor_year: 10981 of 10981 agree
+recent_from: 10981 of 10981 agree
+published_value: 10981 of 10981 agree
+year_ref: 10981 of 10981 agree
+year used (every cell; empty where none is expected): 10981 of 10981 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+### python check_outputs.py Metadata_Automation_index_1027_20261208.xlsx expected_HDI_2025.csv
+records expected 772; in both 772; expected only 0; output only 0
+match: 772 of 772 agree
+page_category: 772 of 772 agree
+b_reason: 772 of 772 agree
+kpi_not_reconciled: 772 of 772 agree
+kpi_no_series: 772 of 772 agree
+note_ids: 772 of 772 agree
+declared: 772 of 772 agree
+floor_year: 772 of 772 agree
+recent_from: 772 of 772 agree
+published_value: 772 of 772 agree
+year_ref: 772 of 772 agree
+year used (every cell; empty where none is expected): 772 of 772 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+### python check_outputs.py Metadata_Automation_index_1050_20261208.xlsx expected_GHI_2025.csv
+records expected 492; in both 492; expected only 0; output only 0
+match: 492 of 492 agree
+page_category: 492 of 492 agree
+b_reason: 492 of 492 agree
+kpi_not_reconciled: 492 of 492 agree
+kpi_no_series: 492 of 492 agree
+note_ids: 492 of 492 agree
+declared: 492 of 492 agree
+floor_year: 492 of 492 agree
+recent_from: 492 of 492 agree
+published_value: 492 of 492 agree
+year_ref: 492 of 492 agree
+year used (every cell; empty where none is expected): 492 of 492 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+### python check_outputs.py Metadata_Automation_index_9_20261208.xlsx expected_EGDI_2024.csv
+records expected 2895; in both 2895; expected only 0; output only 0
+match: 2895 of 2895 agree
+page_category: 2895 of 2895 agree
+b_reason: 2895 of 2895 agree
+kpi_not_reconciled: 2895 of 2895 agree
+kpi_no_series: 2895 of 2895 agree
+note_ids: 2895 of 2895 agree
+declared: 2895 of 2895 agree
+floor_year: 2895 of 2895 agree
+recent_from: 2895 of 2895 agree
+published_value: 2895 of 2895 agree
+year_ref: 2895 of 2895 agree
+year used (every cell; empty where none is expected): 2895 of 2895 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+### python check_outputs.py Metadata_Automation_index_1022_20261208.xlsx expected_WPS_2025.csv
+records expected 2353; in both 2353; expected only 0; output only 0
+match: 2351 of 2353 agree
+ KPI ISO  index_value year_used match match_output
+1115 PSE    25.927657            none    identical
+1581 PSE    56.000000            none    identical
+page_category: 2351 of 2353 agree
+ KPI ISO  index_value year_used page_category page_category_output
+1115 PSE    25.927657                       D                    A
+1581 PSE    56.000000                       D                    B
+b_reason: 2352 of 2353 agree
+ KPI ISO  index_value year_used b_reason b_reason_output
+1581 PSE         56.0                             behind
+kpi_not_reconciled: 2353 of 2353 agree
+kpi_no_series: 2353 of 2353 agree
+note_ids: 2353 of 2353 agree
+declared: 2353 of 2353 agree
+floor_year: 2353 of 2353 agree
+recent_from: 2353 of 2353 agree
+published_value: 2353 of 2353 agree
+year_ref: 2351 of 2353 agree
+ KPI ISO  index_value year_ref year_ref_output
+1115 PSE    25.927657                     2021
+1581 PSE    56.000000                     2017
+year used (every cell; empty where none is expected): 2351 of 2353 agree
+ KPI ISO page_category year_used year_inferred
+1115 PSE             D                    2021
+1581 PSE             D                    2017
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: DIFFERENCES
+
+### python check_outputs.py Metadata_Automation_index_1032_20261208.xlsx expected_SDI_2026.csv
+records expected 17069; in both 17069; expected only 0; output only 0
+match: 17069 of 17069 agree
+page_category: 17069 of 17069 agree
+b_reason: 17069 of 17069 agree
+kpi_not_reconciled: 17069 of 17069 agree
+kpi_no_series: 17069 of 17069 agree
+note_ids: 17069 of 17069 agree
+declared: 17069 of 17069 agree
+floor_year: 17069 of 17069 agree
+recent_from: 17069 of 17069 agree
+published_value: 17069 of 17069 agree
+year_ref: 17069 of 17069 agree
+year used (every cell; empty where none is expected): 17069 of 17069 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS

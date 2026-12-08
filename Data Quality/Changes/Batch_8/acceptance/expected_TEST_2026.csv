@@ -1,0 +1,51 @@
+index_id,edition,ISO,KPI,index_value,published_value,declared,match,year_used,year_ref,a1_cap_adjusted,most_frequent_year,second_year,a_years_from,floor_year,recent_from,latest_year_at_source,years_at_source,short_series,bucket_batch4,page_category,b_reason,kpi_no_series,kpi_not_reconciled,source_type,score_only_note,note_ids
+TEST,2026,AFG,9001,,,not_applicable,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,NA,,,,,,
+TEST,2026,AFG,9002,26.25,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,AFG,9003,20.0,,,not compared,,,False,,,,2022,,,0,False,E,C,,yes,,,,X6a
+TEST,2026,AFG,9004,30.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,1,True,A,C,,,yes,,,X6c;X2
+TEST,2026,AFG,9005,,,,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,F,,,,,,
+TEST,2026,AGO,9001,,,estimate,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,D,,,,,,
+TEST,2026,AGO,9002,0.1375,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,AGO,9003,24.0,,,not compared,,,False,,,,2022,,,0,False,E,C,,yes,,,,X6a
+TEST,2026,AGO,9004,34.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,AGO,9005,44.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ALB,9001,10.5,,not_applicable,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ALB,9002,26.26,,,truncated,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ALB,9003,21.0,,,not compared,,,False,,,,2022,,,0,False,E,C,,yes,,,,X6a
+TEST,2026,ALB,9004,31.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,2,True,A,C,,,yes,,,X6c;X1
+TEST,2026,ALB,9005,,,,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,F,,,,,,
+TEST,2026,AND,9001,,,estimate,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,D,,,,,,
+TEST,2026,AND,9002,50.0,,,none,,,False,2024,,2024,2022,2024,2024.0,5,False,C,C,,,,,,
+TEST,2026,AND,9003,23.0,,,not compared,,,False,,,,2022,,,0,False,E,C,,yes,,,,X6a
+TEST,2026,AND,9004,33.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,AND,9005,,,,no index value,,,,2024,,2024,2022,2024,,0,False,G,G,,,,,,
+TEST,2026,ARG,9001,12.0,10.5,calculation_value,none,,,False,2024,,2024,2022,2024,2024.0,5,False,C,C,,,,,,
+TEST,2026,ARG,9002,0.12345678,,,close,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ARG,9003,,,,no index value,,,,,,,2022,,,0,False,G,G,,yes,,,,X6b
+TEST,2026,ARG,9004,36.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,ARG,9005,46.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ARM,9001,,,estimate,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,D,,,,,,
+TEST,2026,ARM,9002,-3.47,,,truncated,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ARM,9003,,,,no index value,,,,,,,2022,,,0,False,G,G,,yes,,,,X6b
+TEST,2026,ARM,9004,37.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,ARM,9005,47.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,ATG,9001,,,estimate,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,D,,,,,,
+TEST,2026,ATG,9002,0.1375,,,none,,,False,2024,,2024,2022,2024,2024.0,5,False,C,C,,,,,,
+TEST,2026,ATG,9003,,,,no index value,,,,,,,2022,,,0,False,G,G,,yes,,,,X6b
+TEST,2026,ATG,9004,35.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,ATG,9005,45.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,AUS,9001,,,estimate,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,D,,,,,,
+TEST,2026,AUS,9002,-3.47,,,none,,,False,2024,,2024,2022,2024,2024.0,5,False,C,C,,,,,,
+TEST,2026,AUS,9003,,,,no index value,,,,,,,2022,,,0,False,G,G,,yes,,,,X6b
+TEST,2026,AUS,9004,38.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,AUS,9005,48.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,AUT,9001,,,,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,F,,,,,,
+TEST,2026,AUT,9002,0.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,AUT,9003,,,,no index value,,,,,,,2022,,,0,False,G,G,,yes,,,,X6b
+TEST,2026,AUT,9004,,,,no index value,,,,2024,,2024,2022,2024,2024.0,10,False,F,G,,,yes,,,X6c
+TEST,2026,AUT,9005,49.0,,,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,DZA,9001,10.5,,not_applicable,identical,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,DZA,9002,50.0,,,close,2024,2024,False,2024,,2024,2022,2024,2024.0,5,False,A,A,,,,,,
+TEST,2026,DZA,9003,22.0,,,not compared,,,False,,,,2022,,,0,False,E,C,,yes,,,,X6a
+TEST,2026,DZA,9004,32.0,,,not compared,,,False,2024,,2024,2022,2024,2024.0,10,False,A,C,,,yes,,,X6c
+TEST,2026,DZA,9005,,,,no index value,,,,2024,,2024,2022,2024,2024.0,5,False,F,F,,,,,,
