@@ -12,26 +12,16 @@ Results, in your order:
 
 The 92 edge cases agree with our outputs. Our review report has the 220 rows; 207 agree with expected_kpi_review.csv on every column except coherence_examples, and the 13 rows of WPS 2025 differ only through Palestine. The flags and situations are those of section 8.
 
+Since then, manifest 2026-12-08b has replaced the historical files. We switched to it on 10 December and ran the six editions again, with the same results.
+
 Critical review (section 9)
 
-1. WPS 2025, Palestine. In historical_WPS_2025.xlsx the column of "Palestine, State of" has the code PES, not PSE. Your expected table gives 0 years at the source for the 13 PSE cells, so the series was not read. We read it by the country name, and two cells then match:
-   - KPI 1115: index value 25.927657, source 25.93 in 2021: identical, category A (expected: none, D).
-   - KPI 1581: index value 56, source 56 in 2017: identical, category B, behind (expected: none, D).
-   These are the only two differences of test 5. Our counts for WPS 2025 are A 1,659, B 143, D 299. Should the code in the file be corrected, and the expected table recomputed?
+1. WPS 2025, Palestine. In historical_WPS_2025.xlsx the column of "Palestine, State of" has the code PES, not PSE, so the expected table has no source figures for Palestine. Read by the country name, two cells match: KPI 1115 (25.927657 against 25.93 in 2021, A) and KPI 1581 (56 against 56 in 2017, B). These are the only two differences of test 5. The new file of manifest 2026-12-08b still has PES. Should the code in the file be corrected and the expected table recomputed?
 
-2. Gate. On the files of 28b our gate (architecture v1.5 of Batch 3) gives REVIEW for EGDI 2024, on KPI 282 (the index value is found for 40 % of the 184 countries), and for WPS 2025, on KPI 1118. The specification expects both to run. We coded this: an index edition whose only open findings are KPI_NOT_RECONCILED runs; a KPI of kpi_not_reconciled.csv is not compared (1118); another one is compared and listed in the review report (282, situation 1). Is that the intended rule? The specification names a gate v1.5b, which we do not have. The gate and section 8 also answer the same question differently: the gate flags 282 only, section 8 lists 271, 274, 280, 281 and 282 as situation 1.
+2. Gate v1.5b. Section 10 says that "our gate v1.5b, which you received with Batch 3, lets GII 2026 through on the files of 28b". The only v1.5b we have from Batch 3 is the test workbook DQP_Batch3_v1.5b_test_on_manifest_files_2026-11-16.xlsx, which is identical, cell for cell, to the v1.5 one; the gate code we run is the package "Shared Architecture v1.5" of 16 November. Is v1.5b this same package, or a later gate that we have not received? If it is a later gate, could you send it?
+   With our gate, on the files of 28b, GII 2026 passes, as you say, but EGDI 2024 (KPI 282 not reconciled) and WPS 2025 (KPI 1118) are stopped. To run them as the specification expects, we let an index edition run when its only open findings are "KPI not reconciled": a KPI listed in kpi_not_reconciled.csv is not compared; any other is compared and listed in the review report (EGDI 282, situation 1). Is this the intended rule, or does v1.5b decide it differently?
 
-3. Section 6, "on an empty received value" at the score stage. In the real provenance files the value_received of a score-stage row is the score, not the raw value. We read the rule on the row of each stage: group_mean at the score stage with an empty value_received on that row. A cell with a raw value whose score is filled by group_mean would then be a declared estimate, category D, with an index value. There is no such case in the data. Is that the intended reading?
-
-4. Manifest role uce_output. The provenance file can only be told from the other uce_output files of the edition (six to thirteen) by its title. Our manifest loader, from the Batch 3 package, also refuses several rows of one role for an index edition, so our manifest keeps only the provenance row. A role of its own would be safer.
-
-5. recent_from is not defined when no country of the KPI has any figure at the source. We use floor_year. No case in the seven editions.
-
-6. best_two_year_span can name a year after the last one counted. EGDI 2024, KPI 1237: every country is on 2024 and the span reads "2024-2025". For information.
-
-7. Category D, "Replace the estimates", also holds the cells that have an index value, no match and no recent figure at the source, where nothing declares an estimate (WPS 2025: 301 D, none declared in the provenance file). The label says more than the data shows.
-
-Two changes on our side that you may notice in the workbooks: an A1 record no longer has a year used, as your check requires; and with the new gate rule WPS 2025 and GII 2026 now run, so twelve index editions run in place of ten.
+Two changes on our side that you may notice in the workbooks: an A1 record no longer has a year used, as your check requires; and with the rule of point 2, WPS 2025 and GII 2026 now run, so twelve index editions run in place of ten (on the files of 12-08b, LNOB 2026 also runs, since it now has a historical file).
 
 Attached:
 - check_outputs.txt

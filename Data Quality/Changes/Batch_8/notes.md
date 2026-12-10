@@ -128,4 +128,16 @@ Decided 8 Dec: the Palestine difference of WPS 2025 is sent as it is, with the e
       workbooks), `delivery/Metadata_Automation_index_TEST.xlsx` (test 9) and the real
       `Metadata_Automation_index_7_20261208.xlsx` (test 8, in `Metadata Automation Outputs`).
 - [x] Commit (8 Dec, branch `batch-5`, not pushed).
-- [ ] Send the reply; code on Drive; shared `DQP Manifest` copy.
+- [x] Manifest 2026-12-08b (approved and done 10 Dec). On 8 Dec, after our real run, the DQP team replaced the
+      historical files (numbers stored with 16 significant digits put back to the source's exact number; largest
+      relative change 4.1e-16) and put the old ones in the trash, so the files of 28b no longer exist. Shared manifests
+      `2026-12-08a` and `08b` (SHA-256 of 08b ce4cd1ed...). In the real `current23_manifest.csv`, 18 rows replaced by
+      those of 08b: 12 historical files (EGDI, WPS, GII, HDI, GDI, FII, EPI, WJP, BTI, EPART, GCI, and a first one
+      for LNOB 2026), GTMI 2022 historical, and 5 metadata files (FII, GTMI, LNOB, BTI, EPART). The manifest of
+      28b is kept as `manifest_28b.csv`. `--list` exits 0 for v1.3 to v1.8 (v1.8: 85 of 86). Gate: LNOB_2026 now
+      runs (PASS_KPI_NOT_RECONCILED; it was HOLD); IIAG_2024 still blocked.
+      Re-run of the six editions on the 08b files (metadata only, `Metadata_Automation_index_<n>_20261210.xlsx`):
+      `check_outputs.py` RESULT: PASS for GII, HDI, GHI, EGDI, SDI; WPS the same two Palestine records. Same results
+      as on 28b.
+- [x] Reply sent (after 08b, before Batch 9).
+- [ ] Code on Drive; shared `DQP Manifest` copy.
