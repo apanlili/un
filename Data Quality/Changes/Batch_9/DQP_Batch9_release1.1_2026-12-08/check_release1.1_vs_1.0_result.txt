@@ -1,0 +1,13 @@
+expected_EGDI_2024.csv latest_value_at_source 20 max relative change 2.3e-16
+expected_EGDI_2024.csv closest_value_at_source 73 max relative change 2.2e-16
+expected_GII_2026.csv latest_value_at_source 55 max relative change 4.0e-16
+expected_GII_2026.csv closest_value_at_source 57 max relative change 4.6e-16
+expected_HDI_2025.csv latest_value_at_source 4 max relative change 0.0e+00
+expected_HDI_2025.csv closest_value_at_source 4 max relative change 0.0e+00
+expected_SDI_2023.csv latest_value_at_source 1233 max relative change 2.5e-16
+expected_SDI_2023.csv closest_value_at_source 1233 max relative change 2.5e-16
+expected_WPS_2025.csv carried_forward [['BLR', '1581', 'yes']]
+expected_WPS_2025.csv carried_since [['BLR', '1581', '2023']]
+expected_WPS_2025.csv latest_value_at_source 132 max relative change 3.3e-15
+expected_WPS_2025.csv closest_value_at_source 130 max relative change 3.3e-15
+RESULT PASS

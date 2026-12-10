@@ -1,9 +1,9 @@
-# Metadata Automation (v1.8)
+# Metadata Automation (v1.9)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.8.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.8.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.9.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.9.py` runs every index (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.8.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.8.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.8.py                               # run every index, metadata file only
-python metadata_v1.8.py --index FII_2025 --all-outputs
-python metadata_v1.8.py --inputs legacy --index index_9
+python metadata_v1.9.py --list                        # which indices exist, and whether their files are readable on G:
+python metadata_v1.9.py --gate-only                   # check every index's input files, don't run anything else
+python metadata_v1.9.py                               # run every index, metadata file only
+python metadata_v1.9.py --index FII_2025 --all-outputs
+python metadata_v1.9.py --inputs legacy --index index_9
 ```
 
 ---
@@ -40,7 +40,7 @@ python metadata_v1.8.py --inputs legacy --index index_9
 
 | Script flag | Notebook setting | What it does |
 |---|---|---|
-| `--index NAME [NAME ...]` | `index_name = '...'` | Only run these. Manifest accepts `index_1024`, `FII_2025`, or `1024`. Legacy needs a key from the file list (e.g. `index_9`). Script default: all indices. |
+| `--index NAME [NAME ...]` | `index_name = '...'` | Only run these. Manifest accepts `index_1024`, `FII_2025`, or `1024`. An index with several editions in the manifest is named `index_<id>_<edition>` (e.g. `index_1027_2024`, `index_1027_2025`). Legacy needs a key from the file list (e.g. `index_9`). Script default: all indices. |
 | `--list` | — | Prints the indices and whether their files are found, then exits. |
 | `--gate-only` | — | Runs only the input checks and writes `Gate_Summary_<date>.xlsx`. |
 | `--stop-on-error` | — | Stop the whole batch at the first failing index (default: keep going). |
@@ -86,6 +86,16 @@ Rules: `Changes/Batch_8/SPECIFICATION.md`. Code: `utils/batch8_functions.py`.
 - **Old bucket columns.** `A_total` and `B_total` follow the new rule. C, D, E, F, G are the Batch 4 buckets on the new matching, so they are not the same as `page_category` C, D, F, G. `bucket_batch4` is the Batch 4 bucket before the floor, for information.
 - **`KPI_review` sheet:** one row per indicator with a series: reference years, flags F1 (low two-year coverage), F2 (top years not consecutive), F3 (most common year old), F4 (fewer than half of the countries equal to the source), `situation` and examples. The flags decide nothing; read the sheet at each run.
 - A manifest row with a `local_path` is read from that path instead of G: (used for the constructed test edition TEST 2026).
+
+### Countries not covered, carried-forward values, the country's series (Batch 9, v1.9)
+
+Rules: `Changes/Batch_9/DQP_Batch9_release1.1_2026-12-08/SPECIFICATION.md`. Code: `utils/batch9_functions.py`.
+
+- **Countries not covered by the index.** When the provenance file says the index itself is `not_applicable` to a country (a `structure` row with the index id), that country's rows are removed before anything is computed: it has no row and is in no count. A requested country removed this way shows `NOT_COVERED` in the coverage table with the reason. PHDI 2024: 38 countries.
+- **Declared estimates at the score stage.** `group_mean` or `publisher_imputed` at the score stage on an empty raw cell is a declared estimate (`page_category` D).
+- **`carried_forward`, `carried_since`.** For an A or B cell with a year used: the earliest year from which the country's series holds the same figure as in the year used, without a gap (figures compared at 15 significant digits). Empty when the figure of the year before is different or missing.
+- **The country's series** (after the factor): `first_year_at_source`, `latest_value_at_source`, `closest_value_at_source` / `closest_year_at_source` (the figure nearest the index value; on a tie the more recent year), `later_at_source` (yes when the source has a figure after the year used of an A or B cell).
+- These columns are at the end of the `Metadata_automated` sheet. They change no category or count.
 
 ### Countries
 
@@ -141,3 +151,4 @@ Most options only control which files are read, which indices run, and where out
 - `--inputs` / `--from-db`: a different data source can mean different values.
 - Gate blocked countries and comparison factors: applied automatically, not toggled by a flag.
 - `factors.csv`, `kpi_not_reconciled.csv` and the provenance file of the manifest (v1.8): applied automatically.
+- Countries the provenance file declares not covered by the index (v1.9): removed automatically.

@@ -1,0 +1,57 @@
+
+-------------------------------------------
+Sun 12/6/2026 9:28 pm
+
+Thank you for your news that all batches will be in place by the middle of this week. Here is Batch 9, so that it can go in with them.
+
+Release: DQP_Batch9_release1.0_2026-12-06.zip
+https://www.google.com/url?q=https://drive.google.com/file/d/1FTg0fA69DXjU3aQ-yXB_8cLjQM44Zr17/view&source=gmail&ust=1796621441157000&sa=E
+Folder: https://www.google.com/url?q=https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR&source=gmail&ust=1796621441157000&sa=E
+SHA-256 of the zip: dad7c12296b45d583b90175d82f99363109172eaec9330663f8e488e3034c635
+
+Please start with SPECIFICATION.md. In short:
+1. Manifest shared_manifest_2026-11-28c.csv (https://www.google.com/url?q=https://drive.google.com/file/d/16Nzbjr6Cmqy174XQkxxBBFtHwqalpDVN/view&source=gmail&ust=1796621441157000&sa=E) and a new source metadata file for ODPI 2022 (https://www.google.com/url?q=https://drive.google.com/file/d/1uNSgn_VSIbH0l1f25uiwxWi2XzTaJgPf/view&source=gmail&ust=1796621441157000&sa=E). It says score_only = yes, so your code of Batches 6 and 7 puts ODPI 2022 out of scope. Nothing to code.
+2. A country the index does not cover gets no row (PHDI 2024: 38 countries).
+3. A publisher imputation at the score stage on an empty raw cell is a declared estimate (EPI 2026: 2 cells, G to D).
+4. Two columns on carried-forward values, and five columns on the country's series read by the Index Data Audit page.
+5. Six more editions: HDI 2024, PHDI 2024, SDG Index 2023, 2024 and 2025, EPI 2026.
+
+On the six editions of Batch 8, the expected tables are identical to those of Batch 8 on every Batch 8 column. The acceptance folder has twelve expected tables, edge cases and check_outputs.py. All 48 input files are listed with their Drive id and SHA-256, and are shared with your account.
+-----------------------------------------
+Sun 12/6/2026 9:52 PM
+
+Dear Alfonso,
+
+One addition to my email on Batch 9.
+
+The historical files of HDI 2024, PHDI 2024 and SDG Index 2023, 2024, 2025 and 2026 will be replaced by series collected from the original international agencies. When they are, a later batch will give new expected tables for these editions. The rules you code do not change, and the other editions are not affected.
+
+Best regards,
+Nathalie
+---------------------------------------------------------------------
+Wed 12/9/2026 12:43 AM
+
+Dear Alfonso,
+
+ 
+
+Batch 9 release 1.1 replaces release 1.0 of 6 December. It is in the Batch 9 folder: DQP_Batch9_release1.1_2026-12-08.zip. Section 9 of the specification lists what changed; in short:
+
+ 
+
+New historical input files. Our earlier writing step stored some numbers of the historical files with 16 significant digits instead of 17, so a few numbers differed from their source in the last binary digit. The files have been rewritten with the exact numbers of their source. For the editions of this batch, the historical files of EGDI 2024, WPS 2025, GII 2026, HDI 2024, HDI 2025, PHDI 2024, SDG Index 2023 and EPI 2026 have new Drive ids. They are listed with their SHA-256 in acceptance/expected_inputs.csv (manifest 2026-12-08b). Please read the historical files by these ids. In the expected tables, only latest_value_at_source and closest_value_at_source change, in their last digit, well within the tolerance of check_outputs.py. No category, match or year changes.
+ 
+
+Section 5, carried-forward values. carried_since now compares two figures of the source after rounding both to 15 significant digits (in Python: float('%.15G' % a) == float('%.15G' % b)), instead of exact equality. Example: WPS 2025, KPI 1581, Belarus holds 56 for 2023 and 56.00000000000001 for 2024; these are the same figure. Effect: WPS 2025 has 431 carried-forward values instead of 430. Edge case carried_15_digits.
+ 
+
+Announced for Batch 10: a column source_carried_since on category C rows. It is the year from which the source repeats its latest figure, without a gap, and it fills note N1 of the page. Batch 10 will give its expected values.
+ 
+
+If you have already coded part of release 1.0, the changes are limited to the input ids and one comparison. As usual, please send your critical review with your outputs.
+
+ 
+
+Best regards,
+
+Nathalie
