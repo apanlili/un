@@ -120,8 +120,16 @@ the eight ids of decision 1.
       rows of 08b of the scratch manifest and the ODPI 2022 `source_metadata` row; no TEST 2026 row. The manifest before
       is kept as `manifest_08b.csv` (the first 109 rows are byte-identical). `--list` exits 0 for v1.3 to v1.9 (v1.9:
       107 of 108 files readable on G:, missing: WBL2 source questions, as before).
-- [ ] The eight KPI ids of decision 1: on hold by the user's decision (10 Dec), not in the real
-      `approved_provisional_kpi_ids.csv`. Until then the real gate blocks HDI 2024, PHDI 2024, SDG 2023 and 2024.
+- [x] The KPI ids of decision 1 (11 Dec, the user's decision): 7 rows added to the real
+      `approved_provisional_kpi_ids.csv` (`1405_PRE2025` is one row for SDG 2023 and 2024), dated 2026-12-11, noted as
+      approved by us pending the DQP team's answer (critical review point 1). The file before is kept as
+      `approved_provisional_kpi_ids_batch8.csv`. `--gate-only` (outputs in the scratchpad): HDI 2024, PHDI 2024,
+      SDI 2023 and SDI 2024 -> PASS.
+- [x] Real run of the four (11 Dec, `--all-outputs --index index_1027_2024 index_1031_2024 index_1032_2023
+      index_1032_2024`, exit 0, 4 ok): outputs `*_20261211.xlsx`; PHDI 2024: 38 countries not covered. Carried 350,
+      161, 1,646, 1,722, as in scratch. Real `check_outputs.py` on all twelve editions (`check_outputs.txt` in this
+      folder; workbooks of the 10 Dec v1.9 run for the other eight): RESULT: PASS on 11; WPS 2025 DIFFERENCES, PSE
+      cells only, as before.
 - [x] Real run of v1.9 (10 Dec, `python metadata_v1.9.py --all-outputs`, exit 0): 13 ok, 10 OUT OF SCOPE (ODPI 2022
       among them, as expected), 5 BLOCKED: HDI 2024, PHDI 2024, SDI 2023, SDI 2024 (`KPI_ID_NOT_VALID` on the `_PRE`
       ids, decision 1) and IIAG 2024 (as in Batch 8). Outputs `*_20261210*.xlsx` (16:48 to 18:28; the 10:3x files of
@@ -130,4 +138,4 @@ the eight ids of decision 1.
       Real `check_outputs.py`: RESULT: PASS for EGDI 2024, EPI 2026, GHI 2025, GII 2026, HDI 2025, SDI 2025, SDI 2026;
       WPS 2025 DIFFERENCES, the same Palestine cells as in scratch (output identical to the scratch check).
 - [x] Commit (10 Dec).
-- [ ] Reply with the critical review and the date.
+- [ ] Reply with the critical review and the date: draft in `reply.txt` (11 Dec), date to fill, attach `check_outputs.txt`.

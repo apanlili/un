@@ -1,0 +1,340 @@
+== HDI_2025 : Metadata_Automation_index_1027_2025_20261210.xlsx
+records expected 772; in both 772; expected only 0; output only 0
+match: 772 of 772 agree
+page_category: 772 of 772 agree
+b_reason: 772 of 772 agree
+kpi_not_reconciled: 772 of 772 agree
+kpi_no_series: 772 of 772 agree
+note_ids: 772 of 772 agree
+declared: 772 of 772 agree
+carried_forward: 772 of 772 agree
+later_at_source: 772 of 772 agree
+floor_year: 772 of 772 agree
+recent_from: 772 of 772 agree
+published_value: 772 of 772 agree
+year_ref: 772 of 772 agree
+carried_since: 772 of 772 agree
+first_year_at_source: 772 of 772 agree
+closest_year_at_source: 772 of 772 agree
+latest_value_at_source: 772 of 772 agree
+closest_value_at_source: 772 of 772 agree
+year used (every cell; empty where none is expected): 772 of 772 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== GHI_2025 : Metadata_Automation_index_1050_20261210_2.xlsx
+records expected 492; in both 492; expected only 0; output only 0
+match: 492 of 492 agree
+page_category: 492 of 492 agree
+b_reason: 492 of 492 agree
+kpi_not_reconciled: 492 of 492 agree
+kpi_no_series: 492 of 492 agree
+note_ids: 492 of 492 agree
+declared: 492 of 492 agree
+carried_forward: 492 of 492 agree
+later_at_source: 492 of 492 agree
+floor_year: 492 of 492 agree
+recent_from: 492 of 492 agree
+published_value: 492 of 492 agree
+year_ref: 492 of 492 agree
+carried_since: 492 of 492 agree
+first_year_at_source: 492 of 492 agree
+closest_year_at_source: 492 of 492 agree
+latest_value_at_source: 492 of 492 agree
+closest_value_at_source: 492 of 492 agree
+year used (every cell; empty where none is expected): 492 of 492 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== SDI_2026 : Metadata_Automation_index_1032_2026_20261210.xlsx
+records expected 17069; in both 17069; expected only 0; output only 0
+match: 17069 of 17069 agree
+page_category: 17069 of 17069 agree
+b_reason: 17069 of 17069 agree
+kpi_not_reconciled: 17069 of 17069 agree
+kpi_no_series: 17069 of 17069 agree
+note_ids: 17069 of 17069 agree
+declared: 17069 of 17069 agree
+carried_forward: 17069 of 17069 agree
+later_at_source: 17069 of 17069 agree
+floor_year: 17069 of 17069 agree
+recent_from: 17069 of 17069 agree
+published_value: 17069 of 17069 agree
+year_ref: 17069 of 17069 agree
+carried_since: 17069 of 17069 agree
+first_year_at_source: 17069 of 17069 agree
+closest_year_at_source: 17069 of 17069 agree
+latest_value_at_source: 17069 of 17069 agree
+closest_value_at_source: 17069 of 17069 agree
+year used (every cell; empty where none is expected): 17069 of 17069 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== EGDI_2024 : Metadata_Automation_index_9_20261210_2.xlsx
+records expected 2895; in both 2895; expected only 0; output only 0
+match: 2895 of 2895 agree
+page_category: 2895 of 2895 agree
+b_reason: 2895 of 2895 agree
+kpi_not_reconciled: 2895 of 2895 agree
+kpi_no_series: 2895 of 2895 agree
+note_ids: 2895 of 2895 agree
+declared: 2895 of 2895 agree
+carried_forward: 2895 of 2895 agree
+later_at_source: 2895 of 2895 agree
+floor_year: 2895 of 2895 agree
+recent_from: 2895 of 2895 agree
+published_value: 2895 of 2895 agree
+year_ref: 2895 of 2895 agree
+carried_since: 2895 of 2895 agree
+first_year_at_source: 2895 of 2895 agree
+closest_year_at_source: 2895 of 2895 agree
+latest_value_at_source: 2895 of 2895 agree
+closest_value_at_source: 2895 of 2895 agree
+year used (every cell; empty where none is expected): 2895 of 2895 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== WPS_2025 : Metadata_Automation_index_1022_20261210_2.xlsx
+records expected 2353; in both 2353; expected only 0; output only 0
+match: 2351 of 2353 agree
+ KPI ISO  index_value year_used match match_output
+1115 PSE    25.927657            none    identical
+1581 PSE    56.000000            none    identical
+page_category: 2351 of 2353 agree
+ KPI ISO  index_value year_used page_category page_category_output
+1115 PSE    25.927657                       D                    A
+1581 PSE    56.000000                       D                    B
+b_reason: 2352 of 2353 agree
+ KPI ISO  index_value year_used b_reason b_reason_output
+1581 PSE         56.0                             behind
+kpi_not_reconciled: 2353 of 2353 agree
+kpi_no_series: 2353 of 2353 agree
+note_ids: 2353 of 2353 agree
+declared: 2353 of 2353 agree
+carried_forward: 2353 of 2353 agree
+later_at_source: 2352 of 2353 agree
+ KPI ISO  index_value year_used later_at_source later_at_source_output
+1581 PSE         56.0                                              yes
+floor_year: 2353 of 2353 agree
+recent_from: 2353 of 2353 agree
+published_value: 2353 of 2353 agree
+year_ref: 2351 of 2353 agree
+ KPI ISO  index_value year_ref year_ref_output
+1115 PSE    25.927657                     2021
+1581 PSE    56.000000                     2017
+carried_since: 2353 of 2353 agree
+first_year_at_source: 2348 of 2353 agree
+ KPI ISO  index_value first_year_at_source first_year_at_source_output
+1115 PSE    25.927657                                             2011
+1117 PSE    94.000000                                             2017
+1581 PSE    56.000000                                             2017
+1582 PSE     1.120240                                             2017
+1583 PSE   100.000000                                             2017
+closest_year_at_source: 2348 of 2353 agree
+ KPI ISO  index_value closest_year_at_source closest_year_at_source_output
+1115 PSE    25.927657                                                 2021
+1117 PSE    94.000000                                                 2023
+1581 PSE    56.000000                                                 2017
+1582 PSE     1.120240                                                 2021
+1583 PSE   100.000000                                                 2019
+latest_value_at_source: 2348 of 2353 agree
+ KPI ISO  index_value latest_value_at_source latest_value_at_source_output
+1115 PSE    25.927657                                                25.93
+1117 PSE    94.000000                                                   87
+1581 PSE    56.000000                                                   67
+1582 PSE     1.120240                                             0.646236
+1583 PSE   100.000000                                            106.90516
+closest_value_at_source: 2348 of 2353 agree
+ KPI ISO  index_value closest_value_at_source closest_value_at_source_output
+1115 PSE    25.927657                                                  25.93
+1117 PSE    94.000000                                                     87
+1581 PSE    56.000000                                                   56.0
+1582 PSE     1.120240                                               0.730827
+1583 PSE   100.000000                                              103.16625
+year used (every cell; empty where none is expected): 2351 of 2353 agree
+ KPI ISO page_category year_used year_inferred
+1115 PSE             D                    2021
+1581 PSE             D                    2017
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: DIFFERENCES
+
+== GII_2026 : Metadata_Automation_index_7_20261210_2.xlsx
+records expected 10981; in both 10981; expected only 0; output only 0
+match: 10981 of 10981 agree
+page_category: 10981 of 10981 agree
+b_reason: 10981 of 10981 agree
+kpi_not_reconciled: 10981 of 10981 agree
+kpi_no_series: 10981 of 10981 agree
+note_ids: 10981 of 10981 agree
+declared: 10981 of 10981 agree
+carried_forward: 10981 of 10981 agree
+later_at_source: 10981 of 10981 agree
+floor_year: 10981 of 10981 agree
+recent_from: 10981 of 10981 agree
+published_value: 10981 of 10981 agree
+year_ref: 10981 of 10981 agree
+carried_since: 10981 of 10981 agree
+first_year_at_source: 10981 of 10981 agree
+closest_year_at_source: 10981 of 10981 agree
+latest_value_at_source: 10981 of 10981 agree
+closest_value_at_source: 10981 of 10981 agree
+year used (every cell; empty where none is expected): 10981 of 10981 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== HDI_2024 : Metadata_Automation_index_1027_2024_20261211.xlsx
+records expected 772; in both 772; expected only 0; output only 0
+match: 772 of 772 agree
+page_category: 772 of 772 agree
+b_reason: 772 of 772 agree
+kpi_not_reconciled: 772 of 772 agree
+kpi_no_series: 772 of 772 agree
+note_ids: 772 of 772 agree
+declared: 772 of 772 agree
+carried_forward: 772 of 772 agree
+later_at_source: 772 of 772 agree
+floor_year: 772 of 772 agree
+recent_from: 772 of 772 agree
+published_value: 772 of 772 agree
+year_ref: 772 of 772 agree
+carried_since: 772 of 772 agree
+first_year_at_source: 772 of 772 agree
+closest_year_at_source: 772 of 772 agree
+latest_value_at_source: 772 of 772 agree
+closest_value_at_source: 772 of 772 agree
+year used (every cell; empty where none is expected): 772 of 772 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== PHDI_2024 : Metadata_Automation_index_1031_2024_20261211.xlsx
+records expected 462; in both 462; expected only 0; output only 0
+match: 462 of 462 agree
+page_category: 462 of 462 agree
+b_reason: 462 of 462 agree
+kpi_not_reconciled: 462 of 462 agree
+kpi_no_series: 462 of 462 agree
+note_ids: 462 of 462 agree
+declared: 462 of 462 agree
+carried_forward: 462 of 462 agree
+later_at_source: 462 of 462 agree
+floor_year: 462 of 462 agree
+recent_from: 462 of 462 agree
+published_value: 462 of 462 agree
+year_ref: 462 of 462 agree
+carried_since: 462 of 462 agree
+first_year_at_source: 462 of 462 agree
+closest_year_at_source: 462 of 462 agree
+latest_value_at_source: 462 of 462 agree
+closest_value_at_source: 462 of 462 agree
+year used (every cell; empty where none is expected): 462 of 462 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== SDI_2023 : Metadata_Automation_index_1032_2023_20261211.xlsx
+records expected 16268; in both 16268; expected only 0; output only 0
+match: 16268 of 16268 agree
+page_category: 16268 of 16268 agree
+b_reason: 16268 of 16268 agree
+kpi_not_reconciled: 16268 of 16268 agree
+kpi_no_series: 16268 of 16268 agree
+note_ids: 16268 of 16268 agree
+declared: 16268 of 16268 agree
+carried_forward: 16268 of 16268 agree
+later_at_source: 16268 of 16268 agree
+floor_year: 16268 of 16268 agree
+recent_from: 16268 of 16268 agree
+published_value: 16268 of 16268 agree
+year_ref: 16268 of 16268 agree
+carried_since: 16268 of 16268 agree
+first_year_at_source: 16268 of 16268 agree
+closest_year_at_source: 16268 of 16268 agree
+latest_value_at_source: 16268 of 16268 agree
+closest_value_at_source: 16268 of 16268 agree
+year used (every cell; empty where none is expected): 16268 of 16268 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== SDI_2024 : Metadata_Automation_index_1032_2024_20261211.xlsx
+records expected 16533; in both 16533; expected only 0; output only 0
+match: 16533 of 16533 agree
+page_category: 16533 of 16533 agree
+b_reason: 16533 of 16533 agree
+kpi_not_reconciled: 16533 of 16533 agree
+kpi_no_series: 16533 of 16533 agree
+note_ids: 16533 of 16533 agree
+declared: 16533 of 16533 agree
+carried_forward: 16533 of 16533 agree
+later_at_source: 16533 of 16533 agree
+floor_year: 16533 of 16533 agree
+recent_from: 16533 of 16533 agree
+published_value: 16533 of 16533 agree
+year_ref: 16533 of 16533 agree
+carried_since: 16533 of 16533 agree
+first_year_at_source: 16533 of 16533 agree
+closest_year_at_source: 16533 of 16533 agree
+latest_value_at_source: 16533 of 16533 agree
+closest_value_at_source: 16533 of 16533 agree
+year used (every cell; empty where none is expected): 16533 of 16533 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== SDI_2025 : Metadata_Automation_index_1032_2025_20261210.xlsx
+records expected 17034; in both 17034; expected only 0; output only 0
+match: 17034 of 17034 agree
+page_category: 17034 of 17034 agree
+b_reason: 17034 of 17034 agree
+kpi_not_reconciled: 17034 of 17034 agree
+kpi_no_series: 17034 of 17034 agree
+note_ids: 17034 of 17034 agree
+declared: 17034 of 17034 agree
+carried_forward: 17034 of 17034 agree
+later_at_source: 17034 of 17034 agree
+floor_year: 17034 of 17034 agree
+recent_from: 17034 of 17034 agree
+published_value: 17034 of 17034 agree
+year_ref: 17034 of 17034 agree
+carried_since: 17034 of 17034 agree
+first_year_at_source: 17034 of 17034 agree
+closest_year_at_source: 17034 of 17034 agree
+latest_value_at_source: 17034 of 17034 agree
+closest_value_at_source: 17034 of 17034 agree
+year used (every cell; empty where none is expected): 17034 of 17034 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+== EPI_2026 : Metadata_Automation_index_1034_20261210.xlsx
+records expected 8319; in both 8319; expected only 0; output only 0
+match: 8319 of 8319 agree
+page_category: 8319 of 8319 agree
+b_reason: 8319 of 8319 agree
+kpi_not_reconciled: 8319 of 8319 agree
+kpi_no_series: 8319 of 8319 agree
+note_ids: 8319 of 8319 agree
+declared: 8319 of 8319 agree
+carried_forward: 8319 of 8319 agree
+later_at_source: 8319 of 8319 agree
+floor_year: 8319 of 8319 agree
+recent_from: 8319 of 8319 agree
+published_value: 8319 of 8319 agree
+year_ref: 8319 of 8319 agree
+carried_since: 8319 of 8319 agree
+first_year_at_source: 8319 of 8319 agree
+closest_year_at_source: 8319 of 8319 agree
+latest_value_at_source: 8319 of 8319 agree
+closest_value_at_source: 8319 of 8319 agree
+year used (every cell; empty where none is expected): 8319 of 8319 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
