@@ -9,7 +9,7 @@ builds it (check_audit_page.as_shown) against the test case of 8 Dec (sheet Expe
 Example page: Lebanon, GII 2026 (default; all six boxes; reference page lebanon-gii.html of 30 Nov, no test case), or
 any other with --iso, --case and --refpage zip, e.g. Somalia, EGDI 2024 (test case 1) -> page_wiring_egdi.html.
 BTI 2026 for the score-only notice. A section the example page does not show keeps its title and why.
-The same sections, arrows and open points are written to page_wiring.xlsx, a checklist.
+The same sections and arrows are written to page_wiring.xlsx, a checklist.
 
 Usage:  python make_guide.py [--audit <v2 workbook>] [--notice <v2 workbook of a score-only edition>] [--out <html>]
                              [--xlsx <checklist>] [--iso ISO --case ISO_INDEX_EDITION --refpage <html>|zip] [--title T]
@@ -831,7 +831,6 @@ class Guide:
                       for c, t, r in self.checks if r != 'equal')
         start = ''.join(f'<li>{x}</li>' for x in START)
         chart = ''.join(f'<li><b>{esc(a)}</b>: {esc(b)}</li>' for a, b in STYLES)
-        opens = ''.join(f'<li><b>{esc(a)}</b>. {esc(b)}</li>' for a, b in OPEN_POINTS)
         head = f'''<div class="wrap">
 <header class="top">
   <div class="eyebrow">Index Data Audit page · guide for the developer</div>
@@ -842,7 +841,6 @@ class Guide:
     <section class="card" id="start"><h2>Reading the workbook</h2><ol>{start}</ol></section>
     <section class="card" id="numbers"><h2>Styles and the small chart</h2><ul>{chart}</ul></section>
   </div>
-  <details class="card open" id="open"><summary><b>Open points waiting on the DQP ({len(OPEN_POINTS)})</b></summary><ol>{opens}</ol></details>
   <nav class="nav" aria-label="Sections">{nav}</nav>
 </header>'''
         checks = (f'<details class="panel" id="checks"><summary><b>How this guide was checked</b> ({ok} of '
@@ -861,7 +859,7 @@ class Guide:
                 f'<style>{CSS}{CSS_ADD}</style>\n</head>\n<body>\n{body}\n<script>\n{JS}</script>\n</body>\n</html>\n')
 
     def write_xlsx(self, path):
-        """page_wiring.xlsx: the sections and their sheets, the arrows, the open points, with a column Done."""
+        """page_wiring.xlsx: the sections and their sheets, the arrows, with a column Done."""
         wb = openpyxl.Workbook()
         wb.remove(wb.active)
         bold, fill_ = Font(bold=True), PatternFill('solid', fgColor='EEF1EC')
@@ -891,8 +889,6 @@ class Guide:
                for p in self.panels for w in p.wires], [30, 5, 26, 28, 80, 30, 7])
         sheet('Not in the data map', ['Workbook column', 'What it is'], NOT_IN_MAP, [44, 110])
         sheet('Styles', ['Item', 'How'], STYLES, [26, 100])
-        sheet('Open points', ['#', 'Point', 'Meanwhile'], [(i, a, b) for i, (a, b) in enumerate(OPEN_POINTS, 1)],
-              [5, 26, 100])
         wb.save(path)
 
 
@@ -934,18 +930,6 @@ STYLES = [
     ('Page texts place', 'main bold; violet and note_violet violet; note_grey grey; meta small.'),
     ('Tables', 'kind pillar: one cell across the table; bold = yes: the row in bold.'),
     ('Arabic page', 'right to left, the platform\'s rule; the same sheets, lang = ar.'),
-]
-OPEN_POINTS = [
-    ('Arabic names', 'Arabic cells stay empty while the reference inputs have no Arabic for the country, the index, '
-     'the groups or the pillars. Meanwhile: to agree with the DQP (the English, or nothing).'),
-    ('Notices in the selector', 'Countries of a notice workbook are the 21 ESCWA members. Which countries list a '
-     'score-only index is to be confirmed.'),
-    ('T9 first header', 'The texts file says "Countries"; the plan page shows "Share of the {N} {index} indicators in '
-     'each category (%)". Follow the texts file until the DQP sends one wording.'),
-    ('Scale in SO3', 'The plan page writes "from 1 to 10"; Edition.score_scale gives the full scale "from 1 to 10 '
-     '(10 best, 1 worst)".'),
-    ('Pillar names', 'Written as in the Clean metadata ("SDG16- Peace, ..."); the plan pages show "Goal 16: ...".'),
-    ('Y3, N1', 'Not shown: no field in the release yet.'),
 ]
 
 

@@ -252,10 +252,9 @@ and source type stay empty until the UCE files them.
 2. The display list of source organisations, with its Arabic (UCE, then DQP).
 3. KPI 1118: the combined series (DQP).
 4. Y3: whether the DQP will add a rule and a field.
-5. The seven open points of the guide (its card "Open points"; four of them are listed above).
+5. The open points once listed in the guide (card and sheet "Open points" removed 14 Dec; four are listed above).
 6. The DQP to confirm the 11 rows of `indices_draft.xlsx` and give their Arabic.
-7. Notice workbooks have no country list: which countries list a score-only index in the selector (guide, open
-   point 6; meanwhile wherever ISPAR lists the index).
+7. Notice workbooks have no country list: which countries list a score-only index in the selector (meanwhile wherever ISPAR lists the index).
 8. DARE 2020, EPART 2024, WBL2 2026, WJP 2025 and WPF 2026 are out of scope but not tagged score-only, so they get
    no workbook: greyed out, a notice, or left out of the selector?
 9. `international_source` is written as the UCE files write it, so one organisation can appear in several ways
