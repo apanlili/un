@@ -1,0 +1,40 @@
+Dear Alfonso,
+
+ 
+
+The page is now very different from the end-of-November mock-up, so I have prepared instructions that start from zero and assume nothing from that mock-up. Very little text on the page is static beyond the title: almost every sentence is chosen by a rule and carries values filled in from the data.
+
+ 
+
+Everything is in one Drive folder (link below). Please start with the note, section 3, which builds the page in twelve steps. Each step names the files and the text codes it uses. The files:
+
+ 
+
+Note for the team (Index_Data_Audit_page_note_for_the_platform_team_2026-12-08d): the twelve steps, then where each input comes from, and the changes since the mock-up marked line by line against the mock-up you have.
+Page plan (PDF): nine real pages with every text outlined in red and labelled with its code. These are the same codes as in the Word file sent to the translators, so any text can be followed from the page to its English, its Arabic and its rule.
+Data map (Excel), the file Abdel asked for. For every element of the page it says whether it is fixed text, text shown only under a condition, text with values filled in, or a value, and it gives the file and column each value comes from. It also defines every placeholder ({country}, {n}, {year} and so on).
+Texts file (Excel and JSON): the 122 texts of the page, one row per code, in English and in Arabic as returned by the translators.
+Reference inputs in English and Arabic (Excel): the names the page needs that are not in the data release. These are countries, indices, comparison groups, source organisations, index-level fields and the date. For each name, the file says where its Arabic comes from. Index and group names went to the translators with the platform texts on 30 November. When their Arabic comes back, a small program copies it into this file by row identifier, and you only reload the file: nothing changes in the page code.
+Test cases and reference pages: what each of the nine plan pages must show, box counts and texts in order, and the same pages as HTML to open next to yours.
+Where each data field is in the release: Batch 8 release 1.1, and the five new fields in Batch 9 release 1.0, which you received on 6 December.
+ 
+
+One point I would ask you, as the supervisor of this work, to watch closely. No sentence, title or label should be typed into the page code. Everything is read from the texts file and the reference inputs by its code, and the program only chooses the code and fills in the values (step 2 of the note). The risk is that the team copies the wording from the old mock-up into the code. It would look faster at first. But every wording change and every new translation would then mean changing the program, and the Arabic page would have to be rebuilt separately and would drift from the English one. Built from the files, the English and Arabic pages come from the same program, and an update means replacing a file. Please make this a check in your review of the team's code.
+
+ 
+
+Good news for you, my friend: your Secret Santa 😊 is back with the texts and names which are ready in both languages, and the note explains right-to-left and the plural forms.
+
+ 
+
+We can meet anytime if you or the team need further explanation or feedback.
+
+ 
+
+Folder: https://www.google.com/url?q=https://drive.google.com/drive/folders/1ngYNaYsluFlORjl00RzcHhNyqCYVowcu&source=gmail&ust=1796816161113000&sa=E
+
+ 
+
+Best,
+
+Nathalie

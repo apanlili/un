@@ -1,0 +1,18 @@
+Dear Alfonso,
+
+Thank you for your message, for the country groups from Abdel, and for filing the downloads on Drive.
+
+1. Final mock-up. Yes: the pages of 30 November 2026 in the attached package are the reference for the structure, the logic and the English texts (Somalia EGDI, GHI, SDG Index and WPS pages, the BTI notice page, a Lebanon page, and the labels on the nature of the data). If your copy of a page is older than 30 November, please use these. Two items of the mock-up are not to be reproduced: the banner "Mock-up for discussion" and the audit date written in the page; on the platform the date is that of the data the page reads.
+
+2. Data mapping. As the DQP told you, map the data to the outputs of DQP Batch 8 release 1.1; the pages and the technical note show where each column appears. The file page_columns_in_Batch8_release1.1.csv in the package gives, for every column the page reads, the file and column of release 1.1 where you find it, checked row by row on the data:
+- 14 columns are in the release with the same values; the reference years and their shares are in expected_kpi_review.csv (y1, y1_pct, y2, y2_pct);
+- five columns that the page shows are not yet in the release (the latest figure at the source, the year and value of the closest source figure, whether a more recent figure exists, and the first year of a short series). The DQP will add them to the batch for the page;
+- the indicator label is read from the calculation metadata.
+The technical note (sections 2 to 4) and the data dictionary give the rest: logic, rendering, types and allowed values.
+
+3. What will still change. Three points only change the content of cells that the page reads, so they need no change in your code or layout: the indicator labels (read them from the metadata, which the UCE is correcting), the Arabic texts (the Arabic column of the page texts file, same text IDs and placeholders as the English), and the WPS 2025 rows of indicator 1118 (read like any other row). One point may touch the layout: the year shown for an edition. If we show both the year in the title and the publication date, the edition line will have one more field. Please build that line so that it can take a second field; I will confirm the decision before you build it.
+
+4. Country groups. Please do not use the platform list as it is for the comparison rows of the page. Compared with our shared list of groups and with the World Bank income classification for fiscal year 2027, it places the Syrian Arab Republic in the Arab least developed countries instead of the Mashreq (Somalia's comparison would count 7 countries instead of 6), 23 countries are in an income group that differs from the World Bank's current one, and two codes are not standard (MK for North Macedonia, KSV for Kosovo). The details and the files are in the package. For the page, please read the groups from the shared list country_groups.csv. We are setting it up as a maintained reference, updated at each release of its sources, like the country codes; I will write to you when it is ready.
+
+With many thanks and best regards,
+Nathalie

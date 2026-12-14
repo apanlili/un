@@ -1,0 +1,25 @@
+Hi Alfonso,
+
+Thanks for the update. Revisiting and simplifying the codebase is a good idea. Four points before you start, so that the rework and the data mapping rest on the right inputs.
+
+1. Files in force. Please run everything on the shared manifest of 8 December, shared_manifest_2026-12-08b.csv (Drive id 1HREf-aEtxMR4EIlOdiUQzETnhzoeHvJ6, 912 rows).
+- The gate package of 28 November carries its own file list, current23_manifest.csv, dated 16 November.
+- 15 of its 46 raw and historical file rows now point to older files.
+- Your gate status of 11 December names 7 files that are no longer in force. Several of them are historical files that were repaired on 8 December for a precision defect.
+- Could you confirm which list your runs read? In the reworked code, please read the manifest in force rather than a packaged copy, and record in each run log which manifest was used.
+
+2. Rework without changing results. Please run the acceptance tests of the Batch 9 release 1.1 specification before and after the rework, and send me both logs. They should be identical. This gives us the evidence that the simplified code produces the same outputs. Please also confirm that you work from release 1.1 (8 December), so that release 1.0 can be removed.
+
+3. Note N1 ("the source reports the same figure since..."). Please do not map N1 to the field source_carried_since for now.
+- The definition in section 9 of the Batch 9 release 1.1 specification selects the wrong rows: it follows an internal grouping, not the category shown on the page.
+- The corrected definition will come with the Batch 10 specification.
+
+4. Data mapping sheet and guide. The fields shown on the page and their sources are defined in the page data map of 8 December, Index_Data_Audit_page_data_map_2026-12-08e.xlsx (Drive id 1VtGReCBb3Od3ytbc-GUzmMGFQAdTJgdF).
+- Please build your mapping sheet and the guide for the web and platform team from that file, citing its row ids, so that we keep a single reference for the page.
+- Where your mapping needs a field that the data map does not have, please list it and send it to me rather than adding it.
+- Could you send me a first version of the mapping sheet before you share it with the platform team?
+
+Could you tell me by when you expect the rework and the mapping sheet?
+
+Many thanks,
+Nathalie

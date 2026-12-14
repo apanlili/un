@@ -1,0 +1,6 @@
+code,before,after,reason
+B1,دقيقة وآنيةتتطابق,دقيقة وآنية[line break]تتطابق,line break restored between the box title and its line
+C10a,{pillar 1},{pillar1},placeholder name corrected (no space)
+C10a,{pillar 2},{pillar2},placeholder name corrected (no space)
+C10, في ركيزة, منها في ركيزة,"«منها» put back, as in the CSS file of 4 Dec and in C10a"
+C10a,) و,)، و,"comma put back, as in the CSS file of 4 Dec"

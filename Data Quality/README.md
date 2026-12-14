@@ -97,12 +97,24 @@ Rules: `Changes/Batch_9/DQP_Batch9_release1.1_2026-12-08/SPECIFICATION.md`. Code
 - **The country's series** (after the factor): `first_year_at_source`, `latest_value_at_source`, `closest_value_at_source` / `closest_year_at_source` (the figure nearest the index value; on a tie the more recent year), `later_at_source` (yes when the source has a figure after the year used of an A or B cell).
 - These columns are at the end of the `Metadata_automated` sheet. They change no category or count.
 
+### Index Data Audit page (data for the platform team, 11 Dec 2026, updated 14 Dec)
+
+Package: `Changes/Index Profile data changes/Index_Data_Audit latest update` (notes and decisions in its `notes.md`). Code: `utils/audit_page.py`. Check: `Changes/Index Profile data changes/check_audit_page.py`.
+
+- **Output:** `Profile_Input_ISPAR_v2_<index>.xlsx`, one per index edition, in the ISPAR input folder (script `--ispar` or `--all-outputs`; notebook cells "Country Profile Input into ISPAR v2"). No date in the name; replaced each run.
+- **What it holds: only what changes** (14 Dec, later). The texts the rules choose or build (`Page texts`: conclusion, line F6, box 2 explanation, notes of each box), the table cells (`Box tables`, `Recent`, `Years`, `Pillars`, `Compare`), the structure tree (`Tree`: nodes and indicators with `parent_ID` and `box`; the page counts S1b), and the names and counts the page's templates take (`Countries`: `country`, `country_in_text` and the box counts; `Edition`: index names, years, date, notice fields). Fixed texts (box titles and lines, captions, links, legend, foot, table headers, labels) and templates ("How {country} compares", "Show the {n} indicators" ...) are the web team's, from the texts file by code. Tables have no header row: column cN is the Nth title of the table's header code (T1-T9), the small chart in `chart_*`; `label_code` beside the indicator name, `note` under it. The web team filters by `ISO` and `lang` (en, ar) and sorts by `order`. `Cells` (release values) is kept for the checks only; `Columns` describes every column. Built by `utils/audit_view.py` from the data sheets of `utils/audit_page.py` (which are not written).
+- **Texts and names:** every wording is read from the texts file of the package by its code, and the codes are chosen by the rules of the data map (`utils/audit_view.py`, conclusion in `utils/audit_texts.py`); names from the reference inputs. English numbers in words from one to twenty in sentences; Arabic in figures, its form (one, two, three to ten, eleven and more) chosen by content. An Arabic cell stays empty while a name in it has no Arabic. A change of wording or of a name reaches the page at the next run.
+- **Score-only editions** (OUT_OF_SCOPE, `score_only` yes, e.g. BTI 2026) get `Read me`, `Columns`, `Edition` (the notice's index names, scale, counts and `score_reason`, which picks its two paragraphs) and `Countries` (the names of the 21 ESCWA members): the page fills the notice templates F1, F2, SO2, SO3 and the two paragraphs from them.
+- **Country groups:** the newest approved `country_groups_<version>.csv` of the UCE (Drive inputs folder, else the copy in the package folder). Its 21 ESCWA member States are also the default requested countries (the Comoros is not a member; `utils/index_files.ESCWA_MEMBERS`, 22 codes, is kept for the older versions).
+- **Check:** `python "Changes/Index Profile data changes/check_audit_page.py" <folder> --release <acceptance folder>` compares the workbooks with the test cases of the package (box counts, and every coded text of the nine plan pages, sheet Expected texts, against the page as the web team builds it: the workbook cells plus the fixed texts and filled templates, `as_shown`), with the release cells files, and checks that every column is described in `Columns` and holds only its allowed values.
+- **Guide for the developer:** `python "Changes/Index Profile data changes/make_guide.py"` writes `page_wiring.html` (Lebanon GII 2026: each section with one example of each kind of row, an arrow from each cell that changes, fixed texts grey with their code, templates with their values wired), each wiring list citing the DQP data map of 8 Dec (column Data map: D01-D24, text codes, fields) and `page_wiring.xlsx` (the same as a checklist, with a sheet "Not in the data map"); with `--iso SOM --case SOM_EGDI_2024 --refpage zip --out page_wiring_egdi.html` the Somalia EGDI 2024 version.
+
 ### Countries
 
 | Script flag | Notebook setting | What it does to the input |
 |---|---|---|
-| `--escwa-only` | `only_escwa_countries = True` | Metadata sheet, summary stats and long data are cut down to the 22 ESCWA members. |
-| `--countries ISO [ISO ...]` | `requested_countries = ['SOM']` | Which countries get coverage checks and country profiles. Default: the 22 ESCWA members. |
+| `--escwa-only` | `only_escwa_countries = True` | Metadata sheet, summary stats and long data are cut down to the 21 ESCWA member States (country groups reference). |
+| `--countries ISO [ISO ...]` | `requested_countries = ['SOM']` | Which countries get coverage checks and country profiles. Default: the 21 ESCWA member States of the country groups reference. |
 | `--country-reference FILE` | `country_reference_file` | Country list used to check ISO codes. Default is in `Reference Data`. |
 | `--no-country-reference` | `use_country_reference = False` | Skip checking codes against the reference. Also turns off ISO fixing. |
 | `--no-iso-fix` | `fix_iso = False` | Keep country codes exactly as they are in the files. Default: alias codes (e.g. `KSV`, `PES`) are changed to the standard code before matching. |
@@ -123,6 +135,7 @@ With manifest inputs, the bounds are looked up by the manifest's vintage code (e
 |---|---|---|
 | (default on) `--no-metadata` to turn off | always | `Metadata_Automation_<index>_<date>.xlsx` |
 | `--ispar` | ISPAR input cell | `Profile_Input_ISPAR_<index>.xlsx` (no date, replaced each run) |
+| `--ispar` | ISPAR v2 cells | `Profile_Input_ISPAR_v2_<index>.xlsx`: data of the Index Data Audit page (no date, replaced each run) |
 | `--profile` | Country profile cell | `Profile_ESCWA_<index>_<date>.xlsx` (needs the template) |
 | `--all-outputs` | — | Same as `--ispar --profile` |
 | `--out FOLDER` | `output_folder` | Put every output in one folder |

@@ -1,0 +1,22 @@
+page_reads,release_file,release_column,rows_compared,rows_equal,status,note
+page_category,expected_<edition>.csv (one row per country and indicator),page_category,34562,34562,"in the release, same values",
+b_reason,expected_<edition>.csv (one row per country and indicator),b_reason,34562,34562,"in the release, same values",
+year_used,expected_<edition>.csv (one row per country and indicator),year_used,34562,34562,"in the release, same values",
+year_ref,expected_<edition>.csv (one row per country and indicator),year_ref,34562,34562,"in the release, same values",
+index_value,expected_<edition>.csv (one row per country and indicator),index_value,34562,34562,"in the release, same values",
+a1_cap_adjusted,expected_<edition>.csv (one row per country and indicator),a1_cap_adjusted,34562,34562,"in the release, same values",
+kpi_not_reconciled,expected_<edition>.csv (one row per country and indicator),kpi_not_reconciled,34562,34562,"in the release, same values",
+latest_year_at_source,expected_<edition>.csv (one row per country and indicator),latest_year_at_source,34562,34562,"in the release, same values",
+years_at_source,expected_<edition>.csv (one row per country and indicator),years_at_source,34562,34562,"in the release, same values",
+short_series,expected_<edition>.csv (one row per country and indicator),short_series,34562,34562,"in the release, same values",
+most_frequent_year,expected_kpi_review.csv (one row per indicator),y1,216,215,"in the release, 215 of 216 rows equal","One indicator differs: WPS 2025 KPI 1118, not reconciled in the release (empty); the page takes its rows from the interim profile (decision of 30 Nov 2026)."
+share_most_frequent,expected_kpi_review.csv (one row per indicator),y1_pct,216,215,"in the release, 215 of 216 rows equal",Same indicator as above (WPS 2025 KPI 1118). The page rounds the share half up to a whole per cent.
+second_year,expected_kpi_review.csv (one row per indicator),y2,216,215,"in the release, 215 of 216 rows equal",Same indicator as above (WPS 2025 KPI 1118). The second year is shown only when it is next to the first.
+share_second,expected_kpi_review.csv (one row per indicator),y2_pct,216,215,"in the release, 215 of 216 rows equal",Same indicator as above (WPS 2025 KPI 1118).
+latest_value_at_source,,,0,0,not in the release,"Value shown in the table ""Figure at the source"". To be added by the DQP to the developer batch for the page."
+closest_year_at_source,,,0,0,not in the release,"Year of the source figure closest to the figure used, shown in the table. To be added by the DQP to the developer batch for the page."
+closest_value_at_source,,,0,0,not in the release,Value of that figure. To be added by the DQP to the developer batch for the page.
+later_at_source,,,0,0,not in the release,Whether the source has a figure more recent than the one used (note under the table). To be added by the DQP to the developer batch for the page.
+first_year_at_source,,,0,0,not in the release,"First year of a short series (note ""short series""). To be added by the DQP to the developer batch for the page."
+estimate_basis,expected_<edition>.csv (one row per country and indicator),declared,0,0,"in the release, other vocabulary (see note)",The page needs only whether the publisher declared the figure an estimate: profile 'declared by the publisher' = release declared 'estimate' (checked on every SDG Index 2026 row: 714 of 714).
+indicator_label,,,0,0,not in the release,"Not in the release (the DQP reference profile copies it from the metadata): on the platform, read the label from the Clean calculation metadata of the edition (sheet indicators)."

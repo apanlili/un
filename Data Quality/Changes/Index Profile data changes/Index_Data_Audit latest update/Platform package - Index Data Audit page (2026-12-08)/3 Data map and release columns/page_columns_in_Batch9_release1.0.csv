@@ -1,0 +1,6 @@
+page_reads,release_file,release_column,editions_compared,rows_compared,rows_equal,status
+latest_value_at_source,"expected_<edition>.csv (one row per country and indicator), Batch 9 release 1.0",latest_value_at_source,EGDI_2024 GHI_2025 GII_2026 HDI_2025 SDI_2026 WPS_2025,34562,34562,"in the release, same values"
+closest_year_at_source,"expected_<edition>.csv (one row per country and indicator), Batch 9 release 1.0",closest_year_at_source,EGDI_2024 GHI_2025 GII_2026 HDI_2025 SDI_2026 WPS_2025,34562,34552,"in the release, 34552 of 34562 rows equal"
+closest_value_at_source,"expected_<edition>.csv (one row per country and indicator), Batch 9 release 1.0",closest_value_at_source,EGDI_2024 GHI_2025 GII_2026 HDI_2025 SDI_2026 WPS_2025,34562,34555,"in the release, 34555 of 34562 rows equal"
+later_at_source,"expected_<edition>.csv (one row per country and indicator), Batch 9 release 1.0",later_at_source,EGDI_2024 GHI_2025 GII_2026 HDI_2025 SDI_2026 WPS_2025,34562,34562,"in the release, same values"
+first_year_at_source,"expected_<edition>.csv (one row per country and indicator), Batch 9 release 1.0",first_year_at_source,EGDI_2024 GHI_2025 GII_2026 HDI_2025 SDI_2026 WPS_2025,34562,34562,"in the release, same values"

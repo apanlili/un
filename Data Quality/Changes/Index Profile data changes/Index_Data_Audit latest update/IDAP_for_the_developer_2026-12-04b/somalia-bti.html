@@ -1,0 +1,84 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><title>Index Data Audit SOM BTI 2026</title><style>
+:root{--navy:#22243a;--ink:#1f2433;--muted:#5d6475;--rule:#dfe2ea;--bg:#f5f6fa;
+--blue:#2f6fb3;--blue-bg:#e6effa;--amber:#b7791f;--amber-bg:#fdf3e1;--red:#b4413a;--red-bg:#fbe9e7;--grey:#8a90a0;--grey-bg:#f0f1f5}
+*{box-sizing:border-box}body{margin:0;font-family:"Segoe UI",Helvetica,Arial,sans-serif;color:var(--ink);background:#fff;font-size:15px}
+.top{background:#17182a;color:#cfd2dc;font-size:13px;padding:6px 44px;display:flex;justify-content:space-between}
+.nav{background:var(--navy);color:#fff;padding:14px 44px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:14px;font-size:19px}.logo b{background:#fff;color:var(--navy);padding:3px 10px;font-size:22px;letter-spacing:1px}
+.nav nav{display:flex;gap:26px;font-size:17px}
+.wrap{padding:22px 44px 40px}
+.watermark{background:#fff6d6;border:1px dashed #c9a227;color:#6b5512;font-size:13px;padding:6px 12px;margin-bottom:14px}
+.head{display:flex;justify-content:space-between;align-items:flex-end;gap:20px}
+.crumb{color:var(--muted);font-size:14px}.head h1{margin:2px 0 0;font-size:30px}
+.sel{display:flex;gap:12px}.sel div{border:1px solid var(--rule);border-radius:6px;padding:7px 12px;min-width:150px;font-size:14px}
+.sel span{display:block;color:var(--muted);font-size:11px;text-transform:uppercase;letter-spacing:.05em}
+.summary{border:1px solid #c9d3e6;border-radius:10px;padding:18px 20px 18px;margin:18px 0 64px;background:#fff;box-shadow:0 1px 3px rgba(20,30,60,.06)}
+.concl{margin:0 0 20px;border-left:6px solid var(--navy);background:#dde7f6;padding:14px 18px;line-height:1.5;border-radius:4px}
+.detailhead{font-size:13px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin:0 0 10px}
+.srcs{border-bottom:1px dotted #7a8195;cursor:help}
+.concl .lbl{font-size:12px;text-transform:uppercase;letter-spacing:.06em;color:var(--muted);margin-bottom:4px}
+.boxes{display:grid;grid-template-columns:repeat(6,1fr);gap:12px}
+.box{border-radius:8px;padding:12px 13px;border:1px solid transparent;min-height:132px}
+.box .t{font-weight:600;font-size:15px;line-height:1.25}.box .n{font-size:30px;font-weight:700;margin:6px 0 2px}
+.box .n small{font-size:13px;font-weight:400;color:var(--muted)}.box .s{font-size:12.5px;color:var(--muted);line-height:1.35}
+.b-blue{background:var(--blue-bg);border-color:#bcd3ee}.b-blue .n{color:var(--blue)}
+.b-amber{background:var(--amber-bg);border-color:#f0d7a6}.b-amber .n{color:var(--amber)}
+.b-red{background:var(--red-bg);border-color:#efc2bd}.b-red .n{color:var(--red)}
+.b-zero{background:#fff;border-color:var(--rule)}.b-zero .n{color:var(--grey)}
+.bar{display:flex;justify-content:flex-end;align-items:center;margin-top:16px;gap:16px}
+.note{font-size:13.5px;color:var(--blue);margin-top:12px}.note b{color:var(--ink)}
+.btn{background:var(--navy);color:#fff;padding:9px 16px;border-radius:6px;font-weight:600;font-size:14px;white-space:nowrap}
+.meta{font-size:12px;color:var(--muted);margin-top:10px}
+h2{font-size:19px;margin:28px 0 8px;display:flex;align-items:center;gap:8px}
+.dot{width:12px;height:12px;border-radius:3px;display:inline-block}
+table{border-collapse:collapse;width:100%;font-size:14px}th{background:var(--bg);text-align:left;font-weight:600;color:#3b4152;padding:8px 10px;border-bottom:1px solid var(--rule)}
+td{padding:8px 10px;border-bottom:1px solid var(--rule);vertical-align:top}td.num{text-align:right;white-space:nowrap}
+.cap{font-size:12.5px;color:var(--muted);margin-top:4px}
+.pos{background:var(--blue-bg);color:var(--blue);font-size:12px;padding:2px 7px;border-radius:10px;white-space:nowrap}
+.expand{color:var(--blue);font-size:13.5px;margin-top:6px}
+.cmp td.c{text-align:center}.cmp th.c{text-align:center}
+.tag{position:absolute;right:-6px;top:-10px;background:#c9a227;color:#fff;font-size:11px;font-weight:700;border-radius:50%;width:20px;height:20px;display:flex;align-items:center;justify-content:center}
+
+.headline{font-size:26px;font-weight:700;line-height:1.35;margin:6px 0 12px;color:var(--navy)}
+.detail{font-size:14px;color:#3b4152;line-height:1.55;max-width:1180px}
+.more{color:var(--blue);font-size:14px}
+.acc{border:1px solid var(--rule);border-radius:8px;margin-top:10px}
+.acc .hd{display:flex;align-items:center;gap:10px;padding:11px 14px;font-weight:600;font-size:16px}
+.acc .hd .chev{color:var(--muted);width:14px}.acc .hd .cnt{color:var(--muted);font-weight:400}
+.acc .bd{padding:0 14px 12px}
+.yb{display:flex;height:14px;width:220px;border-radius:3px;overflow:hidden;background:#eef0f4}
+.yb span{display:block;height:100%}
+.ylab{font-size:12px;color:var(--muted)}
+.legend{font-size:12px;color:var(--muted);margin-top:8px}
+
+tr.ph td{background:#f7f8fb;font-weight:600;color:#2a3042;border-top:1px solid #dfe2ea}
+.tree{font-size:14px}.tn{padding:6px 0;border-bottom:1px solid #eef0f4;display:flex;gap:8px;align-items:center}
+.tn.node{font-weight:600}.tn .chev{color:#8a90a0;width:14px;display:inline-block}
+.tc{margin-left:auto;color:#5d6475;font-weight:400;font-size:13px}.tc b{color:#2f6fb3}
+
+.expl{font-size:14px;color:#1f2430;background:#f7f8fb;border-left:6px solid #c9ced9;border-radius:4px;padding:10px 14px;margin:2px 0 8px;line-height:1.5}
+.expl.neutral{background:#e9edf4;border-left-color:#8a93a6}
+.more{cursor:pointer;color:#2f6fb3;font-size:13.5px;font-weight:600;padding:4px 0 8px;display:flex;gap:6px;align-items:center}.more .chev{width:14px;color:#2f6fb3}.more:hover{text-decoration:underline}
+.full{margin-top:2px}
+
+.tn .mk{width:14px;display:inline-block;color:#2e7d4f;font-weight:700}
+.tn.off{color:#a7acb8}.tn.off .tc{color:#b3b8c3;font-style:italic}
+.tn.node,.acc .hd{cursor:pointer}.tn.node:hover,.acc .hd:hover{background:#f6f8fc}
+.ssn{font-size:12px;color:#7a8091;font-style:italic;margin-top:3px}
+.sel .sw2{display:block;font-size:11px;margin-top:4px;text-transform:none;letter-spacing:0;color:#2f6fb3}.sel .sw2 a{color:#2f6fb3}.sel div:first-child{min-width:260px}
+.stag{background:#efe9f8;color:#5b3f8c;font-size:11.5px;padding:1px 8px;border-radius:9px;margin-left:8px;white-space:nowrap;font-weight:400}
+.srcnote{background:#efe9f8;border-left:6px solid #6a4c9c;color:#2d2240;padding:11px 15px;border-radius:4px;margin:10px 0;line-height:1.5;font-size:14px}
+.srcnote.grey{background:#f1f1f1;border-left-color:#8a8a8a;color:#333}
+.srcnote .lbl{font-size:11.5px;text-transform:uppercase;letter-spacing:.06em;color:#6a4c9c;margin-bottom:3px;font-weight:600}
+.vio{color:#5b3f8c;font-weight:600}
+.imenu{position:relative;display:inline-block}.imenu summary{cursor:pointer;list-style:none}.imenu summary::-webkit-details-marker{display:none}
+.ilist{position:absolute;right:0;top:22px;background:#fff;border:1px solid #cfd6de;border-radius:4px;padding:6px 0;z-index:20;min-width:270px;box-shadow:0 4px 14px rgba(0,0,0,.12);text-transform:none;letter-spacing:0}
+.ilist a{display:block;padding:5px 14px;color:#1d2b3a;text-decoration:none;font-size:14px;font-weight:600}.ilist a:hover{background:#f1f4f7}.ilist a.so{color:#a9b0b8;font-weight:400}.ilist a.cur{background:#e6effa}
+.ilist .hint{font-size:11.5px;color:#7a858e;padding:7px 14px 2px;border-top:1px solid #eee;margin-top:5px;line-height:1.4}
+.sel .ilist div.hint{border:0;border-top:1px solid #eee;border-radius:0;background:none;box-shadow:none;padding:7px 14px 2px;margin:5px 0 0;min-width:0;text-transform:none}
+.sel div.ilist{min-width:300px;width:300px;padding:6px 0}
+.yrs{margin:6px 0 10px;font-size:13px;color:#333}
+
+.yfig{margin:0 0 12px}.yfig svg{display:block;max-width:100%;height:auto}.ycap{font-size:12px;color:#555;margin-top:2px}.yleg{font-size:12px;color:#333;margin-top:4px}.yk{display:inline-block;width:10px;height:10px;margin-right:5px;vertical-align:-1px}
+.spc{white-space:nowrap}.spk{display:block}.spkx{display:flex;justify-content:space-between;width:120px;font-size:10px;color:#8a90a0;line-height:1}.spk0{color:#8a90a0}.tspk{float:right;margin-left:10px}
+</style></head><body><div class="top"><span>ESCWA</span><span>Sign in / Register</span></div><div class="nav"><div class="logo"><b>ISPAR</b>Indices Simulator for Policymakers</div><nav><span>About</span><span>Simulators ▾</span><span>Indices ▾</span><span>Analysis ▾</span><span>Countries</span></nav></div><div class="wrap"><div class="watermark">Mock-up for discussion: page for an index that publishes only scores.</div><div class="head"><div><div class="crumb">Index Data Audit</div><h1>Somalia · Bertelsmann Transformation Index 2026</h1></div><div class="sel"><div><span>Country</span>Somalia ▾</div><div><span>Index</span><details class="imenu"><summary>BTI ▾</summary><div class="ilist"><a href="somalia-egdi.html" class="">EGDI 2024</a><a href="somalia-wps.html" class="">WPS 2025</a><a href="somalia-ghi.html" class="">GHI 2025</a><a href="somalia-sdi.html" class="">SDG Index 2026</a><a href="somalia-bti.html" class="so cur">BTI 2026</a><div class="hint">In grey: indices that publish only scores. Their page explains why they cannot be audited.</div></div></details></div><div><span>Edition</span>2026 ▾</div></div></div><div class="summary"><div class="concl" style="border-left-color:#6a4c9c;background:#efe9f8"><div class="lbl" style="color:#6a4c9c">What this means for Somalia</div><div class="headline">The BTI 2026 publishes only scores, so this audit cannot check the data behind the result of Somalia.</div><div class="detail" style="margin-bottom:12px">For 52 of its 53 indicators, the BTI 2026 publishes a score from 1 to 10, not a measured value. The audit works by comparing the figure used in the index with the series published by the international source. Here the only series is the publisher’s own score, so the two would always match and the comparison would say nothing about the data. For this reason, no categories are shown.</div><div class="detail" style="margin-bottom:12px">Each score is set by experts who assess the country. There is no national figure to produce. What Somalia can do is make sure the public information the experts rely on is complete and current.</div><div class="detail" style="margin-bottom:12px">The index can still show where Somalia is seen to stand, and serve as a cross-check against the country’s own figures. For setting targets or designing programmes, it is best read alongside national data. Where the index matters for national planning, the first step is to ask the publisher for the information it used to score Somalia.</div></div><div class="meta">Audit of 20 November 2026 | <u>How this audit was prepared</u></div></div></div></body></html>

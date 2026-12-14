@@ -287,7 +287,8 @@ def select_index_editions(factory, wanted=None) -> list[dict[str, str]]:
 # ---------------------------------------------------------------------------
 # 5. Batch loop (metadata_v1.9.py, --inputs manifest): b8.run_manifest_batch with the gate of Batch 9
 # ---------------------------------------------------------------------------
-def run_manifest_batch(run_index, args, script_file, version: str, stamp_inputs=None, stamp_options=None) -> int:
+def run_manifest_batch(run_index, args, script_file, version: str, stamp_inputs=None, stamp_options=None,
+                       on_out_of_scope=None) -> int:
     import time
     import traceback
     from datetime import datetime
@@ -350,7 +351,10 @@ def run_manifest_batch(run_index, args, script_file, version: str, stamp_inputs=
         gates.append(gr)
         print_gate(gr)
         if gr.status == b6.OUT_OF_SCOPE:
-            results.append((name, ie['vintage_code'], 'OUT OF SCOPE', b6.scope_note(gr)))
+            detail = b6.scope_note(gr)
+            if on_out_of_scope is not None and not args.gate_only:   # e.g. the score-only notice of the audit page
+                detail += ''.join(f'  {Path(w).name}' for w in (on_out_of_scope(gr, args) or []))
+            results.append((name, ie['vintage_code'], 'OUT OF SCOPE', detail))
             continue
         if not gr.runnable:
             label = {b3.INPUT_NOT_FOUND: 'NOT FOUND', b6.GATE_ERROR: 'FAILED'}.get(gr.status, 'BLOCKED')

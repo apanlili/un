@@ -109,13 +109,23 @@ Examples
 Outputs (per index; <date> = run date, e.g. 20261119; _2, _3 ... for more runs that day)
   Metadata_Automation_<index>_<date>.xlsx    default on   (--no-metadata to turn off)
   Profile_Input_ISPAR_<index>.xlsx           default off  (--ispar; no date, replaced each run)
+  Profile_Input_ISPAR_v2_<index>.xlsx        with --ispar: data of the Index Data Audit page (utils/audit_page.py;
+                                             no date, replaced each run); a score-only edition (OUT_OF_SCOPE,
+                                             score_only yes) gets this workbook with the sheet Edition only
   Profile_ESCWA_<index>_<date>.xlsx          default off  (--profile)
   Gate_Summary_<date>.xlsx                   manifest inputs, one per run (metadata folder)
   Source_Types_<date>.xlsx                   manifest inputs, one per run, beside the gate summary
   DB_Diagnostic_<index>_<date>.xlsx          --db-diagnostic
 Each workbook has a 'Run Info' sheet (run time, version 1.9, input files with Drive ID and SHA-256, scope,
 source fields).
-Out-of-scope index editions write nothing; they are listed in the gate summary.
+Out-of-scope index editions write nothing else; they are listed in the gate summary.
+
+Index Data Audit page (11 Dec 2026; package of 8 Dec 2026, Changes/Index Profile data changes/Index_Data_Audit latest
+update, notes.md there): Profile_Input_ISPAR_v2_<index>.xlsx holds the data the platform reads: the release columns of
+Metadata_automated for every country (same names as expected_<edition>.csv), the reference years of KPI_review, labels
+and structure from the Clean calculation metadata, the source organisation from the UCE source metadata, and the
+comparison groups. No sentence is written (texts file of the page, by code). ESCWA member States: the 21 of the
+maintained country groups reference (country_groups_<version>.csv), in place of the 22 codes of ESCWA_MEMBERS.
 """
 import os
 import re
@@ -129,7 +139,7 @@ import numpy as np
 import pandas as pd
 
 from utils.runner import build_parser, resolve, run_batch, utf8_console
-from utils.index_files import ESCWA_MEMBERS, UCE_VINTAGES
+from utils.index_files import UCE_VINTAGES
 from utils.formatting_functions import (                                         # Batch 2 (moved from utils/batch2.py)
     pct100_columns, profile_quality_summary_table_pct100, prepare_metadata_export_percentages, check_pct100,
     country_presence_audit, print_country_audit, load_country_reference, COUNTRY_REFERENCE_NAME,
@@ -155,13 +165,16 @@ from utils import batch5_functions as b5                                        
 from utils import batch6_functions as b6                                         # Batch 6 (all Batch 6 code)
 from utils import batch8_functions as b8                                         # Batch 8 (all Batch 8 code)
 from utils import batch9_functions as b9                                         # Batch 9 (all Batch 9 code)
+from utils import audit_page as ap                                               # Index Data Audit page
 
 UCE_BOUNDS_CSV_NAME = 'DQP_UCE_Bounds_Extract_v41_2026-11-01.csv'   # read from <data-root>/Reference Data/
 
 # Internal version (Snippet 3): original pipeline 1.0, Batch 1 1.1, Batch 2 1.2, Batch 3 1.3, Batch 4 1.4, Batch 5 1.5, Batch 6 1.6, Batch 7 1.7 (data only), Batch 8 1.8, Batch 9 1.9. Raise it when the code changes.
 VERSION = '1.9'
 
-escwa_members = ESCWA_MEMBERS
+# ESCWA member States: the 21 of the country groups reference (11 Dec 2026; ESCWA_MEMBERS, kept for the older
+# versions, has 22 codes with the Comoros, which is not a member)
+escwa_members = ap.escwa_members()
 
 # Bucket column -> label used in the country profile outputs
 COL_RENAMES = {'A_total'                            : 'Bucket A: Data timely and accurate',
@@ -256,7 +269,8 @@ def load_legacy_inputs(index_name, index_historical_kpi_data_path, index_simulat
 
 def run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args, manifest, uce_vintage,
             comparison_factors=None, blocked_countries=None, gate_sheets=None, write=True, source_types=None,
-            edition_year=None, declarations=None, not_reconciled=(), edition_id=None, not_covered=()):
+            edition_year=None, declarations=None, not_reconciled=(), edition_id=None, not_covered=(),
+            audit=None):
     """Notebook cells 5-26 for one index (the v1.2 engine). Returns (files written, result tables).
 
     Batch 3: comparison_factors {KPI ID: factor} (comparison only), blocked_countries {ISO: [reasons]} (reported as
@@ -267,7 +281,9 @@ def run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args,
     provenance file; None: none read), not_reconciled (KPIs not compared), edition_id (index_id, edition) for the
     KPI_review sheet.
     Batch 9: not_covered (ISO codes the index does not cover; their rows must already be removed) -> reason in the
-    coverage table. Declarations read by b9.read_declarations (score-stage publisher imputation)."""
+    coverage table. Declarations read by b9.read_declarations (score-stage publisher imputation).
+    Index Data Audit page: audit {index_fields, metadata_path, source_path} of the gate (None: legacy inputs, no
+    labels, structure or organisations) for Profile_Input_ISPAR_v2_<index>.xlsx (--ispar)."""
     only_escwa_countries = args.escwa_only
     OUTPUT_SUFFIX = args.suffix
     written = []
@@ -805,6 +821,18 @@ def run_dqp(index_name, simulator_data, historical_kpi_data_long, kpi_key, args,
         )
         written.append(output_path)
 
+        # Index Data Audit page: data for the platform team (utils/audit_page.py; package of 8 Dec 2026)
+        a = audit or {}
+        audit_index_id, audit_edition = edition_id or (index_id, '')
+        audit_sheets = ap.audit_workbook(
+            metadata_automated, kpi_review, country_coverage,
+            index_id=audit_index_id, edition=audit_edition, index_key=uce_vintage or index_name, index_name=index_name,
+            run_time=args.run_time, version=VERSION, run_id=manifest.get('run_id', ''), source_types=source_types,
+            index_fields=a.get('index_fields'), metadata_path=a.get('metadata_path'), source_path=a.get('source_path'),
+            manifest_file=getattr(args, 'data_root', None) and args.data_root / b3.CONFIG_DIRNAME / b3.MANIFEST_CSV)
+        ap.print_summary(audit_sheets)
+        written.append(ap.write_workbook(audit_sheets, args.out_dirs['ispar'], index_name, args.run_time, OUTPUT_SUFFIX))
+
     ########################################
     #### Country profiles (ESCWA) Excel ####
     ########################################
@@ -895,10 +923,24 @@ def run_index(index_name, index_historical_kpi_data_path, index_simulator_data_p
                                uce_vintage=gate.vintage_code, comparison_factors=factors,
                                blocked_countries=blocked, gate_sheets=gate_sheets,
                                source_types=gate.source_types,    # Batch 6
+                               audit=dict(index_fields=gate.index_fields, metadata_path=gate.metadata_path,
+                                          source_path=gate.source_path),   # Index Data Audit page
                                **batch8_inputs(gate))             # Batch 8
     if args.db_diagnostic:
         written += db_diagnostic(index_name, gate, kpi_key, results, args, manifest)
     return written
+
+
+def score_only_notice(gate, args):
+    """Index Data Audit page: a score-only edition (OUT_OF_SCOPE, score_only yes) shows the notice; with --ispar its
+    workbook Profile_Input_ISPAR_v2_<index>.xlsx holds the sheet Edition (index-level fields). Returns the files."""
+    if not args.write_ispar or (gate.index_fields or {}).get('score_only') != 'yes':
+        return []
+    sheets = ap.notice_workbook(index_id=gate.index_id, edition=gate.edition, index_key=gate.vintage_code,
+                                index_name=gate.index_name, run_time=args.run_time, version=VERSION,
+                                index_fields=gate.index_fields, metadata_path=gate.metadata_path,
+                                manifest_file=args.data_root / b3.CONFIG_DIRNAME / b3.MANIFEST_CSV)
+    return [ap.write_workbook(sheets, args.out_dirs['ispar'], gate.index_name, args.run_time, args.suffix)]
 
 
 def batch8_inputs(gate):
@@ -962,7 +1004,8 @@ def main(argv=None):
                    help="Output file name suffix (default: none)")
     g = parser.add_argument_group('batch 2 (country audit and coverage)')
     g.add_argument('--countries', nargs='+', metavar='ISO',
-                   help='Countries to check coverage for and profile (default: the 22 ESCWA members)')
+                   help='Countries to check coverage for and profile (default: the 21 ESCWA member States of the '
+                        'country groups reference)')
     g.add_argument('--country-reference', type=Path, metavar='FILE',
                    help=f"Country reference workbook for the country-code audit and ISO correction "
                         f"(default: <data-root>/Reference Data/{COUNTRY_REFERENCE_NAME})")
@@ -1013,7 +1056,8 @@ def main(argv=None):
 
     if args.inputs == 'legacy':
         return run_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options)
-    return b9.run_manifest_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options)
+    return b9.run_manifest_batch(run_index, args, __file__, VERSION, stamp_inputs, stamp_options,
+                                 on_out_of_scope=score_only_notice)
 
 
 if __name__ == '__main__':

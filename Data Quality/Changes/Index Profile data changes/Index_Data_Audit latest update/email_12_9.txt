@@ -1,0 +1,31 @@
+Dear Alfonso,
+
+ 
+
+A short update on the package I sent this morning. The link to the folder is the same, but the content has moved forward. Please use the files now in the folder: they replace the versions of this morning, which have been removed.
+
+ 
+
+The Arabic is final. The translators revised their Arabic after our remarks, and we corrected three rows ourselves. The texts file (folder "1 Texts and Arabic", version d) now carries the final Arabic of every text, except one new text (point 2). The column arabic_status says, row by row, where the Arabic comes from. The column names are unchanged, so your code reads the file as before. In rows C10 and C10a the Arabic has a single form for every number; the forms for one, two and several apply to the English only.
+ 
+
+One new text, Y13: "The source reports the same figure since {carried_since}." It goes in the table "Year of the data", after the comparison sentence of an indicator in "Accurate and timely" or "Provide more recent data". Batch 9 gives the field carried_since, the year since which the source has repeated the same figure. Show Y13 only when carried_since is filled and year_used minus carried_since is 2 or more, that is when the figure has been the same for at least three years. Shorter repetitions say little and would crowd the page. Its Arabic will follow; the page can show the English until then.
+ 
+
+Note N1 ("The international source reports the same figure for {year1}–{year2}…") is not shown for now. It concerns another case and needs a field that the release does not yet have; we have asked for it in a later batch. The data map (version e, element D13) shows how the note column is filled without it.
+ 
+
+The folder is now in five sub-folders, so that each file can be found quickly: 1 Texts and Arabic; 2 Page plan and tests; 3 Data map and release columns; 4 Code and checks; 5 Archive. The note for the team (version h, at the top of the folder) lists every file and where it is. Section 3, the build in twelve steps, is unchanged.
+ 
+
+The point I raised this morning still holds: no text typed into the page code. With the texts read from the file, these changes only meant replacing a file on your side.
+
+ 
+
+Folder: https://www.google.com/url?q=https://drive.google.com/drive/folders/1ngYNaYsluFlORjl00RzcHhNyqCYVowcu&source=gmail&ust=1796833226495000&sa=E
+
+ 
+
+Best,
+
+Nathalie

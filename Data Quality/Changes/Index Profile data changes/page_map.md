@@ -1,3 +1,5 @@
+> **Superseded (11 Dec 2026).** This map is for the v1.5 workbook and the mock-up of 20 Nov. The page now follows the package of 8 Dec 2026 (`Index_Data_Audit latest update/`), and the data map for the developer is `page_wiring.html`, made by `make_guide.py` from the v2 workbook of `utils/audit_page.py`. Kept for the record.
+
 # Index Data Audit page: data map (mock-up → Profile_Input_ISPAR_v2)
 
 Mock-up: `DQP_page_mockup_Lebanon_GII_2026_interactive.html`. It is byte-identical to the 20 Nov file in `email_11-20/`.
