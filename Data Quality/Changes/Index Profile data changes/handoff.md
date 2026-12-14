@@ -105,12 +105,11 @@ A full real run takes a few minutes. Test editions: `index_9` EGDI 2024, `index_
   - Every remaining difference is explained by data, listed below.
   - Size, GII 2026: Page texts 690 -> 52 rows; Boxes sheet gone; the BTI notice 210 rows of paragraphs -> Edition plus
     42 name rows.
-- **Real folder:** all 22 workbooks were rerun on 14 December (night) with the tree by levels and the notice in two
-  cells. The latest layout (named table columns, Box tables with `pillar` and `pillar_text`, no pillar rows) is in
-  only the three guide editions: GII 2026 (index_7), EGDI 2024 (index_9) and BTI 2026 (index_1053), rerun on Alfonso's
-  instruction. **The other 19 still have `c1`... table columns and pillar rows: rerun them before the platform team
-  gets the files** (`python metadata_v1.9.py --ispar --no-metadata`, about 30 minutes; ask first).
-- **Guides:** both in the repo are built from the scratch workbooks.
+- **Real folder:** all 22 workbooks (17 audit, 5 score-only notices) rerun on 14 December, in the latest layout
+  (named table columns, Box tables with `pillar` and `pillar_text`, no pillar rows), on Alfonso's instruction. IIAG
+  2024 still blocked by its gate. Checks on the real folder: 976 of 1,027 texts equal (the known differences), every
+  column described, release values equal except State of Palestine in WPS 2025.
+- **Guides:** both in the repo are built from the real workbooks (same HTML as from the scratch copies).
   - One example of each kind of row, one path down the tree, one arrow per table row; fixed texts grey with their
     code; templates with only their values wired.
   - No "Open points" card or sheet (removed 14 Dec on Alfonso's request; the open points live in
