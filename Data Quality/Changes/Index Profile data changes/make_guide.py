@@ -98,7 +98,7 @@ NOT_IN_MAP = [
     ('Countries.n_* counts, Pillars, Compare, chart_*, ref_share (T1, T3), Edition.first_year_used and '
      'last_year_used', 'Computed by the page in the data map (D01, D03, D08, D16, D19, D20, D21); the workbook gives '
      'them computed. To confirm: keep them in the workbook, or leave them to the page.'),
-    ('Page texts.text (conclusion, notes, score-only notice), Years.c4, Box tables.note', 'Texts the data map has the '
+    ('Page texts.text (conclusion, notes, score-only notice), Years.comparison, Box tables.note', 'Texts the data map has the '
      'page build (C, ST, RM, SO, X, Y, N codes; D22 for the notice); the workbook gives them written in full, from the '
      'texts file by code.'),
 ]
@@ -704,7 +704,7 @@ class Guide:
             return self.empty('recent', title, 'Countries, Recent', 'no indicator with a more recent figure '
                               '(n_later_at_source = 0)')
         p = self.panel('recent', title, 'Countries, Recent', 'Shown when n_later_at_source is above 0. Title: template '
-                       'S3. Table: the sheet Recent; after the year of c5 the page adds S3a.')
+                       'S3. Table: the sheet Recent; after latest_year_at_source the page adds S3a.')
         s3 = self.tmpl(p, 'S3', {'n': (self.cw(p, 'n_later_at_source'), str(self.cty['n_later_at_source']))})
         p.page = f'<div class="pg-sec">▸ {s3}</div>' + self.table(p, 'Recent', rows[:1], 'T6',
                                                                  note=f'One of the {len(rows)} rows.')
@@ -712,7 +712,7 @@ class Guide:
     def years(self):
         p = self.panel('years', 'Section "Year of the data for each indicator"', 'Countries, Edition, Years',
                        'Title S4, caption S4a, line Y10 and link: templates. Then the table: every indicator in the '
-                       'order of the sheet; the comparison cell (c4) holds the whole sentence with its notes.')
+                       'order of the sheet; the cell comparison holds the whole sentence with its notes.')
         rows = self.rows('Years')
         wN = self.cw(p, 'n_in_boxes', rule='n_in_boxes: {N} of S4 and of the link.')
         s4 = self.tmpl(p, 'S4', {'N': (wN, str(self.N))})
@@ -928,7 +928,7 @@ STYLES = [
                           'chart_from and chart_to under the axis; "year: countries" on each bar; 120 x 26 px.'),
     ('Boxes', 'count above 0: the colour of the box; else grey.'),
     ('Page texts place', 'main bold; violet and note_violet violet; note_grey grey; meta small.'),
-    ('Tables', 'kind pillar: one cell across the table; bold = yes: the row in bold.'),
+    ('Tables', 'Box tables: pillar_text is one cell across the table, where the pillar changes; Pillars: bold = yes: the row in bold.'),
     ('Arabic page', 'right to left, the platform\'s rule; the same sheets, lang = ar.'),
 ]
 

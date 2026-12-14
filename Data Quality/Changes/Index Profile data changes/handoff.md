@@ -118,7 +118,7 @@ A full real run takes a few minutes. Test editions: `index_9` EGDI 2024, `index_
   - Lebanon GII: 52 arrows (was 90); 50 of 50 texts equal to the reference page of 30 November.
   - Somalia EGDI: 41 arrows (was 67); 85 of 86 texts equal to test case 1 (the label typo).
 - **Published guides (private):** "Audit Page Data Wiring" (GII), https://claude.ai/artifact/EWUuxgbyBbfjaL4Z73eg88,
-  version 1797248374-1a89 (named columns, two tree rows, no open points); "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
+  version 1797248546-b8e6 (named columns, two tree rows, no open points); "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
   Not to be shared with the platform team before Nathalie replies on the mapping sheet.
 - **Reply to Nathalie:** `note_nathalie.md`, with a placeholder for the rework answer (her point 2). Not sent;
   Alfonso sends it with `page_wiring.xlsx` and `page_wiring.html`.
