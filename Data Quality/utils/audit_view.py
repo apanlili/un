@@ -16,7 +16,8 @@ same in each page view, then it's not a datapoint I need to provide").
 Each sheet holds the rows of the English page (lang en) and of the Arabic page (lang ar). An Arabic cell stays empty
 while a name in it has no Arabic in the reference inputs. Numbers: English words from one to twenty in sentences,
 figures elsewhere; Arabic figures. The Arabic form (one, two, three to ten, eleven and more) is chosen by its content.
-Tables have no header row: column cN is the Nth title of the table's header code (T1 to T9, then Y12 for the chart).
+Tables have no header row; their columns are named (TABLE_FIELDS) in the order of the titles of the table's header
+code (T1 to T9, fixed by the texts file), then the small chart (Y12).
 
 Sheets: Countries, Page texts, Tree, Box tables, Recent, Years, Pillars, Compare.
 """
@@ -64,15 +65,34 @@ MIN_LEVELS = 3                                       # level_1-level_3 always; m
 def tree_cols(n_levels: int) -> list[str]:
     return ['ISO', 'lang', 'order', *[f'level_{i}' for i in range(1, max(MIN_LEVELS, n_levels) + 1)], 'KPI',
             'indicator', 'box', 'label_code', *CHART]
-TABLE_COLS = {'Box tables': ['ISO', 'lang', 'box', 'order', 'kind', 'pillar', 'c1', 'label_code', 'note', 'c2', 'c3',
-                             'c4', 'c5', 'c6', 'c7', *CHART],
-              'Recent': ['ISO', 'lang', 'order', 'c1', 'label_code', 'note', 'c2', 'c3', 'c4', 'c5'],
-              'Years': ['ISO', 'lang', 'order', 'c1', 'label_code', 'c2', 'c3', 'c4', 'c5', *CHART],
-              'Pillars': ['ISO', 'lang', 'order', 'bold', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8'],
-              'Compare': ['ISO', 'lang', 'order', 'kind', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7']}
+# Columns of each table, in the order of the titles of its header code in the texts file (T1-T9; the order is fixed
+# by the texts file), then the small chart (Y12) where the table has it. The page reads the titles from the texts file.
+BOX_NAMES = ['accurate_timely', 'more_recent_data', 'check_figure', 'unused_figures', 'replace_estimates',
+             'produce_data']
+TABLE_FIELDS = {
+    'T1': ['indicator', 'year_used', 'ref_years', 'ref_share', 'latest_year_at_source', 'international_source'],
+    'T2': ['indicator', 'value_used', 'closest_figure', 'latest_figure', 'check_note', 'international_source'],
+    'T3': ['indicator', 'latest_year_at_source', 'ref_years', 'ref_share', 'years_with_data', 'international_source'],
+    'T4': ['indicator', 'value_used', 'closest_figure', 'years_with_data', 'international_source'],
+    'T5': ['indicator', 'international_source'],
+    'T6': ['indicator', 'year_used', 'ref_years', 'ref_share', 'latest_year_at_source'],
+    'T7': ['indicator', 'pillar', 'year_used', 'comparison'],
+    'T8': ['pillar', 'n_indicators', *BOX_NAMES],
+    'T9': ['name', *BOX_NAMES],
+}
+CHART_TABLES = {'T1', 'T2', 'T3', 'T4', 'T5', 'T7'}
+BOX_FIELDS = ['indicator', 'year_used', 'value_used', 'closest_figure', 'latest_figure', 'check_note',
+              'latest_year_at_source', 'ref_years', 'ref_share', 'years_with_data', 'international_source']
+TABLE_COLS = {'Box tables': ['ISO', 'lang', 'box', 'order', 'pillar', 'pillar_text', 'indicator', 'label_code', 'note',
+                             *BOX_FIELDS[1:], *CHART],
+              'Recent': ['ISO', 'lang', 'order', 'indicator', 'label_code', 'note', *TABLE_FIELDS['T6'][1:]],
+              'Years': ['ISO', 'lang', 'order', 'indicator', 'label_code', *TABLE_FIELDS['T7'][1:], *CHART],
+              'Pillars': ['ISO', 'lang', 'order', 'bold', *TABLE_FIELDS['T8']],
+              'Compare': ['ISO', 'lang', 'order', 'kind', *TABLE_FIELDS['T9']]}
+TABLE_CODE = {'Recent': 'T6', 'Years': 'T7', 'Pillars': 'T8', 'Compare': 'T9'}
 PLACES = ['main', 'violet', 'body', 'meta', 'explanation', 'note_violet', 'note_grey']
 SECTIONS = ['frame', 'conclusion', 'box1', 'box2', 'box3', 'box4', 'box5', 'box6', 'notice']
-KINDS = ['pillar', 'indicator', 'country', 'group']
+KINDS = ['country', 'group']
 LABEL_CODES = ['ST1', 'ST2', 'RM1']
 
 
@@ -460,13 +480,9 @@ class View:
             rs = rows[rows['page_category'] == box].sort_values(['pillar_order', 'kpi_order', 'label'])
             if rs.empty:
                 continue
-            def row(kind, **kw):
-                out.append({'ISO': iso, 'lang': lang, 'box': BOX_NO[box], 'order': len(out) + 1, 'kind': kind,
-                            **kw})
             for pil, g in rs.groupby('pillar', sort=False):
                 p = int((rows['pillar'] == pil).sum())         # a flat index: the index is its one pillar
-                row('pillar', pillar=fill(text('S2a', lang), {'pillar': pil if lang == 'en' else None,
-                                                               'k': len(g), 'p': p}, lang))
+                head = fill(text('S2a', lang), {'pillar': pil if lang == 'en' else None, 'k': len(g), 'p': p}, lang)
                 for _, r in g.iterrows():
                     ry, rsh = self.ref(r['KPI'])
                     note = self.short_note(r, iso, lang)
@@ -484,9 +500,11 @@ class View:
                         'D': [fmt_index(r['index_value']), fig_year(r['closest_value_at_source'], r['closest_year_at_source']),
                               str(int(_num(r['years_at_source']) or 0)), src],
                         'G': [src]}[box]
-                    row('indicator', c1=r['label'] if lang == 'en' else '', label_code=self.label_code(r), note=note,
-                        **{f'c{i}': v for i, v in enumerate(cells, 2)},
-                        **self.chart_cells(r['KPI'], box, r['year_used']))
+                    out.append({'ISO': iso, 'lang': lang, 'box': BOX_NO[box], 'order': len(out) + 1,
+                                'pillar': pil if lang == 'en' else '', 'pillar_text': head,
+                                'indicator': r['label'] if lang == 'en' else '', 'label_code': self.label_code(r),
+                                'note': note, **dict(zip(TABLE_FIELDS[HEADER[box]][1:], cells)),
+                                **self.chart_cells(r['KPI'], box, r['year_used'])})
         return out
 
     # recent ------------------------------------------------------------------------------------------------------
@@ -499,9 +517,10 @@ class View:
         for _, r in rs.sort_values(['pillar_order', 'kpi_order', 'label']).iterrows():
             ry, rsh = self.ref(r['KPI'])
             out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1,
-                        'c1': r['label'] if lang == 'en' else '', 'label_code': self.label_code(r),
-                        'note': self.short_note(r, iso, lang), 'c2': str(_year(r['year_used'])), 'c3': ry, 'c4': rsh,
-                        'c5': str(_year(r['latest_year_at_source']))})        # the page adds S3a after the year
+                        'indicator': r['label'] if lang == 'en' else '', 'label_code': self.label_code(r),
+                        'note': self.short_note(r, iso, lang), 'year_used': str(_year(r['year_used'])),
+                        'ref_years': ry, 'ref_share': rsh,
+                        'latest_year_at_source': str(_year(r['latest_year_at_source']))})   # the page adds S3a
         return out
 
     # year of the data --------------------------------------------------------------------------------------------
@@ -555,9 +574,9 @@ class View:
             yr = (str(_year(r['year_used'])) if box in ('A', 'B') else
                   {'C': y9[0] if y9 else '', 'D': y9[1] if len(y9) > 1 else ''}.get(box, DASH))
             out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1,
-                        'c1': r['label'] if lang == 'en' else '', 'label_code': self.label_code(r),
-                        'c2': r['pillar'] if lang == 'en' else '', 'c3': yr,
-                        'c4': self.comparison(r, iso, lang), **self.chart_cells(r['KPI'], box, r['year_used'])})
+                        'indicator': r['label'] if lang == 'en' else '', 'label_code': self.label_code(r),
+                        'pillar': r['pillar'] if lang == 'en' else '', 'year_used': yr,
+                        'comparison': self.comparison(r, iso, lang), **self.chart_cells(r['KPI'], box, r['year_used'])})
         return out
 
     # pillars -----------------------------------------------------------------------------------------------------
@@ -570,8 +589,9 @@ class View:
         out = []
         for pil, g in sorted(rows.groupby('pillar'), key=lambda x: str(x[0]).lower()):
             out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1,
-                        'bold': YES if pil in named else '', 'c1': pil if lang == 'en' else '', 'c2': str(len(g)),
-                        **{f'c{i}': str(int((g['page_category'] == b).sum())) for i, b in enumerate(BOXES, 3)}})
+                        'bold': YES if pil in named else '', 'pillar': pil if lang == 'en' else '',
+                        'n_indicators': str(len(g)),
+                        **{nm: str(int((g['page_category'] == b).sum())) for nm, b in zip(BOX_NAMES, BOXES)}})
         return out
 
     # compare -----------------------------------------------------------------------------------------------------
@@ -588,15 +608,15 @@ class View:
                         f'{pct} ({n} من {N})' if b == 'A' else f'{pct} ({n})' if n else pct)
         name = self.country(iso, lang)
         out.append({'ISO': iso, 'lang': lang, 'order': 1, 'kind': 'country',
-                    'c1': (name[:1].upper() + name[1:]) if name else '', **{f'c{i}': v for i, v in enumerate(vals, 2)}})
+                    'name': (name[:1].upper() + name[1:]) if name else '', **dict(zip(BOX_NAMES, vals))})
         for gid in (c['subregion'], 'ESCWA', 'WORLD'):
             if not isinstance(gid, str) or gid not in self.groups.index:
                 continue
             g = self.groups.loc[gid]
             gname = self.nm['group'].get(gid, (gid, None))[0 if lang == 'en' else 1]
             out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1, 'kind': 'group',
-                        'c1': f'{gname} ({int(g["n_countries"])})' if gname else '',
-                        **{f'c{i}': str(int(g[f'pct_{BOX_COL[b]}'])) for i, b in enumerate(BOXES, 2)}})
+                        'name': f'{gname} ({int(g["n_countries"])})' if gname else '',
+                        **{nm: str(int(g[f'pct_{BOX_COL[b]}'])) for nm, b in zip(BOX_NAMES, BOXES)}})
         return out
 
 

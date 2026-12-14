@@ -95,7 +95,7 @@ NOT_IN_MAP = [
      '(open question 6).'),
     ('Edition.index_name_ar, Edition.score_scale_ar', 'Arabic of the index name and of the scale, from the reference '
      'inputs.'),
-    ('Countries.n_* counts, Pillars, Compare, chart_*, ref share (c4 of T1 and T3), Edition.first_year_used and '
+    ('Countries.n_* counts, Pillars, Compare, chart_*, ref_share (T1, T3), Edition.first_year_used and '
      'last_year_used', 'Computed by the page in the data map (D01, D03, D08, D16, D19, D20, D21); the workbook gives '
      'them computed. To confirm: keep them in the workbook, or leave them to the page.'),
     ('Page texts.text (conclusion, notes, score-only notice), Years.c4, Box tables.note', 'Texts the data map has the '
@@ -504,23 +504,23 @@ class Guide:
         chart = 'chart_bars' in self.b.s[sheet][0]
         if chart:
             hs.append(f'<span class="fx">{esc(av.text("Y12", "en"))}</span>')
-        cols = [f'c{i}' for i in range(1, len(hs) + 1 - (1 if chart else 0))]
+        cols = av.TABLE_FIELDS[header_code]
         titles = [html.unescape(re.sub('<[^>]+>', '', re.sub(r'<b class="bd">\d+</b>', '', h))) for h in hs]
         p.show(sheet, rows, ['ISO', 'lang', 'order'] + (['kind'] if 'kind' in self.b.s[sheet][0] else []),
                subtitle=f'rows of {ISO}, en')
-        trs = []
+        trs, last = [], None
         for r in rows:
-            if r.get('kind') == 'pillar':
-                wp = p.wire('copy', [(sheet, r, 'pillar')], 'pillar: a header row across the table (S2a).',
-                            dm='S2a · structure; page_category')
-                trs.append(f'<tr class="ph"><td colspan="{len(hs)}">{p.v(wp, str(r["pillar"]))}</td></tr>')
-                continue
+            if not blank(r.get('pillar_text')) and r.get('pillar') != last:     # Box tables: a pillar starts
+                wp = p.wire('copy', [(sheet, r, 'pillar_text')], 'pillar_text: a header row across the table where '
+                            'the pillar changes (S2a, written in full).', dm='S2a · structure; page_category')
+                trs.append(f'<tr class="ph"><td colspan="{len(hs)}">{p.v(wp, str(r["pillar_text"]))}</td></tr>')
+            last = r.get('pillar')
             wl = self.label_wire(p, sheet, r)
             src = [c for c in cols if not blank(r.get(c))] + (['note'] if not blank(r.get('note')) else [])
             src += [c for c in CHART_COLS if chart and not blank(r.get(c))]
             w = p.wire('copy', [(sheet, r, c) for c in src],
-                       'A row: c1 to c' + str(len(cols)) + ' fill the columns in order ('
-                       + '; '.join(f'c{i} {t}' for i, t in enumerate(titles[:len(cols)], 1)) + ')'
+                       'A row: ' + ', '.join(cols) + ' fill the columns in this order ('
+                       + '; '.join(f'{c} = "{t}"' for c, t in zip(cols, titles)) + ')'
                        + ('; note under the name' if 'note' in src else '')
                        + ('; chart_from, chart_to, chart_dark, chart_line, chart_bars the small chart (Y12): one bar '
                           'per year, heights from chart_bars ("year:countries"), the bar of chart_dark dark, a dashed '
@@ -529,12 +529,12 @@ class Guide:
             tds = []
             for c in cols:
                 v = '' if blank(r.get(c)) else p.v(w, str(r[c]))
-                if c == 'c1':
+                if c == cols[0]:
                     if wl:
                         v += f' <span class="stl">{p.v(wl, av.text(str(r["label_code"]), "en"))}</span>'
                     if not blank(r.get('note')):
                         v += f'<span class="subnote">{p.v(w, str(r["note"]))}</span>'
-                if sheet == 'Recent' and c == 'c5':
+                if sheet == 'Recent' and c == 'latest_year_at_source':
                     v += ' ' + self.fixed('S3a', av.text('S3a', 'en'))
                 tds.append(f'<td{" style=font-weight:700" if r.get("bold") == "yes" else ""}>{v}</td>')
             if chart:
@@ -576,15 +576,17 @@ class Guide:
                        'is coloured when its count is above 0. Box 1 shows "of" n_in_boxes. F4 shows when '
                        'n_later_at_source is above 0.')
         cards = []
-        w = p.wire('copy', [('Countries', self.cty, c) for c in ['n_in_boxes', *N_COL.values()]],
-                   'n_accurate_timely to n_produce_data: the six counts, in box order; n_in_boxes: "of" under box 1.',
-                   one=True, dm='D01, D02 · page_category')
-        wN = w
+        w = p.wire('copy', [('Countries', self.cty, c) for c in N_COL.values()],
+                   'n_accurate_timely to n_produce_data: the counts of the six boxes, in box order; a box is coloured '
+                   'when its count is above 0.', zipped=True, dm='D01, D02 · page_category')
+        wN = p.wire('copy', [('Countries', self.cty, 'n_in_boxes')], 'n_in_boxes: "of {N}" under box 1.',
+                    dm='D01 {N} · page_category')
+        counts = {k: p.v(w, str(self.n[k])) for k in BOXES}        # the places of the arrows, in box order
         for i, k in enumerate(BOXES, 1):
             of = f' <small>of {p.v(wN, str(self.N))}</small>' if k == 'A' else ''
             cards.append(f'<div class="box {BOX_CLASS[k] if self.n[k] else ""}">'
                          f'<div class="bt">{self.fixed(BOX_CODE[k], av.box_title(k, "en"))}</div>'
-                         f'<div class="bn">{p.v(w, str(self.n[k]))}{of}</div>'
+                         f'<div class="bn">{counts[k]}{of}</div>'
                          f'<div class="bl fxl">{esc(av.box_title(k, "en", part=1))}</div></div>')
         later = int(num(self.cty['n_later_at_source']) or 0)
         f4 = (self.tmpl(p, 'F4', {'n': (self.cw(p, 'n_later_at_source', rule='n_later_at_source: {n} of F4 and S3; '
@@ -604,52 +606,66 @@ class Guide:
         p = self.panel('box1', 'Section "Accurate and timely data" and its structure tree', 'Countries, Page texts, Tree',
                        'The tree is one row per indicator, in simulator order, with the names of the levels above it '
                        'in level_1, level_2 ... (depths differ by index and by branch: a shorter branch leaves the '
-                       'deeper levels empty; a flat index has none). Draw a level where its name first appears, and '
-                       'the indicator under it. A level shows S1b, counted by the page: {n} = the rows under it, '
-                       '{k} = those with box 1. An indicator shows ✓ in box 1, else the title of its box. Shown here: '
-                       'one row.')
+                       'deeper levels empty; a flat index has none). Going down the rows, draw a level where its name '
+                       'differs from the row above, then the indicator under it. A level shows S1b, counted by the '
+                       'page: {n} = the rows under it, {k} = those with box 1. An indicator shows ✓ in box 1, else the '
+                       'title of its box. Shown here: two rows.')
         t = self.rows('Tree')
         levels = [c for c in self.b.s['Tree'][0] if str(c).startswith('level_')]
-        pick = next((r for r in t if str(r['box']) != '1' and not blank(r.get('label_code'))), None) \
+        names = lambda r: [str(r[c]) for c in levels if not blank(r.get(c))]
+        first = next((r for r in t if str(r['box']) != '1' and not blank(r.get('label_code'))), None) \
             or next((r for r in t if str(r['box']) != '1'), None) or t[0]
-        path = [str(pick[c]) for c in levels if not blank(pick.get(c))]
+        i0 = t.index(first)
+        # the second row: same top level, another branch below it (shows a level drawn once), else the next row
+        second = next((r for r in t[i0 + 1:] if names(r)[:1] == names(first)[:1] and names(r) != names(first)), None) \
+            or (t[i0 + 1] if i0 + 1 < len(t) else None)
+        ex = [first] + ([second] if second else [])
         counts = defaultdict(lambda: [0, 0])          # S1b per level: rows under it, and those in box 1
         for r in t:
-            names = [str(r[c]) for c in levels if not blank(r.get(c))]
-            for i in range(1, len(names) + 1):
-                counts[tuple(names[:i])][0] += 1
-                counts[tuple(names[:i])][1] += str(r['box']) == '1'
-        used = [c for c in levels if not blank(pick.get(c))]
-        wn = p.wire('copy', [('Tree', pick, c) for c in used + ['indicator']],
-                    'level_1, level_2 ... and indicator: the path of the row, top down; every row the same way.',
-                    one=True, dm='D04 · structure; indicator_label')
-        wc = p.wire('calc', [('Tree', pick, c) for c in used] + [('Tree', pick, 'box')],
-                    'S1b of a level: {n} = the rows with the same names in the level columns up to it, {k} = those '
+            nm = names(r)
+            for i in range(1, len(nm) + 1):
+                counts[tuple(nm[:i])][0] += 1
+                counts[tuple(nm[:i])][1] += str(r['box']) == '1'
+        wn = p.wire('copy', [('Tree', r, c) for r in ex for c in levels + ['indicator'] if not blank(r.get(c))],
+                    'level_1, level_2 ... and indicator: the path of the row, top down; a level is drawn where its '
+                    'name differs from the row above. Every row the same way.', one=True,
+                    dm='D04 · structure; indicator_label')
+        has_levels = any(names(r) for r in ex)
+        wc = p.wire('calc', [('Tree', r, c) for r in ex for c in levels if not blank(r.get(c))]
+                    + [('Tree', r, 'box') for r in ex],
+                    'S1b of a level: {n} = the rows with the same names in the level columns down to it, {k} = those '
                     'with box = 1. Text from S1b ("One of {n} indicators has…" when {k} is 1; Arabic forms in the '
-                    'texts file).', one=True, dm='D04, S1b · structure; page_category') if used else None
-        wb = p.wire('calc', [('Tree', pick, 'box')], 'box: ✓ when 1, else the title of the box (B2-B6, fixed).',
-                    dm='D04, B2-B6 · page_category')
-        wl, wch = self.label_wire(p, 'Tree', pick), self.chart_wire(p, 'Tree', pick)
-        p.show('Tree', [pick], ['ISO', 'lang', 'order', *levels, 'KPI'], subtitle=f'rows of {ISO}, en')
-        lines = []
-        for i, name in enumerate(path):
-            n_, k_ = counts[tuple(path[:i + 1])]
-            txt = av.fill(av.text('S1b', 'en', k_), {'k': str(k_), 'n': str(n_)}, 'en')
-            lines.append(f'<div class="tn node" style="margin-left:{i * 18}px">▾ {p.v(wn, name)} <span class="tc">'
-                         f'{p.v(wc, txt)} {code("S1b")}</span></div>')
-        bx = int(num(pick['box']))
-        extra = f' <span class="stl">{p.v(wl, av.text(str(pick["label_code"]), "en"))}</span>' if wl else ''
-        extra += f' <span class="tc">{p.v(wb, "✓" if bx == 1 else av.box_title(BOXES[bx - 1], "en"))}</span>'
-        ch = p.v(wch, self.svg(pick), raw=True) if wch else self.svg(pick)
-        lines.append(f'<div class="tn off" style="margin-left:{len(path) * 18}px">{p.v(wn, str(pick["indicator"]))}'
-                     f'{extra} <span class="tch">{ch}</span></div>')
+                    'texts file).', one=True, dm='D04, S1b · structure; page_category') if has_levels else None
+        wb = p.wire('calc', [('Tree', r, 'box') for r in ex], 'box: ✓ when 1, else the title of the box (B2-B6, '
+                    'fixed).', zipped=True, dm='D04, B2-B6 · page_category')
+        wl, wch = self.label_wire(p, 'Tree', first), self.chart_wire(p, 'Tree', first)
+        p.show('Tree', ex, ['ISO', 'lang', 'order', *levels, 'KPI'], subtitle=f'rows of {ISO}, en')
+        lines, drawn = [], []
+        for r in ex:
+            nm = names(r)
+            same = 0
+            while same < min(len(nm), len(drawn)) and nm[same] == drawn[same]:
+                same += 1
+            for i in range(same, len(nm)):
+                n_, k_ = counts[tuple(nm[:i + 1])]
+                txt = av.fill(av.text('S1b', 'en', k_), {'k': str(k_), 'n': str(n_)}, 'en')
+                lines.append(f'<div class="tn node" style="margin-left:{i * 18}px">▾ {p.v(wn, nm[i])} <span class="tc">'
+                             f'{p.v(wc, txt)} {code("S1b")}</span></div>')
+            drawn = nm
+            bx = int(num(r['box']))
+            lab = av.text(str(r['label_code']), 'en') if not blank(r.get('label_code')) else ''
+            extra = (f' <span class="stl">{p.v(wl, lab) if r is first and wl else esc(lab)}</span>' if lab else '')
+            extra += f' <span class="tc">{p.v(wb, "✓" if bx == 1 else av.box_title(BOXES[bx - 1], "en"))}</span>'
+            ch = p.v(wch, self.svg(r), raw=True) if (r is first and wch) else self.svg(r)
+            lines.append(f'<div class="tn off" style="margin-left:{len(nm) * 18}px">{p.v(wn, str(r["indicator"]))}'
+                         f'{extra} <span class="tch">{ch}</span></div>')
         a = self.n['A']
         s1 = self.tmpl(p, 'S1', {'a': (self.cw(p, 'n_accurate_timely'), str(a)), 'N': (self.cw(p, 'n_in_boxes'), str(self.N))})
         notes = self.text_rows(p, self.texts('box1'))
         p.page = (f'<div class="pg-sec">▸ {s1}</div><p class="ex">{self.fixed("S1a", av.text("S1a", "en"))}</p>'
                   + ''.join(notes) + f'<div class="pg-tree">{"".join(lines)}</div>'
-                  f'<p class="subnote">One of the {len(t)} rows, drawn with its levels. Every row the same way; a level '
-                  f'already drawn is not repeated.</p><p class="pg-meta"><span class="lnk">'
+                  f'<p class="subnote">Two of the {len(t)} rows. The levels the second row shares with the first are '
+                  f'not drawn again. Every row the same way.</p><p class="pg-meta"><span class="lnk">'
                   f'{self.fixed("S1a", av.text("S1a", "en", part=1))}</span></p>')
 
     def box_sections(self):
@@ -675,13 +691,9 @@ class Guide:
             if k != 'B':
                 out.append(f'<p class="ex">{self.tmpl(p, av.EXPLAIN[k], self.country_parts(p))}</p>')
             out += self.text_rows(p, self.texts(f'box{i}'))
-            pil = next((r for r in rows if r['kind'] == 'pillar'), None)
-            ind = next((r for r in rows if r['kind'] == 'indicator' and not blank(r.get('note'))), None) or \
-                next(r for r in rows if r['kind'] == 'indicator')
-            n_ind = len([r for r in rows if r['kind'] == 'indicator'])
-            ex = [r for r in (pil, ind) if r is not None]
-            p.page = (''.join(out) + self.table(p, 'Box tables', ex, av.HEADER[k],
-                                                note=f'One pillar row and one of the {n_ind} indicator rows; every row '
+            ind = next((r for r in rows if not blank(r.get('note'))), rows[0])
+            p.page = (''.join(out) + self.table(p, 'Box tables', [ind], av.HEADER[k],
+                                                note=f'One of the {len(rows)} rows, under its pillar header; every row '
                                                      'the same way.')
                       + f'<p class="pg-meta"><span class="lnk">{link}</span></p>')
 
@@ -901,9 +913,11 @@ START = [
     'it by the count.',
     '<span class="k">country</span> starts a text ("The Sudan"); <span class="k">country_in_text</span> goes inside '
     'a sentence and in the headers ("the Sudan").',
-    'Tables have no header row: column cN takes the Nth title of the header code of the table (T1-T9), and the small '
-    'chart (Y12) is the last column. <span class="k">label_code</span> goes beside the name, <span class="k">note'
-    '</span> under it.',
+    'Tables have no header row. Their column titles come from the texts file (T1-T9), in a fixed order, and each '
+    'workbook column is named after its title (<span class="k">indicator</span>, <span class="k">year_used</span>, '
+    '<span class="k">ref_years</span> ...; sheet Columns says which). The small chart (Y12) is the last column. '
+    '<span class="k">label_code</span> goes beside the indicator name, <span class="k">note</span> under it. In Box '
+    'tables, <span class="k">pillar_text</span> is a header row where the pillar changes.',
     'A section with no row is not shown; a box section, when its count is 0. An Arabic cell is empty while a name in '
     'it has no Arabic yet.',
     'Read every cell as text (pandas: <span class="k">dtype=str, keep_default_na=False</span>). The sheet Columns '

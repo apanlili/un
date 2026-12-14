@@ -457,7 +457,8 @@ _SHEETS = [
                    'explanation and the notes of each box.'),
     ('Tree', 'Section "Accurate and timely data": one row per indicator, with the names of the levels above it '
              '(level_1 the top) and its box.'),
-    ('Box tables', 'The tables of the sections of boxes 2 to 6: pillar and indicator rows.'),
+    ('Box tables', 'The tables of the sections of boxes 2 to 6: one row per indicator, with its pillar; the page '
+                   'shows pillar_text as a header row where the pillar changes.'),
     ('Recent', 'The table "More recent figures already available".'),
     ('Years', 'The table "Year of the data for each indicator".'),
     ('Pillars', 'The table "Distribution of data problems by pillar" (only when the conclusion names a pillar).'),
@@ -471,10 +472,11 @@ _HOW = [
                      'are the page\'s too: fill them from Countries and Edition.'),
     ('How to show it', 'Filter each sheet by ISO and lang (en for the English page, ar for the Arabic page), sort by '
                        'order, and show each cell as it is.'),
-    ('Tables', 'No header row: column cN takes the Nth title of the table\'s header code (Box tables: T1 to T5 by '
-               'box; Recent T6; Years T7; Pillars T8; Compare T9), and the small chart (Y12) is the last column. '
-               'label_code = the code of the violet label beside the name (c1); note = the line under the name. '
-               'Small chart: chart_from, chart_to, chart_dark, chart_line, chart_bars.'),
+    ('Tables', 'No header row: the column titles are the texts file\'s, in the fixed order of the table\'s header '
+               'code (Box tables: T1 to T5 by box; Recent T6; Years T7; Pillars T8; Compare T9), then the small chart '
+               '(Y12). The columns are named after them (sheet Columns says which title each one takes); a box '
+               'table uses the columns of its header code, the others stay empty. label_code = the code of the '
+               'violet label beside the indicator name; note = the line under the name.'),
     ('Small chart', 'One bar per year from chart_from to chart_to; chart_bars lists "year:countries"; the bar of '
                     'chart_dark is dark; a dashed line at chart_line. 120 x 26 px, no legend, "year: countries" on '
                     'each bar.'),
@@ -507,14 +509,14 @@ _COLUMNS = {
     'index_name_ar': '{index} and {index full name} in Arabic.',
     'score_scale_ar': '{score_scale} of SO3 in Arabic.',
     'note': 'The line under the indicator name (X1, X2, Y11), or empty.',
-    'pillar': 'Pillar header row: its text (S2a).',
+    'pillar': 'Name of the pillar.',
+    'pillar_text': 'Box tables: the header row of the pillar (S2a), written in full ("Human Capital and Research — one '
+                   'of its twelve indicators"); shown once, above the first row of the pillar in the box.',
     'bold': 'yes when the row is in bold (a pillar named in the conclusion).',
     'chart_from': 'Small chart: first year of the axis.', 'chart_to': 'Small chart: last year of the axis.',
     'chart_dark': 'Small chart: the year whose bar is dark (the country\'s year, boxes 1 and 2), or empty.',
     'chart_line': 'Small chart: the year of the dashed line (edition year minus four).',
     'chart_bars': 'Small chart: "year:countries" for each year, in order.',
-    **{f'c{i}': f'Column {i} of the table: the header row gives its title; the other rows its cell, as shown.'
-       for i in range(1, 9)},
     # Page texts
     'place': 'Where the text goes in its section: title, heading, main (bold), violet, body, caption, explanation, '
              'note_violet, note_grey, link, legend, later_line, meta, meta_link, button, selector_note, years_line, '
@@ -605,14 +607,41 @@ _VALUES = {
     'order': 'Whole number from 1.', 'text': 'Text.', 'depth': 'Whole number from 1.', 'name': 'Text, or empty.',
     'note': 'Text, or empty.', 'pillar': 'Text, or empty.', 'chart_from': _YEAR, 'chart_to': _YEAR,
     'chart_dark': _YEAR, 'chart_line': _YEAR, 'chart_bars': 'Text, e.g. "2021:3, 2022:17", or empty.',
-    **{f'c{i}': 'Text, or empty.' for i in range(1, 9)},
+    'pillar_text': 'Text, or empty (no Arabic yet).', 'comparison': 'Text.', 'check_note': 'Text, or empty.',
     'codes': 'Text: the codes of the texts file, in the order of the text, separated by spaces.',
     **{c: _YEAR for c in YEAR_COLS},
     **{c: 'Whole number, 0 or more.' for c in COUNT_COLS},
     **{c: 'Whole number, 0-100.' for c in PCT_COLS},
 }
 
+_TITLE = {  # column -> title in the texts file (T codes), for the sheet Columns of the page tables
+    'indicator': 'Indicator', 'year_used': 'Year used for {country}', 'ref_years': 'Reference year(s)',
+    'ref_share': 'Countries using the reference year(s)', 'latest_year_at_source': 'Latest year at the international '
+    'source', 'international_source': 'International source', 'value_used': 'Value used by the index',
+    'closest_figure': 'Closest figure in the international source (year)', 'latest_figure': 'Latest figure in the '
+    'international source (year)', 'check_note': 'Note', 'years_with_data': 'Years with data at the international '
+    'source', 'comparison': 'Comparison with other countries', 'n_indicators': 'Number of indicators',
+    'name': 'Countries', **dict(zip(av.BOX_NAMES, ['Accurate and timely', 'Provide more recent data',
+                                                    'Check the figure used', 'Follow up on unused figures',
+                                                    'Replace the estimates', 'Produce the data']))}
+
+
+def _codes_of(sheet: str, col: str) -> str:
+    codes = [c for c, f in av.TABLE_FIELDS.items() if col in f and (sheet != 'Box tables' or c in av.HEADER.values())
+             and (sheet == 'Box tables' or av.TABLE_CODE.get(sheet) == c)]
+    return ', '.join(codes)
+
+
+_PAGE_TABLES = ['Box tables', 'Recent', 'Years', 'Pillars', 'Compare']
 _BY_SHEET = {
+    **{(sh, col): f'Column "{_TITLE[col]}" ({_codes_of(sh, col)}), as shown.'
+       for sh in _PAGE_TABLES for col in _TITLE if _codes_of(sh, col)},
+    ('Recent', 'latest_year_at_source'): 'Column "Latest year at the international source" (T6): the year; the page '
+                                         'adds S3a after it ("2025 available for the next edition").',
+    ('Years', 'pillar'): 'Column "Pillar" (T7), as shown.',
+    ('Box tables', 'pillar'): 'Name of the pillar of the indicator (a flat index: the index).',
+    ('Pillars', 'pillar'): 'Column "Pillar" (T8), as shown.',
+    ('Pillars', 'n_indicators'): 'Column "Number of indicators" (T8), as shown.',
     ('Tree counts', 'ID'): 'ID of a node of the sheet Structure.',
     ('Tree counts', 'n_in_boxes'): "The country's indicators under the node in the six boxes (S2a {p}, T8).",
     ('Tree counts', 'n_accurate_timely'): 'Of them, in box 1 (S1b {k}).',
@@ -635,8 +664,10 @@ def _allowed(col: str) -> str:
 
 def columns_sheet(sheets: dict) -> pd.DataFrame:
     """One row per column of every sheet: Sheet, Column, Meaning, Values."""
+    shown = {f for fs in av.TABLE_FIELDS.values() for f in fs}       # cells of the page tables: text as shown
     rows = [{'Sheet': s, 'Column': c, 'Meaning': _BY_SHEET.get((s, c), _COLUMNS.get(c, '')),
-             'Values': _allowed(c) if c in ALLOWED else _VALUES.get(c, '')}
+             'Values': _allowed(c) if c in ALLOWED else
+             'Text as shown, or empty.' if s in _PAGE_TABLES and c in shown else _VALUES.get(c, '')}
             for s, df in sheets.items() for c in df.columns]
     return pd.DataFrame(rows, columns=['Sheet', 'Column', 'Meaning', 'Values'])
 

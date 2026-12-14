@@ -60,8 +60,8 @@ This is close to Nathalie's spec; the difference is that the codes of the rule-c
 | Countries | country, language | `country` (starts a text: "The Sudan"), `country_in_text` ("the Sudan"), the six box counts, `n_in_boxes`, `n_later_at_source` |
 | Page texts | country, language, text | Only the rule-chosen texts: conclusion (no F2 heading), F6, box 2 explanation, notes; `codes` trace each to the texts file |
 | Tree | country, language, indicator | `level_1`-`level_3` (more if an index is deeper; empty where a branch is shorter), `KPI`, `indicator`, `box`, `label_code`, chart |
-| Box tables | country, language, box, row | Pillar and indicator rows, no header row; columns c1… follow T1-T5, chart last |
-| Recent, Years, Pillars, Compare | country, language, row | The same way (T6-T9); Recent c5 is the year only, the page adds S3a |
+| Box tables | country, language, box, indicator | `pillar`, `pillar_text` (S2a, shown where the pillar changes), named columns of T1-T5 (`indicator`, `year_used`, `value_used` ...; empty where the box's table has no such column), chart |
+| Recent, Years, Pillars, Compare | country, language, row | Named columns in the order of T6-T9; Recent `latest_year_at_source` is the year only, the page adds S3a |
 | Cells | country, indicator | Release values; not for the page, kept for the checks |
 
 - **Score-only editions** (BTI, WBL, ODPI, GTMI, GCI) get Edition, Countries (names of the 21 ESCWA members, for F1
@@ -105,16 +105,18 @@ A full real run takes a few minutes. Test editions: `index_9` EGDI 2024, `index_
   - Every remaining difference is explained by data, listed below.
   - Size, GII 2026: Page texts 690 -> 52 rows; Boxes sheet gone; the BTI notice 210 rows of paragraphs -> Edition plus
     42 name rows.
-- **Real folder:** rerun on 14 December (evening) in the lean layout, with Y13 removed and the manifest recorded:
-  22 workbooks (17 audit, 5 notices; IIAG 2024 blocked at the gate). Checks as in scratch: 8 of 9 cases, 976 of
-  1,027 texts, columns valid, release values equal except State of Palestine (WPS 2025).
+- **Real folder:** all 22 workbooks were rerun on 14 December (night) with the tree by levels and the notice in two
+  cells. The latest layout (named table columns, Box tables with `pillar` and `pillar_text`, no pillar rows) is in
+  only the three guide editions: GII 2026 (index_7), EGDI 2024 (index_9) and BTI 2026 (index_1053), rerun on Alfonso's
+  instruction. **The other 19 still have `c1`... table columns and pillar rows: rerun them before the platform team
+  gets the files** (`python metadata_v1.9.py --ispar --no-metadata`, about 30 minutes; ask first).
 - **Guides:** both in the repo are built from the scratch workbooks.
   - One example of each kind of row, one path down the tree, one arrow per table row; fixed texts grey with their
     code; templates with only their values wired.
   - Lebanon GII: 51 arrows (was 90); 50 of 50 texts equal to the reference page of 30 November.
   - Somalia EGDI: 40 arrows (was 67); 85 of 86 texts equal to test case 1 (the label typo).
 - **Published guides (private):** "Audit Page Data Wiring" (GII), https://claude.ai/artifact/EWUuxgbyBbfjaL4Z73eg88,
-  version 1797246721-6d50 (tree by levels, notice in two cells); "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
+  version 1797248128-cdd8 (named columns, two tree rows); "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
   Not to be shared with the platform team before Nathalie replies on the mapping sheet.
 - **Reply to Nathalie:** `note_nathalie.md`, with a placeholder for the rework answer (her point 2). Not sent;
   Alfonso sends it with `page_wiring.xlsx` and `page_wiring.html`.

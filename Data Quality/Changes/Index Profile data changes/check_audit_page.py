@@ -126,7 +126,7 @@ def as_shown(page: dict, edition: pd.Series, iso: str, lang: str = 'en') -> dict
         if 'label_code' in out[k]:
             out[k]['label'] = out[k]['label_code'].map(lambda c: T(c, lang) if c else '')
     if not out['Recent'].empty:
-        out['Recent']['c5'] = out['Recent']['c5'] + ' ' + T('S3a', lang)
+        out['Recent']['latest_year_at_source'] = out['Recent']['latest_year_at_source'] + ' ' + T('S3a', lang)
     heads = []
     for name, code in TABLE_HEADER.items():
         if not out[name].empty:
@@ -188,6 +188,15 @@ def as_shown(page: dict, edition: pd.Series, iso: str, lang: str = 'en') -> dict
     return out
 
 
+def _fields(sheet: str, r) -> list[str]:
+    """The columns of a table row in the order of its header code (c1, c2 ... for the header rows built here)."""
+    if sheet == 'Box tables':
+        return av.TABLE_FIELDS[av.HEADER[BOXES[int(r['box']) - 1]]]
+    if sheet in av.TABLE_CODE:
+        return av.TABLE_FIELDS[av.TABLE_CODE[sheet]]
+    return [f'c{i}' for i in range(1, 9)]
+
+
 def _candidates(page: dict, iso: str, date: str) -> set[str]:
     """Every English text of the country's page as the plan writes it: each cell, a table row joined by " | ", a
     name with its label, a tree node with its count, the main sentence with its violet sentences, the meta line."""
@@ -205,11 +214,11 @@ def _candidates(page: dict, iso: str, date: str) -> set[str]:
                 out |= set(re.split(r'(?<=\.) ', v))
                 out.add(re.sub(r'\.? ?The source reports the same figure since \d{4}\.', '', v).strip())
                 out.add(re.sub(r'(\. )?The international source has (one figure|figures) for [^.]*\.', '', v).strip())
-            cs = [r[f'c{i}'] for i in range(1, 9) if f'c{i}' in r and r[f'c{i}']]
+            cs = [r[c] for c in _fields(name, r) if c in r and r[c]]
             if cs:
                 out.add(' | '.join(cs))
-            if 'c1' in r and r.get('label'):
-                out.add(r['c1'] + r['label'])
+            if 'indicator' in r and r.get('label') and name != 'Tree':
+                out.add(r['indicator'] + r['label'])
             if name == 'Tree' and r.get('label'):
                 out.add(r['indicator'] + r['label'])
         if name == 'Page texts':
