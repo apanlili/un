@@ -116,15 +116,10 @@ def as_shown(page: dict, edition: pd.Series, iso: str, lang: str = 'en') -> dict
     add('selector_note', T('X7', lang))
     add('heading', av.fill(T('F2', lang), b, lang))
     add('foot', T('F7', lang))
-    if edition['page'] == 'score-only notice':          # the notice: F1, F2, SO2, SO3, two paragraphs, F7
-        bi = {**b, 'index': f"{edition['index_name']} {ed}"}
-        add('main', av.fill(T('SO2', lang), bi, lang))
-        add('body', av.fill(T('SO3', lang), {**bi, 'n_score': int(edition['n_score']),
-                                             'n_indicators': int(edition['n_indicators']),
-                                             'score_scale': edition['score_scale']}, lang))
-        for code in av.SO_PAIR.get(edition['score_reason'], ()):
-            add('body', av.fill(T(code, lang), bi, lang))
-        return {'Countries': out['Countries'], 'Page texts': pd.DataFrame(rows)}
+    if edition['page'] == 'score-only notice':          # the notice: F1, F2 (templates), its texts as written, F7
+        pt = out.get('Page texts', pd.DataFrame())
+        return {'Countries': out['Countries'], 'Page texts': pd.concat([pt, pd.DataFrame(rows)], ignore_index=True)
+                .fillna('')}
     n = {k: int(cty[COUNT_OF[k]]) for k in BOXES}
     N, later = int(cty['n_in_boxes']), int(cty['n_later_at_source'])
     for k in ('Box tables', 'Recent', 'Years', 'Tree'):
@@ -143,21 +138,19 @@ def as_shown(page: dict, edition: pd.Series, iso: str, lang: str = 'en') -> dict
     hdr = pd.DataFrame([{'ISO': iso, 'lang': lang, 'kind': 'header', **{f'c{i}': h for i, h in enumerate(hs, 1)}}
                         for hs in heads]).fillna('')
     out['Headers'] = hdr
-    t = out['Tree'].reset_index(drop=True)                 # S1b: count the indicator rows under each node
-    t['depth'] = t['depth'].astype(int)
-    t['count_text'], t['box_title'] = '', ''
-    for i, r in t.iterrows():
-        if r['kind'] == 'indicator':
-            t.at[i, 'box_title'] = '' if r['box'] == '1' else av.box_title(BOXES[int(r['box']) - 1], lang)
-            continue
-        under = []
-        for j in range(i + 1, len(t)):
-            if t.at[j, 'depth'] <= r['depth']:
-                break
-            if t.at[j, 'kind'] == 'indicator':
-                under.append(t.at[j, 'box'] == '1')
-        k = sum(under)
-        t.at[i, 'count_text'] = av.fill(T('S1b', lang, k), {'k': str(k), 'n': str(len(under))}, lang)
+    t = out['Tree'].reset_index(drop=True)                 # S1b: group the rows by their levels
+    t['box_title'] = t['box'].map(lambda x: '' if x == '1' else av.box_title(BOXES[int(x) - 1], lang))
+    levels = [c for c in t.columns if c.startswith('level_')]
+    counts = {}
+    for _, r in t.iterrows():
+        path = [r[c] for c in levels if r[c]]
+        for i in range(1, len(path) + 1):
+            c = counts.setdefault(tuple(path[:i]), [0, 0])
+            c[0] += 1
+            c[1] += r['box'] == '1'
+    out['Tree nodes'] = pd.DataFrame(
+        [{'ISO': iso, 'lang': lang, 'node': f"{k[-1]} " + av.fill(T('S1b', lang, a), {'k': str(a), 'n': str(n_)}, lang)}
+         for k, (n_, a) in counts.items()], columns=['ISO', 'lang', 'node'])
     out['Tree'] = t
     add('legend', T('F3', lang))
     for box in BOXES:                                    # the six boxes: title and line are fixed
@@ -203,9 +196,10 @@ def _candidates(page: dict, iso: str, date: str) -> set[str]:
         d = df[(df['ISO'] == iso) & (df['lang'] == 'en')]
         for _, r in d.iterrows():
             cells = [v for k, v in r.items() if k not in ('ISO', 'lang', 'order', 'kind', 'box', 'depth', 'codes',
-                                                         'section', 'place', 'bold', 'ID', 'parent_ID',
-                                                         'label_code')
+                                                         'section', 'place', 'bold', 'KPI', 'label_code')
                      and not k.startswith('chart_') and v]
+            out |= set(cells)
+            cells = cells + [x for v in cells for x in str(v).split('\n')]  # a notice body: a paragraph per line
             out |= set(cells)
             for v in cells:                          # a cell of two sentences the plan lists apart; Y13 is new (8 Dec)
                 out |= set(re.split(r'(?<=\.) ', v))
@@ -216,10 +210,8 @@ def _candidates(page: dict, iso: str, date: str) -> set[str]:
                 out.add(' | '.join(cs))
             if 'c1' in r and r.get('label'):
                 out.add(r['c1'] + r['label'])
-            if name == 'Tree' and r['kind'] == 'indicator' and r.get('label'):
-                out.add(r['name'] + r['label'])
-            if name == 'Tree' and r['kind'] == 'node':
-                out.add(f"{r['name']} {r['count_text']}")
+            if name == 'Tree' and r.get('label'):
+                out.add(r['indicator'] + r['label'])
         if name == 'Page texts':
             t = d.set_index('place')['text'] if not d.empty else {}
             conc = d[d['section'] == 'conclusion'].set_index('place')['text']

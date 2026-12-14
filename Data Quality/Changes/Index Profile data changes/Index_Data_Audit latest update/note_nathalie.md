@@ -27,9 +27,9 @@ Thank you. Answers on the four points, then the mapping sheet for your review.
      a. Values the data map leaves to the page that the workbook gives computed: the box counts (D01, D03), the
         share of countries using the reference years (D08), the small chart (D16), the first and last year
         (D19), the pillar and comparison tables (D20, D21), and the texts built from the rules (conclusion,
-        notes, comparison sentences). Should they stay in the workbook, or be left to the page as in the map?
+        notes, comparison sentences, the score-only notice D22). Should they stay in the workbook, or be left to the page as in the map?
      b. New fields: the country name in a sentence ("the Sudan", question 4 below), the code of the violet
-        label, the tree as a table (node, node above, box), the word "from" in the scale of SO3 (question 6),
+        label, the tree as a table (one row per indicator with the levels above it, and its box), the word "from" in the scale of SO3 (question 6),
         and the Arabic of the index name and of the scale.
    - page_wiring.html: the same as a guide, one section per page section, with the data map references in each
      wiring list.

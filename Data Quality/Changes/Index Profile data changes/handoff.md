@@ -59,13 +59,14 @@ This is close to Nathalie's spec; the difference is that the codes of the rule-c
 | Edition | the edition | `page` = audit or score-only notice; index names; date; Y10 years; notice fields (`score_scale` carries its "from") |
 | Countries | country, language | `country` (starts a text: "The Sudan"), `country_in_text` ("the Sudan"), the six box counts, `n_in_boxes`, `n_later_at_source` |
 | Page texts | country, language, text | Only the rule-chosen texts: conclusion (no F2 heading), F6, box 2 explanation, notes; `codes` trace each to the texts file |
-| Tree | country, language, node or indicator | `ID`, `parent_ID`, `depth`, `name`, `box` (indicators), `label_code`, chart |
+| Tree | country, language, indicator | `level_1`-`level_3` (more if an index is deeper; empty where a branch is shorter), `KPI`, `indicator`, `box`, `label_code`, chart |
 | Box tables | country, language, box, row | Pillar and indicator rows, no header row; columns c1… follow T1-T5, chart last |
 | Recent, Years, Pillars, Compare | country, language, row | The same way (T6-T9); Recent c5 is the year only, the page adds S3a |
 | Cells | country, indicator | Release values; not for the page, kept for the checks |
 
-- **Score-only editions** (BTI, WBL, ODPI, GTMI, GCI) get Edition and Countries (names of the 21 ESCWA members); the
-  page fills the notice templates F1, F2, SO2, SO3 and the two paragraphs `score_reason` picks.
+- **Score-only editions** (BTI, WBL, ODPI, GTMI, GCI) get Edition, Countries (names of the 21 ESCWA members, for F1
+  and F2) and Page texts: the notice written in full, `main` = SO2 and `body` = SO3 plus the two paragraphs
+  `score_reason` picks, one paragraph per line (Alfonso, 14 Dec).
 - **Arabic rows** follow the same rules. Numbers are figures, and the Arabic form (one, two, three to ten, eleven and
   more) is chosen by its content. A cell stays empty while a name in it has no Arabic: today that's the countries,
   most indices, the groups, the organisations and the date.
@@ -113,7 +114,7 @@ A full real run takes a few minutes. Test editions: `index_9` EGDI 2024, `index_
   - Lebanon GII: 51 arrows (was 90); 50 of 50 texts equal to the reference page of 30 November.
   - Somalia EGDI: 40 arrows (was 67); 85 of 86 texts equal to test case 1 (the label typo).
 - **Published guides (private):** "Audit Page Data Wiring" (GII), https://claude.ai/artifact/EWUuxgbyBbfjaL4Z73eg88,
-  version 1797244072-9843; "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
+  version 1797246721-6d50 (tree by levels, notice in two cells); "Audit Page Data Wiring (Somalia, EGDI 2024)", https://claude.ai/artifact/3K1oUe7w9VEXJf6NRnxPxr.
   Not to be shared with the platform team before Nathalie replies on the mapping sheet.
 - **Reply to Nathalie:** `note_nathalie.md`, with a placeholder for the rework answer (her point 2). Not sent;
   Alfonso sends it with `page_wiring.xlsx` and `page_wiring.html`.

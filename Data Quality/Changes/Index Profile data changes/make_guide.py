@@ -89,8 +89,8 @@ NOT_IN_MAP = [
      'country_name only ({country}). Open question 4.'),
     ('Tree.label_code, Box tables/Recent/Years.label_code', 'The code of the violet label (ST1, ST2, RM1), taken from '
      'source_type: the data map names the field, not the code.'),
-    ('Tree.ID, Tree.parent_ID, Tree.box', 'The tree as a table: node and indicator ids, the node above, the box of the '
-     'indicator (from structure and page_category).'),
+    ('Tree.level_1, level_2, level_3, Tree.box', 'The tree as a table: one row per indicator with the names of the '
+     'levels above it, and its box (from structure and page_category).'),
     ('Edition.score_scale', 'Carries the word "from" before the scale ("from 1 to 10 ..."): not in the texts file '
      '(open question 6).'),
     ('Edition.index_name_ar, Edition.score_scale_ar', 'Arabic of the index name and of the scale, from the reference '
@@ -98,8 +98,9 @@ NOT_IN_MAP = [
     ('Countries.n_* counts, Pillars, Compare, chart_*, ref share (c4 of T1 and T3), Edition.first_year_used and '
      'last_year_used', 'Computed by the page in the data map (D01, D03, D08, D16, D19, D20, D21); the workbook gives '
      'them computed. To confirm: keep them in the workbook, or leave them to the page.'),
-    ('Page texts.text (conclusion, notes), Years.c4, Box tables.note', 'Texts the data map has the page build (C, ST, '
-     'RM, X, Y, N codes); the workbook gives them written in full, from the texts file by code.'),
+    ('Page texts.text (conclusion, notes, score-only notice), Years.c4, Box tables.note', 'Texts the data map has the '
+     'page build (C, ST, RM, SO, X, Y, N codes; D22 for the notice); the workbook gives them written in full, from the '
+     'texts file by code.'),
 ]
 
 
@@ -601,61 +602,55 @@ class Guide:
 
     def tree(self):
         p = self.panel('box1', 'Section "Accurate and timely data" and its structure tree', 'Countries, Page texts, Tree',
-                       'The tree is a table of nodes and indicators, top down: indent by depth; parent_ID links each '
-                       'row to the node above. A node shows S1b, counted by the page: {n} = the indicator rows under it, '
+                       'The tree is one row per indicator, in simulator order, with the names of the levels above it '
+                       'in level_1, level_2 ... (depths differ by index and by branch: a shorter branch leaves the '
+                       'deeper levels empty; a flat index has none). Draw a level where its name first appears, and '
+                       'the indicator under it. A level shows S1b, counted by the page: {n} = the rows under it, '
                        '{k} = those with box 1. An indicator shows ✓ in box 1, else the title of its box. Shown here: '
-                       'one path from the top to one indicator.')
+                       'one row.')
         t = self.rows('Tree')
-        node = {str(r['ID']): r for r in t if r['kind'] == 'node'}
-        pick = next((r for r in t if r['kind'] == 'indicator' and str(r['box']) != '1' and not blank(r.get('label_code'))),
-                    None) or next((r for r in t if r['kind'] == 'indicator' and str(r['box']) != '1'),
-                                  None) or next(r for r in t if r['kind'] == 'indicator')
-        path, par = [pick], str(pick.get('parent_ID') or '')
-        while par in node:
-            path.insert(0, node[par])
-            par = str(node[par].get('parent_ID') or '')
-        counts = defaultdict(lambda: [0, 0])          # S1b per node: indicators under it, and those in box 1
+        levels = [c for c in self.b.s['Tree'][0] if str(c).startswith('level_')]
+        pick = next((r for r in t if str(r['box']) != '1' and not blank(r.get('label_code'))), None) \
+            or next((r for r in t if str(r['box']) != '1'), None) or t[0]
+        path = [str(pick[c]) for c in levels if not blank(pick.get(c))]
+        counts = defaultdict(lambda: [0, 0])          # S1b per level: rows under it, and those in box 1
         for r in t:
-            if r['kind'] != 'indicator':
-                continue
-            par = str(r.get('parent_ID') or '')
-            while par in node:
-                counts[par][0] += 1
-                counts[par][1] += str(r['box']) == '1'
-                par = str(node[par].get('parent_ID') or '')
-        wn = p.wire('copy', [('Tree', r, 'name') for r in path], 'name of each row (node or indicator), indented by '
-                    'depth; every row the same way.', one=True, dm='D04 · structure; indicator_label')
-        nodes = [r for r in path if r['kind'] == 'node']
-        wc = p.wire('calc', [('Tree', nodes[0], 'ID'), ('Tree', pick, 'parent_ID'), ('Tree', pick, 'box')],
-                    'S1b of a node: {n} = the indicator rows whose parent_ID leads up to the node, {k} = those with '
-                    'box = 1. Text from S1b ("One of {n} indicators has…" when {k} is 1; Arabic forms in the texts '
-                    'file).', one=True, dm='D04, S1b · structure; page_category') if nodes else None
+            names = [str(r[c]) for c in levels if not blank(r.get(c))]
+            for i in range(1, len(names) + 1):
+                counts[tuple(names[:i])][0] += 1
+                counts[tuple(names[:i])][1] += str(r['box']) == '1'
+        used = [c for c in levels if not blank(pick.get(c))]
+        wn = p.wire('copy', [('Tree', pick, c) for c in used + ['indicator']],
+                    'level_1, level_2 ... and indicator: the path of the row, top down; every row the same way.',
+                    one=True, dm='D04 · structure; indicator_label')
+        wc = p.wire('calc', [('Tree', pick, c) for c in used] + [('Tree', pick, 'box')],
+                    'S1b of a level: {n} = the rows with the same names in the level columns up to it, {k} = those '
+                    'with box = 1. Text from S1b ("One of {n} indicators has…" when {k} is 1; Arabic forms in the '
+                    'texts file).', one=True, dm='D04, S1b · structure; page_category') if used else None
         wb = p.wire('calc', [('Tree', pick, 'box')], 'box: ✓ when 1, else the title of the box (B2-B6, fixed).',
                     dm='D04, B2-B6 · page_category')
         wl, wch = self.label_wire(p, 'Tree', pick), self.chart_wire(p, 'Tree', pick)
-        p.show('Tree', path, ['ISO', 'lang', 'order', 'depth', 'kind', 'ID', 'parent_ID'], subtitle=f'rows of {ISO}, en')
+        p.show('Tree', [pick], ['ISO', 'lang', 'order', *levels, 'KPI'], subtitle=f'rows of {ISO}, en')
         lines = []
-        for r in path:
-            pad = (int(num(r['depth']) or 1) - 1) * 18
-            name = p.v(wn, str(r['name']))
-            if r['kind'] == 'node':
-                n_, k_ = counts[str(r['ID'])]
-                txt = av.fill(av.text('S1b', 'en', k_), {'k': str(k_), 'n': str(n_)}, 'en')
-                lines.append(f'<div class="tn node" style="margin-left:{pad}px">▾ {name} <span class="tc">'
-                             f'{p.v(wc, txt)} {code("S1b")}</span></div>')
-            else:
-                bx = int(num(r['box']))
-                extra = f' <span class="stl">{p.v(wl, av.text(str(r["label_code"]), "en"))}</span>' if wl else ''
-                extra += f' <span class="tc">{p.v(wb, "✓" if bx == 1 else av.box_title(BOXES[bx - 1], "en"))}</span>'
-                ch = p.v(wch, self.svg(r), raw=True) if wch else self.svg(r)
-                lines.append(f'<div class="tn off" style="margin-left:{pad}px">{name}{extra} <span class="tch">{ch}</span></div>')
+        for i, name in enumerate(path):
+            n_, k_ = counts[tuple(path[:i + 1])]
+            txt = av.fill(av.text('S1b', 'en', k_), {'k': str(k_), 'n': str(n_)}, 'en')
+            lines.append(f'<div class="tn node" style="margin-left:{i * 18}px">▾ {p.v(wn, name)} <span class="tc">'
+                         f'{p.v(wc, txt)} {code("S1b")}</span></div>')
+        bx = int(num(pick['box']))
+        extra = f' <span class="stl">{p.v(wl, av.text(str(pick["label_code"]), "en"))}</span>' if wl else ''
+        extra += f' <span class="tc">{p.v(wb, "✓" if bx == 1 else av.box_title(BOXES[bx - 1], "en"))}</span>'
+        ch = p.v(wch, self.svg(pick), raw=True) if wch else self.svg(pick)
+        lines.append(f'<div class="tn off" style="margin-left:{len(path) * 18}px">{p.v(wn, str(pick["indicator"]))}'
+                     f'{extra} <span class="tch">{ch}</span></div>')
         a = self.n['A']
         s1 = self.tmpl(p, 'S1', {'a': (self.cw(p, 'n_accurate_timely'), str(a)), 'N': (self.cw(p, 'n_in_boxes'), str(self.N))})
         notes = self.text_rows(p, self.texts('box1'))
         p.page = (f'<div class="pg-sec">▸ {s1}</div><p class="ex">{self.fixed("S1a", av.text("S1a", "en"))}</p>'
                   + ''.join(notes) + f'<div class="pg-tree">{"".join(lines)}</div>'
-                  f'<p class="subnote">One path of the {len(t)} rows: the nodes above one indicator. Every row the same '
-                  f'way.</p><p class="pg-meta"><span class="lnk">{self.fixed("S1a", av.text("S1a", "en", part=1))}</span></p>')
+                  f'<p class="subnote">One of the {len(t)} rows, drawn with its levels. Every row the same way; a level '
+                  f'already drawn is not repeated.</p><p class="pg-meta"><span class="lnk">'
+                  f'{self.fixed("S1a", av.text("S1a", "en", part=1))}</span></p>')
 
     def box_sections(self):
         names = {2: 'Provide more recent data', 3: 'Check the figure used', 4: 'Follow up on unused figures',
@@ -743,9 +738,10 @@ class Guide:
 
     def notice(self):
         p = Panel(self.nb, 'notice', len(self.panels) + 1, 'Score-only notice (an index that publishes only scores)',
-                  'Edition, Countries', 'When Edition.page = score-only notice, the page shows only the notice, all '
-                  f'templates filled from Edition and Countries: F1, F2, SO2, SO3, then the two paragraphs chosen by '
-                  f'score_reason, and F7. Example: Somalia, BTI 2026.')
+                  'Edition, Countries, Page texts', 'When Edition.page = score-only notice, the page shows only the '
+                  'notice: title F1 and heading F2 (templates, filled from Edition and Countries), then the two rows '
+                  'of Page texts: main (SO2, bold) and body (SO3 and the two paragraphs score_reason chose, one '
+                  'paragraph per line), and F7. Example: Somalia, BTI 2026.')
         p.dm = DM_PANEL['notice']
         self.panels.append(p)
         ed = self.nb.one('Edition')
@@ -753,34 +749,32 @@ class Guide:
         wc = lambda col, rule: self.once(p, 'Countries', cty, col, rule)
         we = lambda col, rule: self.once(p, 'Edition', ed, col, rule)
         wpage = we('page', 'page: audit, or score-only notice (then only this section).')
-        c_in = (wc('country_in_text', 'country_in_text: {country} inside a sentence.'), str(cty['country_in_text']))
+        c_in = (wc('country_in_text', 'country_in_text: {country} of F2.'), str(cty['country_in_text']))
         c_st = (wc('country', 'country: {country} at the start of the title.'), str(cty['country']))
-        wf = p.wire('copy', [('Edition', ed, c) for c in ('index_name', 'edition', 'index_full_name', 'n_score',
-                                                          'n_indicators', 'score_scale')],
-                    'The placeholders of the notice: {index} of SO2 and SO3 = "index_name edition"; {index full name} '
-                    'of F1 = index_full_name; {n_score}, {n_indicators}, {score_scale} of SO3 (score_scale with its '
-                    '"from"; Arabic: index_name_ar, score_scale_ar).', one=True,
-                    dm='D22, SO2, SO3 · index_catalogue; index_fields')
-        idx = (wf, str(ed['index_name']))
-        edn = (wf, str(ed['edition']))
-        full = (wf, str(ed['index_full_name']))
-        reason = we('score_reason', 'score_reason: chooses the two paragraphs (expert_assessment SO4-SO5, '
-                    'opinion_survey SO6-SO7, document_review SO8-SO9, measurements_not_released SO10-SO11, '
-                    'research_model SO12-SO13, government_questionnaire SO14-SO15).')
-        idx_ed = fill(p, '{i} {e}', {'i': idx, 'e': edn})[0]
-
-        def t(code_, parts):
-            h, _ = fill(p, av.text(code_, 'en').replace('{index}', '\x00'), parts)
-            return f'<span class="tp">{h.replace(esc(chr(0)), idx_ed)}</span> {code(code_)}'
-        so3 = t('SO3', {'n_score': (wf, str(ed['n_score'])), 'n_indicators': (wf, str(ed['n_indicators'])),
-                        'score_scale': (wf, str(ed['score_scale']))})
-        f1 = fill(p, av.text('F1', 'en'), {'country': c_st, 'index full name': full, 'edition': edn})[0]
-        pair = ''.join(f'<p>{t(c, {"country": c_in})}</p>' for c in av.SO_PAIR.get(str(ed['score_reason']), ()))
-        p.page = (f'<p class="pg-meta">Page: {p.v(wpage, str(ed["page"]))} · paragraphs for score_reason = '
-                  f'{p.v(reason, str(ed["score_reason"]))}</p>'
+        wf = p.wire('copy', [('Edition', ed, c) for c in ('index_full_name', 'edition')],
+                    '{index full name} and {edition} of F1.', one=True, dm='F1 · index_catalogue')
+        f1 = fill(p, av.text('F1', 'en'), {'country': c_st, 'index full name': (wf, str(ed['index_full_name'])),
+                                           'edition': (wf, str(ed['edition']))})[0]
+        f2 = fill(p, av.text('F2', 'en'), {'country': c_in})[0]
+        rows = self.rows('Page texts', self.nb, NOTICE_ISO)
+        wt = p.wire('copy', [('Page texts', r, 'text') for r in rows], 'Page texts.text: main (SO2, bold), then body '
+                    '(one paragraph per line). Show each as it is.', zipped=True,
+                    dm='D22, SO2-SO15 (Texts) · index_fields; index_catalogue; country_name')
+        p.show('Page texts', rows, ['ISO', 'lang', 'order', 'section', 'place', 'codes', 'text'],
+               subtitle=f'rows of {NOTICE_ISO}, en')
+        body = []
+        for r in rows:
+            paras = str(r['text']).split('\n')
+            tag = code_tags(r['codes'])
+            if r['place'] == 'main':
+                body.append(f'<p class="hl">{p.v(wt, paras[0])} {tag}</p>')
+            else:
+                body.append('<p>' + '</p><p>'.join(esc(x) for x in paras[:-1]) + ('</p><p>' if len(paras) > 1 else '')
+                            + f'{p.v(wt, paras[-1])} {tag}</p>')
+        p.page = (f'<p class="pg-meta">Page: {p.v(wpage, str(ed["page"]))}</p>'
                   f'<h3 class="pg-title"><span class="tp">{f1}</span> {code("F1")}</h3>'
-                  f'<div class="pg-concl"><div class="lbl">{t("F2", {"country": c_in})}</div>'
-                  f'<p class="hl">{t("SO2", {"country": c_in})}</p><p>{so3}</p>{pair}</div>'
+                  f'<div class="pg-concl"><div class="lbl"><span class="tp">{f2}</span> {code("F2")}</div>'
+                  + ''.join(body) + '</div>'
                   f'<p class="pg-meta"><i>{self.fixed("F7", av.text("F7", "en"))}</i></p>')
 
     # -- checks -------------------------------------------------------------------------------------------------------

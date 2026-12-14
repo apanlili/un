@@ -5,10 +5,13 @@ same in each page view, then it's not a datapoint I need to provide").
 - A text with no placeholder (box titles and lines, captions, links, legend, foot, table headers, labels) is the web
   team's, from the texts file by its code. Not written here.
 - A template whose placeholders are a name, a count or a year (S1 to S6 titles and links, F1, F2, F4, E3, E4, X5, E6,
-  S4a, Y10, the headers "Year used for {country}") is the web team's too; the values are here: sheet Countries (names
+  S4a, Y10, the headers "Year used for {country}", S1b of the tree) is the web team's too; the values are here: sheet Countries (names
   and counts), sheet Edition (index names, years, date, notice fields).
-- A text chosen or built by the rules of the data map (conclusion, F6, box 2 explanation, the notes, the table cells)
-  is written here in full, from the texts file by code (no sentence is typed here; utils/audit_texts.py).
+- A text chosen or built by the rules of the data map (conclusion, F6, box 2 explanation, the notes, the table cells,
+  the score-only notice SO2-SO15) is written here in full, from the texts file by code (no sentence is typed here;
+  utils/audit_texts.py).
+- The tree (sheet Tree) is one row per indicator with the levels above it in level_1, level_2 ...: depths differ by
+  index and by branch.
 
 Each sheet holds the rows of the English page (lang en) and of the Arabic page (lang ar). An Arabic cell stays empty
 while a name in it has no Arabic in the reference inputs. Numbers: English words from one to twenty in sentences,
@@ -55,7 +58,12 @@ COUNT_COLS = ['n_in_boxes', 'n_accurate_timely', 'n_more_recent_data', 'n_check_
               'n_replace_estimates', 'n_produce_data', 'n_later_at_source']
 COUNTRY_COLS = ['ISO', 'lang', 'country', 'country_in_text', *COUNT_COLS]
 NAME_COLS = ['ISO', 'lang', 'country', 'country_in_text']
-TREE_COLS = ['ISO', 'lang', 'order', 'depth', 'kind', 'ID', 'parent_ID', 'name', 'box', 'label_code', *CHART]
+MIN_LEVELS = 3                                       # level_1-level_3 always; more when an index is deeper (GII: 3)
+
+
+def tree_cols(n_levels: int) -> list[str]:
+    return ['ISO', 'lang', 'order', *[f'level_{i}' for i in range(1, max(MIN_LEVELS, n_levels) + 1)], 'KPI',
+            'indicator', 'box', 'label_code', *CHART]
 TABLE_COLS = {'Box tables': ['ISO', 'lang', 'box', 'order', 'kind', 'pillar', 'c1', 'label_code', 'note', 'c2', 'c3',
                              'c4', 'c5', 'c6', 'c7', *CHART],
               'Recent': ['ISO', 'lang', 'order', 'c1', 'label_code', 'note', 'c2', 'c3', 'c4', 'c5'],
@@ -63,8 +71,8 @@ TABLE_COLS = {'Box tables': ['ISO', 'lang', 'box', 'order', 'kind', 'pillar', 'c
               'Pillars': ['ISO', 'lang', 'order', 'bold', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7', 'c8'],
               'Compare': ['ISO', 'lang', 'order', 'kind', 'c1', 'c2', 'c3', 'c4', 'c5', 'c6', 'c7']}
 PLACES = ['main', 'violet', 'body', 'meta', 'explanation', 'note_violet', 'note_grey']
-SECTIONS = ['frame', 'conclusion', 'box1', 'box2', 'box3', 'box4', 'box5', 'box6']
-KINDS = ['pillar', 'indicator', 'node', 'country', 'group']
+SECTIONS = ['frame', 'conclusion', 'box1', 'box2', 'box3', 'box4', 'box5', 'box6', 'notice']
+KINDS = ['pillar', 'indicator', 'country', 'group']
 LABEL_CODES = ['ST1', 'ST2', 'RM1']
 
 
@@ -401,8 +409,10 @@ class View:
 
     # tree --------------------------------------------------------------------------------------------------------
     def tree(self, iso, lang):
-        """The structure as on the simulator pages, top down: nodes, and the country's indicators with their box.
-        "{k} of {n}" of a node (S1b) is the count of the indicator rows under it: n all, k those of box 1."""
+        """The structure as on the simulator pages: one row per indicator of the country, in simulator order, with the
+        names of the levels above it (level_1 the top; the index itself is not a level). Depths differ by index and
+        by branch: a shorter branch leaves its deeper levels empty; a flat index has none. "{k} of {n}" of a level
+        (S1b) is the count of the rows under it: n all, k those of box 1."""
         rows = self.cells[self.cells['ISO'] == iso].set_index('KPI')
         st = self.s['Structure']
         nodes = st[st['level'] != 'indicator']
@@ -414,35 +424,32 @@ class View:
             leaves.setdefault(str(l['parent_structure_ID']), []).append(str(l['ID']))
         out = []
 
-        def leaf(kpi, depth, parent):
+        def leaf(kpi, path):
             if kpi not in rows.index:
                 return
             r = rows.loc[kpi]
             r = r.iloc[0] if isinstance(r, pd.DataFrame) else r
             box = r['page_category']
-            out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1, 'depth': depth, 'kind': 'indicator',
-                        'ID': str(kpi), 'parent_ID': parent, 'name': r['label'] if lang == 'en' else '',
-                        'box': BOX_NO[box], 'label_code': self.label_code(r),
-                        **self.chart_cells(kpi, box, r['year_used'])})
+            out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1,
+                        **{f'level_{i}': (name if lang == 'en' else '') for i, name in enumerate(path, 1)},
+                        'KPI': str(kpi), 'indicator': r['label'] if lang == 'en' else '', 'box': BOX_NO[box],
+                        'label_code': self.label_code(r), **self.chart_cells(kpi, box, r['year_used'])})
 
-        def walk(node_id, depth, parent):
+        def walk(node_id, path):
             for n in kids.get(node_id, []):
                 nid = str(n['ID'])
-                out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1, 'depth': depth, 'kind': 'node',
-                            'ID': nid, 'parent_ID': parent, 'name': n['name'] if lang == 'en' else '', 'box': '',
-                            'label_code': '', **dict.fromkeys(CHART, '')})
-                walk(nid, depth + 1, nid)
+                walk(nid, path + [n['name']])
                 for kpi in leaves.get(nid, []):
-                    leaf(kpi, depth + 1, nid)
+                    leaf(kpi, path + [n['name']])
         roots = [str(n['ID']) for _, n in nodes.iterrows() if not str(n['parent_structure_ID'] or '').strip()
                  or str(n['parent_structure_ID']) == 'nan']
         if roots:                                        # the node of the index is not shown: its children are the top
-            walk(roots[0], 1, '')
+            walk(roots[0], [])
             for kpi in leaves.get(roots[0], []):
-                leaf(kpi, 1, '')
+                leaf(kpi, [])
         else:                                            # no structure: the indicators, in publisher order
             for kpi in rows.sort_values(['pillar_order', 'kpi_order']).index:
-                leaf(kpi, 1, '')
+                leaf(kpi, [])
         return out
 
     # box tables --------------------------------------------------------------------------------------------------
@@ -623,10 +630,40 @@ def view_sheets(sheets: dict, *, index_key: str, edition) -> dict[str, pd.DataFr
             acc['Years'] += v.years(iso, lang)
             acc['Pillars'] += v.pillars(iso, lang)
             acc['Compare'] += v.compare(iso, lang)
-    cols = {'Countries': COUNTRY_COLS, 'Page texts': TEXT_COLS, 'Tree': TREE_COLS, **TABLE_COLS}
+    depth = max((int(k[6:]) for r in acc['Tree'] for k in r if k.startswith('level_')), default=0)
+    cols = {'Countries': COUNTRY_COLS, 'Page texts': TEXT_COLS, 'Tree': tree_cols(depth), **TABLE_COLS}
     return {k: _frame(r, cols[k]) for k, r in acc.items()}
 
 
 def notice_countries(isos: list[str]) -> pd.DataFrame:
-    """Countries of a score-only edition: the names its notice fills in (open point: which countries list it)."""
+    """Countries of a score-only edition: the names of the title and heading templates (F1, F2)."""
     return _frame([country_names(iso, lang) for iso in isos for lang in LANGS], NAME_COLS)
+
+
+def notice_texts(edition_row: pd.Series, isos: list[str]) -> pd.DataFrame:
+    """Page texts of a score-only edition, written in full: main = SO2 (the bold headline); body = SO3 and the two
+    paragraphs score_reason chooses, one paragraph per line. A text stays empty while a name in it has no Arabic."""
+    nm = at.names()
+    key = edition_row['index_key']
+    out = []
+    for iso in isos:
+        for lang in LANGS:
+            cty = country_names(iso, lang)['country_in_text'] or None
+            short = nm['index'].get(key, (None, None))
+            idx = (short[0] or key.rsplit('_', 1)[0]) if lang == 'en' else short[1]
+            ed = str(edition_row['edition'])
+            scale = edition_row['score_scale'] if lang == 'en' else edition_row.get('score_scale_ar')
+            n_score, n_ind = _num(edition_row['n_score']), _num(edition_row['n_indicators'])
+            b = {'country': cty, 'index': f'{idx} {ed}' if idx else None}      # {index} of SO2, SO3: "BTI 2026"
+            so3 = fill(text('SO3', lang), {**b, 'n_score': int(n_score) if n_score is not None else None,
+                                            'n_indicators': int(n_ind) if n_ind is not None else None,
+                                            'score_scale': scale or None}, lang)
+            pair = SO_PAIR.get(edition_row['score_reason'], ())
+            paras = [so3] + [fill(text(c, lang), b, lang) for c in pair]
+            body = '\n'.join(paras) if all(paras) else ''
+            for place, codes, t in (('main', 'SO2', fill(text('SO2', lang), b, lang)),
+                                    ('body', ' '.join(('SO3', *pair)), body)):
+                if t:
+                    out.append({'ISO': iso, 'lang': lang, 'order': len(out) + 1, 'section': 'notice',
+                                'place': place, 'codes': codes, 'text': t})
+    return _frame(out, TEXT_COLS)

@@ -14,8 +14,8 @@ per index edition, the values the page reads, and nothing else:
   which also gives the ESCWA member States (21).
 
 Written sheets: Read me, Columns, Edition, Countries, Page texts, Tree, Box tables, Recent, Years, Pillars, Compare,
-Cells (for the checks). Score-only editions (score_only yes, OUT_OF_SCOPE): Read me, Columns, Edition and Countries
-(names): the page shows the notice, filled from them.
+Cells (for the checks). Score-only editions (score_only yes, OUT_OF_SCOPE): Read me, Columns, Edition, Countries
+(names for the title and heading) and Page texts (the notice written in full).
 """
 from __future__ import annotations
 
@@ -455,7 +455,8 @@ _SHEETS = [
     ('Countries', 'Per country: its name for the templates and its counts (the six boxes, {N}, F4 and S3).'),
     ('Page texts', 'The texts the rules choose or build, outside the tables: the conclusion, the line F6, the box 2 '
                    'explanation and the notes of each box.'),
-    ('Tree', 'Section "Accurate and timely data": the structure, top down, with each indicator\'s box.'),
+    ('Tree', 'Section "Accurate and timely data": one row per indicator, with the names of the levels above it '
+             '(level_1 the top) and its box.'),
     ('Box tables', 'The tables of the sections of boxes 2 to 6: pillar and indicator rows.'),
     ('Recent', 'The table "More recent figures already available".'),
     ('Years', 'The table "Year of the data for each indicator".'),
@@ -489,12 +490,15 @@ _COLUMNS = {
                'notice.',
     'text': 'The text as the page shows it.',
     'box': 'Box number, 1 to 6 in page order (1 accurate and timely ... 6 produce the data). Tree: the box of the '
-           'indicator (its title, B1-B6, when not 1); empty on a node.',
+           'indicator (a check mark when 1, else the title of its box, B2-B6).',
     'depth': 'Level in the tree, 1 = the top (the index itself is not shown).',
     'kind': 'Kind of row: pillar (a pillar header across the table), indicator, node (tree), country, group (Compare).',
     'name': 'Name of the node or of the indicator.',
-    'parent_ID': 'ID of the node above; empty at the top. S1b of a node: {n} = the indicator rows under it, {k} = '
-                 'those with box 1.',
+    **{f'level_{i}': f'Name of the level {i} above the indicator ({"the top" if i == 1 else f"under level_{i - 1}"}); '
+                       'empty when the branch is shorter (depths differ by index and by branch). S1b of a level: {n} = '
+                       'the rows with that name in this column (and the same levels above), {k} = those with box 1.'
+       for i in range(1, 9)},
+    'indicator': 'Name of the indicator.',
     'label_code': 'Code of the violet label beside the indicator name (ST1, ST2, RM1 of the texts file), or empty.',
     'country': '{country} where it starts a text (F1, the Compare row): "The Sudan".',
     'country_in_text': '{country} inside a sentence and in the headers T1, T6, T7: "the Sudan".',
@@ -585,7 +589,8 @@ _VALUES = {
     'n_score': 'Whole number, or empty.', 'n_indicators': 'Whole number, or empty.', 'index_name': 'Text.',
     'index_full_name': 'Text, or empty.', 'index_name_ar': 'Text, or empty (no Arabic yet).',
     'score_scale_ar': 'Text, or empty.', 'country': 'Text, or empty (no Arabic yet).',
-    'country_in_text': 'Text, or empty (no Arabic yet).', 'parent_ID': 'Text, or empty.',
+    'country_in_text': 'Text, or empty (no Arabic yet).', **{f'level_{i}': 'Text, or empty.' for i in range(1, 9)},
+    'indicator': 'Text, or empty (no Arabic yet).',
     'first_year_used': _YEAR, 'last_year_used': _YEAR, 'ISO': 'Text, three capital letters.',
     'KPI': 'Text of digits, e.g. "57".', 'indicator_label': 'Text.', 'pillar': 'Text, or empty.',
     'pillar_order': 'Whole number from 1, or empty.', 'kpi_order': 'Whole number from 1, or empty.',
@@ -614,7 +619,8 @@ _BY_SHEET = {
     **{('Tree counts', f'n_{BOX[c]}'): f'Of them, in box {i} (S2a {{k}}, T8).'
        for i, c in enumerate(PAGE_CATEGORIES, 1) if c != 'A'},
     ('Chart', 'KPI'): 'Indicator ID.',
-    ('Tree', 'ID'): 'ID of the node, or the KPI of the indicator.',
+    ('Tree', 'KPI'): 'Indicator ID.',
+    ('Page texts', 'text'): 'The text as the page shows it; a notice body has one paragraph per line.',
     ('Countries', 'n_in_boxes'): '{N}: the indicators of the country in the six boxes (S1, S4, S4a link).',
     ('Countries', 'n_later_at_source'): '{n} of F4 and S3 (0: neither is shown).',
     **{('Countries', f'n_{BOX[c]}'): f'Box {i} count (S2 {{n}}; S1 {{a}} for box 1).'
@@ -704,12 +710,14 @@ def audit_workbook(metadata_automated: pd.DataFrame, kpi_review: pd.DataFrame | 
 def notice_workbook(*, index_id, edition, index_key: str, index_name: str, run_time: datetime, version: str,
                     index_fields: dict | None, metadata_path=None, run_id: str = '',
                     groups: pd.DataFrame | None = None, manifest_file=None) -> dict[str, pd.DataFrame]:
-    """The sheets of the workbook of a score-only edition (the page shows the notice F1, F2, SO2, SO3 and the
-    two paragraphs score_reason chooses, filled from Edition and Countries). index_id,
+    """The sheets of the workbook of a score-only edition: the page shows the notice, its title and heading
+    (templates F1, F2, filled from Edition and Countries) and its texts written in full (Page texts: SO2; SO3 and
+    the two paragraphs score_reason chooses). index_id,
     index_name, metadata_path and groups are accepted for the callers and not used."""
     groups = read_groups() if groups is None else groups
     ed = edition_sheet(edition=edition, index_key=index_key, index_fields=index_fields, run_time=run_time)
-    sheets = {'Edition': ed, 'Countries': av.notice_countries(escwa_members(groups))}
+    isos = escwa_members(groups)
+    sheets = {'Edition': ed, 'Countries': av.notice_countries(isos), 'Page texts': av.notice_texts(ed.iloc[0], isos)}
     made_by = f'{_made_by(version, run_id, manifest_file=manifest_file)}; {at.made_by()}'
     return {'Read me': read_me_sheet(sheets['Edition'], sheets, made_by),
             'Columns': columns_sheet(sheets), **sheets}
