@@ -108,9 +108,11 @@ the eight ids of decision 1.
    Their historical files end at the year used, so `later_at_source` and much of `carried_forward` depend on files
    that your second email announces will be replaced. That includes SDG Index 2026, an edition of Batch 8, although
    the email says the other editions are not affected. We take these six tables as provisional.
-7. **Countries not covered and the coverage table.** Syria and the Comoros are ESCWA members, so they are requested
-   by default. They have no row anywhere; the `Country Profile Coverage` table lists them as NOT_COVERED with the
-   reason "not covered by the index edition". Is that mention wanted, or should they be absent there too?
+7. **Countries not covered and the coverage table.** Syria is an ESCWA member, so it is requested by default. It has
+   no row anywhere; the `Country Profile Coverage` table lists it as NOT_COVERED with the reason "not covered by the
+   index edition". Is that mention wanted, or should it be absent there too? (Corrected 11 Dec: the first wording
+   also named the Comoros, which is not an ESCWA member. Since 11 Dec v1.9 takes the 21 ESCWA member States from the
+   country groups reference 2026-12-08b, so the Comoros is no longer requested.)
 8. **Section 4 answers our Batch 8 point 3.** We now read the received value on the raw stage for `group_mean` as
    well. No cell of the twelve editions changes.
 
@@ -138,4 +140,6 @@ the eight ids of decision 1.
       Real `check_outputs.py`: RESULT: PASS for EGDI 2024, EPI 2026, GHI 2025, GII 2026, HDI 2025, SDI 2025, SDI 2026;
       WPS 2025 DIFFERENCES, the same Palestine cells as in scratch (output identical to the scratch check).
 - [x] Commit (10 Dec).
+- [x] Real run of HDI 2024, PHDI 2024, SDI 2023 and SDI 2024 (11 Dec, in the full run `--ispar`): ok; real
+      `check_outputs.py` PASS on the four.
 - [ ] Reply with the critical review and the date: draft in `reply.txt` (11 Dec), date to fill, attach `check_outputs.txt`.

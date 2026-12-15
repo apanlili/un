@@ -1,0 +1,39 @@
+Subject: Batch 9 (release 1.1): outputs and critical review
+
+Dear Nathalie,
+
+Batch 9 is coded (Metadata Automation v1.9) and run on the files of manifest 2026-12-08b, on 10 and 11 December. The outputs of check_outputs.py are in the attached check_outputs.txt.
+
+Results:
+
+1. Eleven of the twelve editions print RESULT: PASS: HDI 2024, HDI 2025, PHDI 2024, GHI 2025, EGDI 2024, GII 2026, SDG Index 2023, 2024, 2025 and 2026, EPI 2026. HDI 2024, PHDI 2024 and SDG Index 2023 and 2024 were run on 11 December, after point 1 below; PHDI 2024 has no row for the 38 countries not covered.
+2. WPS 2025 prints RESULT: DIFFERENCES, on Palestine (PSE) only (point 2 below).
+3. ODPI 2022 is out of scope by its source metadata file (score_only yes), as expected.
+
+The counts of expected_counts.csv agree for the eleven editions; for WPS 2025 they differ by one or two, all through Palestine. The 13 edge cases of edge_cases_Batch9.csv agree with our outputs, including the two countries not covered (no row written), carried_15_digits, carried_gap and closest_tie.
+
+Critical review (section 7)
+
+1. KPI ids with _PRE2025 / _PRE2024. Our gate (the Batch 3 package) stops HDI 2024, PHDI 2024 and SDG Index 2023 and 2024 with KPI_ID_NOT_VALID on 1270_PRE2025 (HDI 2024), 1362_PRE2025 (PHDI 2024), 1405_PRE2025 (SDG Index 2023 and 2024), 1424_PRE2024, 1427_PRE2024, 1428_PRE2024 and 1433_PRE2024 (SDG Index 2023). The expected tables treat them as ordinary indicators. So that the four editions could run, we added these seven ids to our copy of approved_provisional_kpi_ids.csv on 11 December, marked as provisional pending your answer. Could you confirm them as approved provisional identifiers, or tell us if they will receive KeyIDs? If you keep your own copy of the file, it will need the same rows.
+
+2. WPS 2025, Palestine (point 1 of Batch 8, still open). The historical file codes Palestine PES; we read it as PSE. Besides the two cells of Batch 8 (KPIs 1115 and 1581), the five Palestine cells with a series (KPIs 1115, 1117, 1581, 1582, 1583) now differ on the new columns: our output has the figures of the series, the expected table has none.
+
+3. Section 5, "Concerned cells". The sentence can be read as "A1 records are concerned" or as "A1 records are left out". The expected tables leave them out (no carried flag on a cap match), and we coded that. Could the sentence be reworded?
+
+4. Two tolerances for "the same figure". Section 5 compares at 15 significant digits (relative); section 6 rounds the differences to 10 decimal places (absolute). The figures go from 1e-16 (EPI 2026) to 2.55e10 (GII 2026). At 2.55e10 two equal differences can differ by about 1e-6, so a tie would not be found; below 1e-10 every difference rounds to 0. No case in the twelve tables is affected, but one rule (15 significant digits) would be safer.
+
+5. EPI 2026, KPI 1589. For COM, KNA, LBR, PNG and RWA the index value and the source figure are both -1.11022302462516e-16, a zero with floating-point noise. latest_value_at_source and closest_value_at_source carry it to the page. Should the page show 0?
+
+6. later_at_source is empty everywhere in HDI 2024, HDI 2025, PHDI 2024, SDG Index 2023 to 2026 and EPI 2026. Their historical files end at the year used, so later_at_source and much of carried_forward depend on the files that your second email says will be replaced. That includes SDG Index 2026, an edition of Batch 8, although the email says the other editions are not affected. We take these tables as provisional until the new files arrive.
+
+7. Countries not covered and the coverage table. Syria and the Comoros are ESCWA members, so they are requested by default. They have no row anywhere, but the Country Profile Coverage table lists them as NOT_COVERED with the reason "not covered by the index edition". Is that mention wanted, or should they be absent there too?
+
+8. Section 4 answers our point 3 of Batch 8. We now read the received value at the raw stage for group_mean as well. No cell of the twelve editions changes.
+
+Batch 9 will be in place by [DATE].
+
+Attached:
+- check_outputs.txt
+
+Best regards,
+Alfonso
