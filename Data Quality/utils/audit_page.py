@@ -55,11 +55,12 @@ SUBREGIONS = ['GCC', 'MASHREQ', 'MAGHREB', 'ARAB_LDC']    # each ESCWA member is
 # release cells file; source_type and the two KPI flags are in Indicators (one value per indicator).
 CELL_COLS = ['ISO', 'KPI', 'page_category', 'b_reason', 'index_value', 'declared', 'year_used', 'years_behind',
              'latest_year_at_source', 'latest_value_at_source', 'closest_value_at_source', 'closest_year_at_source',
-             'first_year_at_source', 'years_at_source', 'short_series', 'later_at_source', 'carried_since']
+             'first_year_at_source', 'years_at_source', 'short_series', 'later_at_source', 'carried_since',
+             'source_carried_since']
 RENAME = {'data_report': 'index_value', 'year_inferred': 'year_used', 'most_recent_year': 'latest_year_at_source',
           'KPI ID': 'KPI'}
 YEAR_COLS = ['year_used', 'year_ref', 'latest_year_at_source', 'closest_year_at_source', 'first_year_at_source',
-             'carried_since']
+             'carried_since', 'source_carried_since']
 REVIEW_COLS = ['y1', 'y1_pct', 'y2', 'y2_pct']                # from KPI_review
 INDICATOR_COLS = ['KPI', 'indicator_label', 'pillar_ID', 'pillar', 'pillar_order', 'kpi_order', 'source_type',
                   'international_source', 'kpi_no_series', 'kpi_not_reconciled', 'y1', 'ref_years', 'ref_share']
@@ -273,6 +274,8 @@ def _cells(metadata_automated: pd.DataFrame) -> pd.DataFrame:
     """Metadata_automated under the release names, every country and KPI of the edition, by ISO then KPI."""
     m = metadata_automated.rename(columns=RENAME)
     m['KPI'] = _kpi(m['KPI'])
+    if 'source_carried_since' not in m.columns:       # Batch 10 column: empty for workbooks of v1.9 and older
+        m['source_carried_since'] = pd.NA
     for c in YEAR_COLS:
         m[c] = pd.to_numeric(m[c], errors='coerce').round().astype('Int64')
     m['years_at_source'] = pd.to_numeric(m['years_at_source'], errors='coerce').astype('Int64')
@@ -577,6 +580,7 @@ _COLUMNS = {
     'short_series': 'yes: the source series of the country is short (X1, X2).',
     'later_at_source': 'yes: the source has a figure after the year used.',
     'carried_since': 'Year since which the source repeats the same figure (Y13).',
+    'source_carried_since': 'Box 3: year since which the source repeats its latest figure (N1, DQP Batch 10).',
     # Group shares
     'group_id': 'Group: ESCWA, a subregion, or WORLD (every country of the edition).',
     'n_countries': 'Countries (Group shares: of the group in the edition; Chart: with that year).',

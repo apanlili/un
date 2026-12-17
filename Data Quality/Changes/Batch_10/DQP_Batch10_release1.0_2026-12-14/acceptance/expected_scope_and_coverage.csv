@@ -1,0 +1,22 @@
+edition,status,reason,countries_not_covered
+EGDI_2024,profiled,,
+GHI_2025,profiled,,
+WPS_2025,profiled,,
+SDI_2026,profiled,,
+HDI_2025,profiled,,
+GDI_2025,profiled,,
+PHDI_2025,profiled,,
+GII_2026,profiled,,
+LNOB_2026,profiled,,
+LNOB_2025,profiled,,
+IDI_2024,profiled,,
+FII_2025,profiled,,
+ODPI_2022,out of scope,"('1026', '2022'): the source metadata says score_only = yes (document_review); no profile is produced",
+HDI_2024,profiled,,
+PHDI_2024,profiled,,AND ATG BLR BRB CIV COM CPV DMA FJI FSM GNB GRD GUY HKG KIR KNA LCA LIE LSO MDV MHL MNE MUS NRU PLW SLB STP SUR SWZ SYC SYR TLS TON TTO TUV VCT VUT WSM
+SDI_2023,profiled,,
+SDI_2024,profiled,,
+SDI_2025,profiled,,
+EPI_2026,profiled,,
+HDI_2022,profiled,,
+PHDI_2022,profiled,,AND ATG BRB COM CPV DMA FJI FSM GNB GRD GUY HKG KIR KNA LCA LIE LSO MDV MHL MNE MUS PLW PSE SLB STP SUR SWZ SYC TLS TON TTO TUV VCT VUT WSM

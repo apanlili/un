@@ -1,0 +1,36 @@
+PASS EGDI_2024: source_carried_since only on compared C rows 0 rows outside
+PASS EGDI_2024: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS EPI_2026: source_carried_since only on compared C rows 0 rows outside
+PASS EPI_2026: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS FII_2025: source_carried_since only on compared C rows 0 rows outside
+PASS GDI_2025: source_carried_since only on compared C rows 0 rows outside
+PASS GHI_2025: source_carried_since only on compared C rows 0 rows outside
+PASS GHI_2025: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS GII_2026: source_carried_since only on compared C rows 0 rows outside
+PASS GII_2026: same rows as Batch 9, differences only on explained rows 1 rows differ, 0 unexplained
+PASS HDI_2022: source_carried_since only on compared C rows 0 rows outside
+PASS HDI_2024: source_carried_since only on compared C rows 0 rows outside
+PASS HDI_2024: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS HDI_2025: source_carried_since only on compared C rows 0 rows outside
+PASS HDI_2025: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS IDI_2024: source_carried_since only on compared C rows 0 rows outside
+PASS LNOB_2025: source_carried_since only on compared C rows 0 rows outside
+PASS LNOB_2026: source_carried_since only on compared C rows 0 rows outside
+PASS PHDI_2022: source_carried_since only on compared C rows 0 rows outside
+PASS PHDI_2024: source_carried_since only on compared C rows 0 rows outside
+PASS PHDI_2024: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS PHDI_2025: source_carried_since only on compared C rows 0 rows outside
+PASS SDI_2023: source_carried_since only on compared C rows 0 rows outside
+PASS SDI_2023: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS SDI_2024: source_carried_since only on compared C rows 0 rows outside
+PASS SDI_2024: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS SDI_2025: source_carried_since only on compared C rows 0 rows outside
+PASS SDI_2025: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS SDI_2026: source_carried_since only on compared C rows 0 rows outside
+PASS SDI_2026: same rows as Batch 9, differences only on explained rows 0 rows differ, 0 unexplained
+PASS TEST_2025_test_NH1: source_carried_since only on compared C rows 0 rows outside
+PASS WPS_2025: source_carried_since only on compared C rows 0 rows outside
+PASS WPS_2025: same rows as Batch 9, differences only on explained rows 181 rows differ, 0 unexplained
+PASS WPS_2025_test_NH2: source_carried_since only on compared C rows 0 rows outside
+PASS counts file equals the tables 20 editions
+35 of 35 checks passed

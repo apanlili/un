@@ -1,0 +1,4 @@
+decision_id,index_id,edition,KPI_ID,kind,value,reason,decided_on
+KPI-NOT-RECONCILED-WPS-1118,1022,2025,1118,not_compared,,"WPS 2025 1118: series of the lower or single chamber; the index uses both chambers (DQP 24-25 Nov)",2026-11-25
+KPI-NOT-RECONCILED-IIAG-3051,1049,2024,3051,not_compared,,"IIAG 2024 3051: not reconciled by the gate (DQP 25 Nov)",2026-11-25
+NODE-ID-BTI-1244,1053,2026,1244,id_correspondence,BTI_Q13F,"real id 1244 used in the historical file; raw file and metadata carry BTI_Q13F (decision of 19 Nov 2026)",2026-11-19

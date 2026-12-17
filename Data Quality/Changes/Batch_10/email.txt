@@ -1,0 +1,30 @@
+Dear Alfonso,
+
+Batch 10 is in the folder of the batches: DQP_Batch10_release1.0_2026-12-14.zip
+https://www.google.com/url?q=https://drive.google.com/file/d/1_m4ZOUwVQrWPH66xfZFPBHaMHyoT6Hyq/view&source=gmail&ust=1797337498816000&sa=E
+Folder: https://www.google.com/url?q=https://drive.google.com/drive/folders/1iiAK9tLKSsbbK10Q-sR2B6fWqmdfROeR&source=gmail&ust=1797337498816000&sa=E
+
+It applies to your code after Batch 9 release 1.1. In short:
+
+1. Nothing about indices is written in the code. Editions, indicator statuses, floors and caps and rule settings are read from data files (config/), so that an update of the indices never requires a code change. When the code cannot do something, it flags it.
+
+2. One manifest in force, read directly by its Drive id. A superseded or unknown manifest is refused. Each input file is checked against the SHA-256 of the manifest.
+
+3. Eight more editions, by data only: FII 2025, GDI 2025, HDI 2022, IDI 2024, LNOB 2025, LNOB 2026, PHDI 2022, PHDI 2025. Provenance and metadata are read whenever the manifest holds them.
+
+4. One new case of the match "identical": a figure rounded as the index publishes it (WPS 2025, KPI 1580 only).
+
+5. Floors and caps read from the calculation metadata, column "transform" (GII 2026, one cell changes).
+
+6. The column source_carried_since announced in Batch 9, section 9.3, on page category C rows of compared indicators only.
+
+Acceptance: twenty expected tables with check_outputs.py, and four short tests showing that a new edition, a status change and a superseded manifest are handled through data only (section 9.2).
+
+On the twelve editions of Batch 9, the expected tables are unchanged except on the rows named in sections 5 and 6.
+
+Batch 11, planned for Friday 18 December, will bring the manifest with the files corrected by the team since 30 November. It changes data only. With Batch 10 in place it should need no code change.
+
+As in every batch, I would be grateful for your critical review (section 8) and for the date by which you expect to have it in place. Since your contract ends this month, could you give priority to this batch over further consolidation of the code?
+
+With thanks and best regards,
+Nathalie

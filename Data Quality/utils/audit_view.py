@@ -335,6 +335,10 @@ class View:
         return ry, rs
 
     def check_note(self, r, lang):
+        # N1 (DQP Batch 10): the source repeats its latest figure since source_carried_since (box 3 rows only)
+        since, ly = _year(r.get('source_carried_since')), _year(r['latest_year_at_source'])
+        if since and ly and since < ly:
+            return fill(text('N1', lang), {'year1': str(since), 'year2': str(ly)}, lang)
         iv, cv, lv = _num(r['index_value']), _num(r['closest_value_at_source']), _num(r['latest_value_at_source'])
         if iv is not None and cv is not None and _decimals(cv) < _decimals(fmt_index(iv)) \
                 and round(iv, _decimals(cv)) == cv:

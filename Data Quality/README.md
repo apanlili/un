@@ -1,9 +1,9 @@
-# Metadata Automation (v1.9)
+# Metadata Automation (v1.10)
 
 Two ways to run the same thing:
 
-- **Notebook:** `Metadata Automation v1.9.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
-- **Script:** `metadata_v1.9.py` runs every index (or the ones you name) in one go, using command-line flags.
+- **Notebook:** `Metadata Automation v1.10.ipynb` runs one index at a time. Set the options in the **Setup** cell, then run all cells.
+- **Script:** `metadata_v1.10.py` runs every index edition of the page (or the ones you name) in one go, using command-line flags.
 
 Both produce the same outputs for the same settings.
 
@@ -12,11 +12,11 @@ Both produce the same outputs for the same settings.
 ## Quick start (script)
 
 ```
-python metadata_v1.9.py --list                        # which indices exist, and whether their files are readable on G:
-python metadata_v1.9.py --gate-only                   # check every index's input files, don't run anything else
-python metadata_v1.9.py                               # run every index, metadata file only
-python metadata_v1.9.py --index FII_2025 --all-outputs
-python metadata_v1.9.py --inputs legacy --index index_9
+python metadata_v1.10.py --list                       # the files of the manifest in force, and whether they are readable on G:
+python metadata_v1.10.py --gate-only                  # check every page edition's input files, don't run anything else
+python metadata_v1.10.py                              # run every page edition, metadata file only
+python metadata_v1.10.py --index FII_2025 --all-outputs
+python metadata_v1.10.py --manifest shared_manifest_2026-12-08a.csv   # refused: superseded
 ```
 
 ---
@@ -27,12 +27,11 @@ python metadata_v1.9.py --inputs legacy --index index_9
 
 | Script flag | Notebook setting | What it does to the input |
 |---|---|---|
-| `--inputs manifest` (default) | `input_source = 'manifest'` | Reads the two files (historical + simulator) listed for the index in `Reference Data/DQP Manifest/current23_manifest.csv`, straight from Google Drive. Files are checked by the **gate** first (see below). |
-| `--inputs legacy` | `input_source = 'legacy'` | Reads the old way: file names from `utils/index_files.py` (script) or `data_files_dict` (notebook), from the `Historical` and `Simulator Data` folders. No gate. Ad-hoc runs only. |
+| (always, v1.10) | `input_source = 'manifest'` | Reads the files listed for the index edition in the **manifest in force**, straight from Google Drive, each checked against the SHA-256 the manifest gives. Files are checked by the **gate** first (see below). The legacy inputs (`--inputs legacy`, `data_files_dict`) are not in v1.10: they named indices in the code. |
+| `--manifest NAME_OR_FILE` | `manifest = None` | Default: the one `in_force` row of `Reference Data/DQP Manifest/manifest_register.csv`, read on G: by its Drive id. A name or Drive id of the register, or the path of a file, picks another one; it is refused unless `in_force` (Batch 10). |
 | `--drive-root G:/` | `drive_root = 'G:/'` | Drive letter where Google Drive for Desktop is mounted. Manifest only. |
-| `--from-db` / `--db-env prod` | `read_from_db = True` / `db_env` | Pulls the historical and simulator data from the database instead of Excel. **Legacy only.** Needs a `.env` file. |
+| `--db-env prod` | `db_env` | Database environment of `--db-diagnostic`. |
 | `--db-diagnostic` | `db_diagnostic = True` | Manifest only. Runs a second time on the latest DB data and writes a comparison file. Does not change the main result. Needs a `.env` file. |
-| `--hist FOLDER`, `--sim FOLDER` | (folders in `data_path`) | Legacy only. Use different folders for the historical/simulator files. |
 | `--data-root FOLDER` | `data_path` | Base data folder. Default `C:/Users/alfon/Desktop/UN/Data`. |
 | `--gdrive` | `use_gdrive = True` | Uses the shared `ISPAR Team Shared/Metadata Automation` folder for data **and** outputs. |
 
@@ -40,8 +39,8 @@ python metadata_v1.9.py --inputs legacy --index index_9
 
 | Script flag | Notebook setting | What it does |
 |---|---|---|
-| `--index NAME [NAME ...]` | `index_name = '...'` | Only run these. Manifest accepts `index_1024`, `FII_2025`, or `1024`. An index with several editions in the manifest is named `index_<id>_<edition>` (e.g. `index_1027_2024`, `index_1027_2025`). Legacy needs a key from the file list (e.g. `index_9`). Script default: all indices. |
-| `--list` | — | Prints the indices and whether their files are found, then exits. |
+| `--index NAME [NAME ...]` | `index_name = '...'` | Only run these. Accepts `index_1024`, `FII_2025`, `1024` or `1024/2025`. An index with several editions on the page is named `index_<id>_<edition>` (e.g. `index_1027_2024`, `index_1027_2025`). Script default: every edition of `page_scope.csv` that has a raw and a historical file in the manifest (v1.10). |
+| `--list` | — | Prints the files of the manifest in force and whether they are found, then exits. |
 | `--gate-only` | — | Runs only the input checks and writes `Gate_Summary_<date>.xlsx`. |
 | `--stop-on-error` | — | Stop the whole batch at the first failing index (default: keep going). |
 
@@ -64,7 +63,7 @@ Batch 7 (v1.7) changes no code. It brings twelve `source_metadata` files in plac
 **2. Gate.** The two data files are checked.
 
 - **PASS / PASS_APPROVED_RULE:** the index runs.
-- **PASS_KPI_NOT_RECONCILED (Batch 8, v1.8):** the gate's only open findings are indicators it could not reconcile with their series. The index runs. An indicator listed in `Reference Data/DQP Manifest/kpi_not_reconciled.csv` is not compared (`kpi_not_reconciled` = yes); any other one is compared as usual and shows in the `KPI_review` sheet.
+- **PASS_KPI_NOT_RECONCILED (Batch 8, v1.8):** the gate's only open findings are indicators it could not reconcile with their series. The index runs. An indicator listed as `not_compared` in `Reference Data/DQP Manifest/decisions_register.csv` (v1.10; `kpi_not_reconciled.csv` in v1.8 and v1.9) is not compared (`kpi_not_reconciled` = yes); any other one is compared as usual and shows in the `KPI_review` sheet.
 - **REVIEW / HOLD:** the index is skipped (shows `BLOCKED` in the batch summary; the notebook stops at Setup).
 
 The gate can also change the input:
@@ -97,6 +96,26 @@ Rules: `Changes/Batch_9/DQP_Batch9_release1.1_2026-12-08/SPECIFICATION.md`. Code
 - **The country's series** (after the factor): `first_year_at_source`, `latest_value_at_source`, `closest_value_at_source` / `closest_year_at_source` (the figure nearest the index value; on a tie the more recent year), `later_at_source` (yes when the source has a figure after the year used of an A or B cell).
 - These columns are at the end of the `Metadata_automated` sheet. They change no category or count.
 
+### Nothing about indices in the code, one manifest in force (Batch 10, v1.10)
+
+Rules: `Changes/Batch_10/DQP_Batch10_release1.0_2026-12-14/SPECIFICATION.md`. Code: `utils/batch10_functions.py`. Notes: `Changes/Batch_10/notes.md`.
+
+Four data files in `Reference Data/DQP Manifest` decide what used to be written in the code. A non-programmer can update them; an update of the indices needs no code change.
+
+| File | What it decides |
+|---|---|
+| `manifest_register.csv` | Each manifest with its Drive id, SHA-256 and status. The run uses the one `in_force`; a manifest absent from the register, `superseded`, or whose SHA-256 differs is **refused** (exit code 4). Two rows `in_force`: name one with `--manifest`. |
+| `page_scope.csv` | The index editions of the Index Data Audit page: the editions that run. Editions of the manifest that are not on it are listed as "not on the page"; editions on it without a raw or historical file as "not read" (run log, gate summary). |
+| `decisions_register.csv` | `not_compared` indicators (replaces `kpi_not_reconciled.csv`) and `id_correspondence` (an id of the historical file read as the id of the raw file, e.g. BTI 1244 -> BTI_Q13F). Another `kind` stops the run. |
+| `settings.csv` | `WHOLE_PUBLICATION_SHARE` (0.95) and `N1_INCLUDE_NOT_COMPARED` (no). |
+
+- **The manifest in force** is read as it is on Drive (all its rows; the `uce_output` rows other than `provenance_*.xlsx` are not inputs). Its name and SHA-256 are printed, and written in each `Run Info` sheet and the gate summary.
+- **Each input file is checked against the SHA-256 of the manifest** before it is read. A difference stops the run with the file's name (`STOPPED`, exit code 3). A file without a SHA-256 in the manifest is read, with a warning, and listed in `Run Info` ("Inputs without a SHA-256 in the manifest").
+- **Floors and caps** are read from the calculation metadata of the edition (sheet `indicators`, column `transform`): `min(x,c)` is a cap, `max(x,c)` a floor, each step of a chain such as `max(x,a); min(x,b); log(x+c)` read on its own; other transforms are not bounds. Any other form with `min(`/`max(` is flagged and not used. The A1 rule is unchanged (index value on the bound, source beyond it). The UCE bounds extract, `UCE_VINTAGES` and the reviewed A1 list are no longer used; the columns keep their names `uce_floor`, `uce_cap`, `uce_semantics` (the transform).
+- **Rounded as published.** For an indicator whose index values are whole numbers in at least 95 % of its cells, a pair that is not already identical becomes `identical` when the index value is a whole number equal to the source figure rounded to the nearest whole number (a half to the even number, as in the expected tables: 124.5 gives 124, 520.5 gives 520). WPS 2025, KPI 1580: 58 cells change category.
+- **`source_carried_since`** (new column, after those of Batch 9): on page category C rows of compared indicators, the earliest year from which the source holds its latest figure without a gap (15 significant digits); empty otherwise.
+  On the Index Data Audit page it is a column of the sheet `Cells` and fills note N1 in the table "Check the figure used" (box 3): "The international source reports the same figure for {source_carried_since}–{latest year}…", in place of N2–N4 (`utils/audit_view.py`, `check_note`). Workbooks of v1.9 and older have the column empty.
+
 ### Index Data Audit page (data for the platform team, 11 Dec 2026, updated 14 Dec)
 
 Package: `Changes/Index Profile data changes/Index_Data_Audit latest update` (notes and decisions in its `notes.md`). Code: `utils/audit_page.py`. Check: `Changes/Index Profile data changes/check_audit_page.py`.
@@ -121,13 +140,7 @@ Package: `Changes/Index Profile data changes/Index_Data_Audit latest update` (no
 
 ### Cap/floor bounds (bucket A1)
 
-| Script flag | Notebook setting | What it does |
-|---|---|---|
-| (default) | `USE_UCE_BOUNDS = True` | A1 uses the cap/floor values from the UCE bounds CSV. |
-| `--legacy-a1` | `USE_UCE_BOUNDS = False` | A1 uses the old logic: the cap is guessed from the simulator data. |
-| `--uce-csv FILE` | `UCE_BOUNDS_CSV` | Use a different bounds CSV. |
-
-With manifest inputs, the bounds are looked up by the manifest's vintage code (e.g. `GDI_2025`). With legacy inputs, they're looked up in `uce_vintage_dict` / `UCE_VINTAGES`. If the vintage is `None`, no A1 is assigned for that index.
+From v1.10 the bounds are those of the calculation metadata of the edition (see Batch 10 above). There is no option: `--legacy-a1` and `--uce-csv` (v1.9 and older) are gone. An edition without a metadata file in the manifest has no bound, so no A1.
 
 ### Outputs
 
@@ -159,9 +172,10 @@ Rows per country and indicator (`Metadata_automated`, `Older data table`, the `C
 Most options only control which files are read, which indices run, and where outputs go. These ones can change the results:
 
 - `--escwa-only`: summary stats cover ESCWA countries only.
-- `--legacy-a1` / `--uce-csv`: change which records land in bucket A1.
+- The `transform` column of the calculation metadata (v1.10): decides which records land in bucket A1.
 - `--no-iso-fix` / `--no-country-reference`: alias codes no longer match, so some countries can move buckets.
-- `--inputs` / `--from-db`: a different data source can mean different values.
+- `--manifest`: a different manifest (only one `in_force` of the register runs).
 - Gate blocked countries and comparison factors: applied automatically, not toggled by a flag.
-- `factors.csv`, `kpi_not_reconciled.csv` and the provenance file of the manifest (v1.8): applied automatically.
+- `factors.csv`, `decisions_register.csv` (v1.10; `kpi_not_reconciled.csv` before) and the provenance file of the manifest (v1.8): applied automatically.
+- `settings.csv` (v1.10): `WHOLE_PUBLICATION_SHARE` changes which pairs are identical; `N1_INCLUDE_NOT_COMPARED` which rows get `source_carried_since`.
 - Countries the provenance file declares not covered by the index (v1.9): removed automatically.

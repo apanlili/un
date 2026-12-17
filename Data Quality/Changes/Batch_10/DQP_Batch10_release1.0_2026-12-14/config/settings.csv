@@ -1,0 +1,3 @@
+setting,value,meaning,decided_on
+N1_INCLUDE_NOT_COMPARED,no,"N1 field filled on category C rows only; not on indicators that are not compared (N1-VARIANT-A-2026-12-14)",2026-12-14
+WHOLE_PUBLICATION_SHARE,0.95,"ROUNDED-AS-PUBLISHED-2026-12-14: an indicator is published as whole numbers when at least this share of its index values are whole; its index value is identical to the source figure rounded to a whole number",2026-12-14
