@@ -1,0 +1,625 @@
+Batch 10, real run of v1.10 (18 Dec 2026, metadata_v1.10.py --all-outputs, manifest shared_manifest_2026-12-08b.csv)
+check_outputs.py on Metadata_Automation_<index>_20261218.xlsx, counts and edge cases:
+
+EGDI_2024  RESULT: PASS         
+GHI_2025   RESULT: PASS         
+WPS_2025   RESULT: DIFFERENCES  A: 1717 (exp 1716); B: 128 (exp 127); D: 299 (exp 301); later_at_source: 16 (exp 15); edge rounded_as_published: ok; edge n1_filled: ok; edge n1_not_compared: ok
+SDI_2026   RESULT: PASS         
+HDI_2025   RESULT: PASS         
+GDI_2025   RESULT: PASS         
+PHDI_2025  RESULT: PASS         
+GII_2026   RESULT: PASS         edge cap_from_metadata: ok
+LNOB_2026  RESULT: PASS         edge declared_by_provenance: ok
+LNOB_2025  RESULT: PASS         
+IDI_2024   RESULT: DIFFERENCES  A: 1369 (exp 1368); C: 63 (exp 64); later_at_source: 872 (exp 871)
+FII_2025   RESULT: PASS         
+HDI_2024   RESULT: PASS         
+PHDI_2024  RESULT: PASS         
+SDI_2023   RESULT: PASS         
+SDI_2024   RESULT: PASS         
+SDI_2025   RESULT: PASS         
+EPI_2026   RESULT: PASS         
+HDI_2022   RESULT: PASS         
+PHDI_2022  RESULT: PASS         
+
+18 of 20 RESULT: PASS
+
+===== check_EGDI_2024
+records expected 2895; in both 2895; expected only 0; output only 0
+match: 2895 of 2895 agree
+page_category: 2895 of 2895 agree
+b_reason: 2895 of 2895 agree
+kpi_not_reconciled: 2895 of 2895 agree
+kpi_no_series: 2895 of 2895 agree
+note_ids: 2895 of 2895 agree
+declared: 2895 of 2895 agree
+carried_forward: 2895 of 2895 agree
+later_at_source: 2895 of 2895 agree
+floor_year: 2895 of 2895 agree
+recent_from: 2895 of 2895 agree
+published_value: 2895 of 2895 agree
+year_ref: 2895 of 2895 agree
+carried_since: 2895 of 2895 agree
+first_year_at_source: 2895 of 2895 agree
+closest_year_at_source: 2895 of 2895 agree
+latest_value_at_source: 2895 of 2895 agree
+closest_value_at_source: 2895 of 2895 agree
+source_carried_since: 2895 of 2895 agree
+year used (every cell; empty where none is expected): 2895 of 2895 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_EPI_2026
+records expected 8319; in both 8319; expected only 0; output only 0
+match: 8319 of 8319 agree
+page_category: 8319 of 8319 agree
+b_reason: 8319 of 8319 agree
+kpi_not_reconciled: 8319 of 8319 agree
+kpi_no_series: 8319 of 8319 agree
+note_ids: 8319 of 8319 agree
+declared: 8319 of 8319 agree
+carried_forward: 8319 of 8319 agree
+later_at_source: 8319 of 8319 agree
+floor_year: 8319 of 8319 agree
+recent_from: 8319 of 8319 agree
+published_value: 8319 of 8319 agree
+year_ref: 8319 of 8319 agree
+carried_since: 8319 of 8319 agree
+first_year_at_source: 8319 of 8319 agree
+closest_year_at_source: 8319 of 8319 agree
+latest_value_at_source: 8319 of 8319 agree
+closest_value_at_source: 8319 of 8319 agree
+source_carried_since: 8319 of 8319 agree
+year used (every cell; empty where none is expected): 8319 of 8319 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_FII_2025
+records expected 9313; in both 9313; expected only 0; output only 0
+match: 9313 of 9313 agree
+page_category: 9313 of 9313 agree
+b_reason: 9313 of 9313 agree
+kpi_not_reconciled: 9313 of 9313 agree
+kpi_no_series: 9313 of 9313 agree
+note_ids: 9313 of 9313 agree
+declared: 9313 of 9313 agree
+carried_forward: 9313 of 9313 agree
+later_at_source: 9313 of 9313 agree
+floor_year: 9313 of 9313 agree
+recent_from: 9313 of 9313 agree
+published_value: 9313 of 9313 agree
+year_ref: 9313 of 9313 agree
+carried_since: 9313 of 9313 agree
+first_year_at_source: 9313 of 9313 agree
+closest_year_at_source: 9313 of 9313 agree
+latest_value_at_source: 9313 of 9313 agree
+closest_value_at_source: 9313 of 9313 agree
+source_carried_since: 9313 of 9313 agree
+year used (every cell; empty where none is expected): 9313 of 9313 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_GDI_2025
+records expected 1472; in both 1472; expected only 0; output only 0
+match: 1472 of 1472 agree
+page_category: 1472 of 1472 agree
+b_reason: 1472 of 1472 agree
+kpi_not_reconciled: 1472 of 1472 agree
+kpi_no_series: 1472 of 1472 agree
+note_ids: 1472 of 1472 agree
+declared: 1472 of 1472 agree
+carried_forward: 1472 of 1472 agree
+later_at_source: 1472 of 1472 agree
+floor_year: 1472 of 1472 agree
+recent_from: 1472 of 1472 agree
+published_value: 1472 of 1472 agree
+year_ref: 1472 of 1472 agree
+carried_since: 1472 of 1472 agree
+first_year_at_source: 1472 of 1472 agree
+closest_year_at_source: 1472 of 1472 agree
+latest_value_at_source: 1472 of 1472 agree
+closest_value_at_source: 1472 of 1472 agree
+source_carried_since: 1472 of 1472 agree
+year used (every cell; empty where none is expected): 1472 of 1472 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_GHI_2025
+records expected 492; in both 492; expected only 0; output only 0
+match: 492 of 492 agree
+page_category: 492 of 492 agree
+b_reason: 492 of 492 agree
+kpi_not_reconciled: 492 of 492 agree
+kpi_no_series: 492 of 492 agree
+note_ids: 492 of 492 agree
+declared: 492 of 492 agree
+carried_forward: 492 of 492 agree
+later_at_source: 492 of 492 agree
+floor_year: 492 of 492 agree
+recent_from: 492 of 492 agree
+published_value: 492 of 492 agree
+year_ref: 492 of 492 agree
+carried_since: 492 of 492 agree
+first_year_at_source: 492 of 492 agree
+closest_year_at_source: 492 of 492 agree
+latest_value_at_source: 492 of 492 agree
+closest_value_at_source: 492 of 492 agree
+source_carried_since: 492 of 492 agree
+year used (every cell; empty where none is expected): 492 of 492 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_GII_2026
+records expected 10981; in both 10981; expected only 0; output only 0
+match: 10981 of 10981 agree
+page_category: 10981 of 10981 agree
+b_reason: 10981 of 10981 agree
+kpi_not_reconciled: 10981 of 10981 agree
+kpi_no_series: 10981 of 10981 agree
+note_ids: 10981 of 10981 agree
+declared: 10981 of 10981 agree
+carried_forward: 10981 of 10981 agree
+later_at_source: 10981 of 10981 agree
+floor_year: 10981 of 10981 agree
+recent_from: 10981 of 10981 agree
+published_value: 10981 of 10981 agree
+year_ref: 10981 of 10981 agree
+carried_since: 10981 of 10981 agree
+first_year_at_source: 10981 of 10981 agree
+closest_year_at_source: 10981 of 10981 agree
+latest_value_at_source: 10981 of 10981 agree
+closest_value_at_source: 10981 of 10981 agree
+source_carried_since: 10981 of 10981 agree
+year used (every cell; empty where none is expected): 10981 of 10981 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_HDI_2022
+records expected 764; in both 764; expected only 0; output only 0
+match: 764 of 764 agree
+page_category: 764 of 764 agree
+b_reason: 764 of 764 agree
+kpi_not_reconciled: 764 of 764 agree
+kpi_no_series: 764 of 764 agree
+note_ids: 764 of 764 agree
+declared: 764 of 764 agree
+carried_forward: 764 of 764 agree
+later_at_source: 764 of 764 agree
+floor_year: 764 of 764 agree
+recent_from: 764 of 764 agree
+published_value: 764 of 764 agree
+year_ref: 764 of 764 agree
+carried_since: 764 of 764 agree
+first_year_at_source: 764 of 764 agree
+closest_year_at_source: 764 of 764 agree
+latest_value_at_source: 764 of 764 agree
+closest_value_at_source: 764 of 764 agree
+source_carried_since: 764 of 764 agree
+year used (every cell; empty where none is expected): 764 of 764 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_HDI_2024
+records expected 772; in both 772; expected only 0; output only 0
+match: 772 of 772 agree
+page_category: 772 of 772 agree
+b_reason: 772 of 772 agree
+kpi_not_reconciled: 772 of 772 agree
+kpi_no_series: 772 of 772 agree
+note_ids: 772 of 772 agree
+declared: 772 of 772 agree
+carried_forward: 772 of 772 agree
+later_at_source: 772 of 772 agree
+floor_year: 772 of 772 agree
+recent_from: 772 of 772 agree
+published_value: 772 of 772 agree
+year_ref: 772 of 772 agree
+carried_since: 772 of 772 agree
+first_year_at_source: 772 of 772 agree
+closest_year_at_source: 772 of 772 agree
+latest_value_at_source: 772 of 772 agree
+closest_value_at_source: 772 of 772 agree
+source_carried_since: 772 of 772 agree
+year used (every cell; empty where none is expected): 772 of 772 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_HDI_2025
+records expected 772; in both 772; expected only 0; output only 0
+match: 772 of 772 agree
+page_category: 772 of 772 agree
+b_reason: 772 of 772 agree
+kpi_not_reconciled: 772 of 772 agree
+kpi_no_series: 772 of 772 agree
+note_ids: 772 of 772 agree
+declared: 772 of 772 agree
+carried_forward: 772 of 772 agree
+later_at_source: 772 of 772 agree
+floor_year: 772 of 772 agree
+recent_from: 772 of 772 agree
+published_value: 772 of 772 agree
+year_ref: 772 of 772 agree
+carried_since: 772 of 772 agree
+first_year_at_source: 772 of 772 agree
+closest_year_at_source: 772 of 772 agree
+latest_value_at_source: 772 of 772 agree
+closest_value_at_source: 772 of 772 agree
+source_carried_since: 772 of 772 agree
+year used (every cell; empty where none is expected): 772 of 772 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_IDI_2024
+records expected 1690; in both 1680; expected only 10; output only 10
+expected only (first 15):
+ISO  KPI
+WBG 1626
+WBG 1627
+WBG 1628
+WBG 1629
+WBG 1630
+WBG 1631
+WBG 1632
+WBG   44
+WBG   45
+WBG   46
+output only (first 15):
+ISO  KPI
+PSE 1626
+PSE 1627
+PSE 1628
+PSE 1629
+PSE 1630
+PSE 1631
+PSE 1632
+PSE   44
+PSE   45
+PSE   46
+match: 1679 of 1680 agree
+ KPI ISO index_value year_used match match_output
+1629 BDI      1396.2            none        close
+page_category: 1679 of 1680 agree
+ KPI ISO index_value year_used page_category page_category_output
+1629 BDI      1396.2                       C                    A
+b_reason: 1680 of 1680 agree
+kpi_not_reconciled: 1680 of 1680 agree
+kpi_no_series: 1680 of 1680 agree
+note_ids: 1679 of 1680 agree
+ KPI ISO index_value year_used note_ids note_ids_output
+1629 BDI      1396.2                 X1                
+declared: 1680 of 1680 agree
+carried_forward: 1680 of 1680 agree
+later_at_source: 1679 of 1680 agree
+ KPI ISO index_value year_used later_at_source later_at_source_output
+1629 BDI      1396.2                                              yes
+floor_year: 1680 of 1680 agree
+recent_from: 1680 of 1680 agree
+published_value: 1680 of 1680 agree
+year_ref: 1679 of 1680 agree
+ KPI ISO index_value year_ref year_ref_output
+1629 BDI      1396.2                     2021
+carried_since: 1680 of 1680 agree
+first_year_at_source: 1680 of 1680 agree
+closest_year_at_source: 1679 of 1680 agree
+ KPI ISO index_value closest_year_at_source closest_year_at_source_output
+1629 BDI      1396.2                   2020                          2021
+latest_value_at_source: 1680 of 1680 agree
+closest_value_at_source: 1679 of 1680 agree
+ KPI ISO index_value closest_value_at_source closest_value_at_source_output
+1629 BDI      1396.2                   899.0                           1400
+source_carried_since: 1680 of 1680 agree
+year used (every cell; empty where none is expected): 1679 of 1680 agree
+ KPI ISO page_category year_used year_inferred
+1629 BDI             C                    2021
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: DIFFERENCES
+
+===== check_LNOB_2025
+records expected 4890; in both 4890; expected only 0; output only 0
+match: 4890 of 4890 agree
+page_category: 4890 of 4890 agree
+b_reason: 4890 of 4890 agree
+kpi_not_reconciled: 4890 of 4890 agree
+kpi_no_series: 4890 of 4890 agree
+note_ids: 4890 of 4890 agree
+declared: 4890 of 4890 agree
+carried_forward: 4890 of 4890 agree
+later_at_source: 4890 of 4890 agree
+floor_year: 4890 of 4890 agree
+recent_from: 4890 of 4890 agree
+published_value: 4890 of 4890 agree
+year_ref: 4890 of 4890 agree
+carried_since: 4890 of 4890 agree
+first_year_at_source: 4890 of 4890 agree
+closest_year_at_source: 4890 of 4890 agree
+latest_value_at_source: 4890 of 4890 agree
+closest_value_at_source: 4890 of 4890 agree
+source_carried_since: 4890 of 4890 agree
+year used (every cell; empty where none is expected): 4890 of 4890 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_LNOB_2026
+records expected 4890; in both 4890; expected only 0; output only 0
+match: 4890 of 4890 agree
+page_category: 4890 of 4890 agree
+b_reason: 4890 of 4890 agree
+kpi_not_reconciled: 4890 of 4890 agree
+kpi_no_series: 4890 of 4890 agree
+note_ids: 4890 of 4890 agree
+declared: 4890 of 4890 agree
+carried_forward: 4890 of 4890 agree
+later_at_source: 4890 of 4890 agree
+floor_year: 4890 of 4890 agree
+recent_from: 4890 of 4890 agree
+published_value: 4890 of 4890 agree
+year_ref: 4890 of 4890 agree
+carried_since: 4890 of 4890 agree
+first_year_at_source: 4890 of 4890 agree
+closest_year_at_source: 4890 of 4890 agree
+latest_value_at_source: 4890 of 4890 agree
+closest_value_at_source: 4890 of 4890 agree
+source_carried_since: 4890 of 4890 agree
+year used (every cell; empty where none is expected): 4890 of 4890 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_PHDI_2022
+records expected 465; in both 465; expected only 0; output only 0
+match: 465 of 465 agree
+page_category: 465 of 465 agree
+b_reason: 465 of 465 agree
+kpi_not_reconciled: 465 of 465 agree
+kpi_no_series: 465 of 465 agree
+note_ids: 465 of 465 agree
+declared: 465 of 465 agree
+carried_forward: 465 of 465 agree
+later_at_source: 465 of 465 agree
+floor_year: 465 of 465 agree
+recent_from: 465 of 465 agree
+published_value: 465 of 465 agree
+year_ref: 465 of 465 agree
+carried_since: 465 of 465 agree
+first_year_at_source: 465 of 465 agree
+closest_year_at_source: 465 of 465 agree
+latest_value_at_source: 465 of 465 agree
+closest_value_at_source: 465 of 465 agree
+source_carried_since: 465 of 465 agree
+year used (every cell; empty where none is expected): 465 of 465 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_PHDI_2024
+records expected 462; in both 462; expected only 0; output only 0
+match: 462 of 462 agree
+page_category: 462 of 462 agree
+b_reason: 462 of 462 agree
+kpi_not_reconciled: 462 of 462 agree
+kpi_no_series: 462 of 462 agree
+note_ids: 462 of 462 agree
+declared: 462 of 462 agree
+carried_forward: 462 of 462 agree
+later_at_source: 462 of 462 agree
+floor_year: 462 of 462 agree
+recent_from: 462 of 462 agree
+published_value: 462 of 462 agree
+year_ref: 462 of 462 agree
+carried_since: 462 of 462 agree
+first_year_at_source: 462 of 462 agree
+closest_year_at_source: 462 of 462 agree
+latest_value_at_source: 462 of 462 agree
+closest_value_at_source: 462 of 462 agree
+source_carried_since: 462 of 462 agree
+year used (every cell; empty where none is expected): 462 of 462 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_PHDI_2025
+records expected 468; in both 468; expected only 0; output only 0
+match: 468 of 468 agree
+page_category: 468 of 468 agree
+b_reason: 468 of 468 agree
+kpi_not_reconciled: 468 of 468 agree
+kpi_no_series: 468 of 468 agree
+note_ids: 468 of 468 agree
+declared: 468 of 468 agree
+carried_forward: 468 of 468 agree
+later_at_source: 468 of 468 agree
+floor_year: 468 of 468 agree
+recent_from: 468 of 468 agree
+published_value: 468 of 468 agree
+year_ref: 468 of 468 agree
+carried_since: 468 of 468 agree
+first_year_at_source: 468 of 468 agree
+closest_year_at_source: 468 of 468 agree
+latest_value_at_source: 468 of 468 agree
+closest_value_at_source: 468 of 468 agree
+source_carried_since: 468 of 468 agree
+year used (every cell; empty where none is expected): 468 of 468 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_SDI_2023
+records expected 16268; in both 16268; expected only 0; output only 0
+match: 16268 of 16268 agree
+page_category: 16268 of 16268 agree
+b_reason: 16268 of 16268 agree
+kpi_not_reconciled: 16268 of 16268 agree
+kpi_no_series: 16268 of 16268 agree
+note_ids: 16268 of 16268 agree
+declared: 16268 of 16268 agree
+carried_forward: 16268 of 16268 agree
+later_at_source: 16268 of 16268 agree
+floor_year: 16268 of 16268 agree
+recent_from: 16268 of 16268 agree
+published_value: 16268 of 16268 agree
+year_ref: 16268 of 16268 agree
+carried_since: 16268 of 16268 agree
+first_year_at_source: 16268 of 16268 agree
+closest_year_at_source: 16268 of 16268 agree
+latest_value_at_source: 16268 of 16268 agree
+closest_value_at_source: 16268 of 16268 agree
+source_carried_since: 16268 of 16268 agree
+year used (every cell; empty where none is expected): 16268 of 16268 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_SDI_2024
+records expected 16533; in both 16533; expected only 0; output only 0
+match: 16533 of 16533 agree
+page_category: 16533 of 16533 agree
+b_reason: 16533 of 16533 agree
+kpi_not_reconciled: 16533 of 16533 agree
+kpi_no_series: 16533 of 16533 agree
+note_ids: 16533 of 16533 agree
+declared: 16533 of 16533 agree
+carried_forward: 16533 of 16533 agree
+later_at_source: 16533 of 16533 agree
+floor_year: 16533 of 16533 agree
+recent_from: 16533 of 16533 agree
+published_value: 16533 of 16533 agree
+year_ref: 16533 of 16533 agree
+carried_since: 16533 of 16533 agree
+first_year_at_source: 16533 of 16533 agree
+closest_year_at_source: 16533 of 16533 agree
+latest_value_at_source: 16533 of 16533 agree
+closest_value_at_source: 16533 of 16533 agree
+source_carried_since: 16533 of 16533 agree
+year used (every cell; empty where none is expected): 16533 of 16533 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_SDI_2025
+records expected 17034; in both 17034; expected only 0; output only 0
+match: 17034 of 17034 agree
+page_category: 17034 of 17034 agree
+b_reason: 17034 of 17034 agree
+kpi_not_reconciled: 17034 of 17034 agree
+kpi_no_series: 17034 of 17034 agree
+note_ids: 17034 of 17034 agree
+declared: 17034 of 17034 agree
+carried_forward: 17034 of 17034 agree
+later_at_source: 17034 of 17034 agree
+floor_year: 17034 of 17034 agree
+recent_from: 17034 of 17034 agree
+published_value: 17034 of 17034 agree
+year_ref: 17034 of 17034 agree
+carried_since: 17034 of 17034 agree
+first_year_at_source: 17034 of 17034 agree
+closest_year_at_source: 17034 of 17034 agree
+latest_value_at_source: 17034 of 17034 agree
+closest_value_at_source: 17034 of 17034 agree
+source_carried_since: 17034 of 17034 agree
+year used (every cell; empty where none is expected): 17034 of 17034 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_SDI_2026
+records expected 17069; in both 17069; expected only 0; output only 0
+match: 17069 of 17069 agree
+page_category: 17069 of 17069 agree
+b_reason: 17069 of 17069 agree
+kpi_not_reconciled: 17069 of 17069 agree
+kpi_no_series: 17069 of 17069 agree
+note_ids: 17069 of 17069 agree
+declared: 17069 of 17069 agree
+carried_forward: 17069 of 17069 agree
+later_at_source: 17069 of 17069 agree
+floor_year: 17069 of 17069 agree
+recent_from: 17069 of 17069 agree
+published_value: 17069 of 17069 agree
+year_ref: 17069 of 17069 agree
+carried_since: 17069 of 17069 agree
+first_year_at_source: 17069 of 17069 agree
+closest_year_at_source: 17069 of 17069 agree
+latest_value_at_source: 17069 of 17069 agree
+closest_value_at_source: 17069 of 17069 agree
+source_carried_since: 17069 of 17069 agree
+year used (every cell; empty where none is expected): 17069 of 17069 agree
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: PASS
+
+===== check_WPS_2025
+records expected 2353; in both 2353; expected only 0; output only 0
+match: 2351 of 2353 agree
+ KPI ISO  index_value year_used match match_output
+1115 PSE    25.927657            none    identical
+1581 PSE    56.000000            none    identical
+page_category: 2351 of 2353 agree
+ KPI ISO  index_value year_used page_category page_category_output
+1115 PSE    25.927657                       D                    A
+1581 PSE    56.000000                       D                    B
+b_reason: 2352 of 2353 agree
+ KPI ISO  index_value year_used b_reason b_reason_output
+1581 PSE         56.0                             behind
+kpi_not_reconciled: 2353 of 2353 agree
+kpi_no_series: 2353 of 2353 agree
+note_ids: 2353 of 2353 agree
+declared: 2353 of 2353 agree
+carried_forward: 2353 of 2353 agree
+later_at_source: 2352 of 2353 agree
+ KPI ISO  index_value year_used later_at_source later_at_source_output
+1581 PSE         56.0                                              yes
+floor_year: 2353 of 2353 agree
+recent_from: 2353 of 2353 agree
+published_value: 2353 of 2353 agree
+year_ref: 2351 of 2353 agree
+ KPI ISO  index_value year_ref year_ref_output
+1115 PSE    25.927657                     2021
+1581 PSE    56.000000                     2017
+carried_since: 2353 of 2353 agree
+first_year_at_source: 2348 of 2353 agree
+ KPI ISO  index_value first_year_at_source first_year_at_source_output
+1115 PSE    25.927657                                             2011
+1117 PSE    94.000000                                             2017
+1581 PSE    56.000000                                             2017
+1582 PSE     1.120240                                             2017
+1583 PSE   100.000000                                             2017
+closest_year_at_source: 2348 of 2353 agree
+ KPI ISO  index_value closest_year_at_source closest_year_at_source_output
+1115 PSE    25.927657                                                 2021
+1117 PSE    94.000000                                                 2023
+1581 PSE    56.000000                                                 2017
+1582 PSE     1.120240                                                 2021
+1583 PSE   100.000000                                                 2019
+latest_value_at_source: 2348 of 2353 agree
+ KPI ISO  index_value latest_value_at_source latest_value_at_source_output
+1115 PSE    25.927657                                                25.93
+1117 PSE    94.000000                                                   87
+1581 PSE    56.000000                                                   67
+1582 PSE     1.120240                                             0.646236
+1583 PSE   100.000000                                            106.90516
+closest_value_at_source: 2348 of 2353 agree
+ KPI ISO  index_value closest_value_at_source closest_value_at_source_output
+1115 PSE    25.927657                                                  25.93
+1117 PSE    94.000000                                                     87
+1581 PSE    56.000000                                                   56.0
+1582 PSE     1.120240                                               0.730827
+1583 PSE   100.000000                                              103.16625
+source_carried_since: 2353 of 2353 agree
+year used (every cell; empty where none is expected): 2351 of 2353 agree
+ KPI ISO page_category year_used year_inferred
+1115 PSE             D                    2021
+1581 PSE             D                    2017
+(KPI, ISO) written twice in the workbook: 0
+
+RESULT: DIFFERENCES

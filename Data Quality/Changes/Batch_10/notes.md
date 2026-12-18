@@ -93,10 +93,14 @@ a source figure on a bound is not beyond it (point 2).
 
 ## Still to do
 
-- [ ] Real config: the four files into `Reference Data/DQP Manifest` (the user's approval).
+- [x] Real config: the four files copied into `Reference Data/DQP Manifest` (18 Dec, user's approval; same SHA-256 as the release; v1.10 reads them, manifest in force 08b found on G:).
 - [x] `3283_PRE2026` (LNOB 2025) added to the real `approved_provisional_kpi_ids.csv` (17 Dec, user's decision; backup
   `approved_provisional_kpi_ids_batch9.csv`).
-- [ ] Real run of the 20 editions, real `check_outputs.py`, commit.
+- [x] Real run (18 Dec, `metadata_v1.10.py --all-outputs`, exit 0): 21 ok (ODPI 2022 included, point 6), LNOB 2025 runs
+  with the approval; 10 editions not on the page; outputs `*_20261218.xlsx` and the `Profile_Input_ISPAR*` workbooks.
+  Real `check_outputs.py` (`check_outputs.txt` in this folder): RESULT: PASS on 18; WPS 2025 and IDI 2024 differ on
+  the same cells as in scratch (points 3, 4, 5); edge cases as expected.
+- [x] Commit and push.
 - [ ] Reply with the critical review and the date.
 - [x] Index Data Audit page (17 Dec, user's decision): `source_carried_since` is a column of `Cells` and fills note N1
   (box 3, "Check the figure used"), first of N1–N4 (`audit_page.py`, `audit_view.py`; v1.9 workbooks: column empty).
